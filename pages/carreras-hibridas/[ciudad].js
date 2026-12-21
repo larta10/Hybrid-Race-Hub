@@ -6,7 +6,10 @@ import RaceList from "../../components/RaceList";
 import { SITE_URL, SITE_NAME, pageTitle, fitDesc, ROBOTS_INDEX, ROBOTS_NOINDEX } from "../../lib/site";
 import { fechaLarga } from "../../lib/dates";
 import { track } from "../../lib/shared";
-import { fetchUpcomingRaces, seasonLabel, dateParts, raceEventSchema, todayISO } from "../../lib/races-server";
+import { fetchUpcomingRaces, fetchAllRaces, raceEndDate, seasonLabel, dateParts, raceEventSchema, todayISO } from "../../lib/races-server";
+import RACE_REDIRECTS from "../../lib/race-redirects.json";
+
+const d365 = () => new Date(Date.now() - 365 * 864e5).toISOString().slice(0, 10);
 import { HYBRID_CITIES, CITY_BY_SLUG, raceMatchesCity, centerMatchesCity } from "../../lib/hybrid-cities";
 import CENTROS from "../../lib/centros-entrenamiento.json";
 import { CENTER_CITIES } from "../../lib/center-cities";
@@ -46,6 +49,11 @@ export async function getStaticProps({ params }) {
       centersTotal: centers.length,
       nearby,
       nearbyRaces,
+      // Celebradas en el último año en la zona (plegadas; las que tienen nueva edición redirigen y no salen)
+      pastRaces: (await fetchAllRaces()).filter(r => {
+        const e = raceEndDate(r) || "";
+        return e < todayISO() && e >= d365() && !RACE_REDIRECTS[r.slug] && raceMatchesCity(r, city);
+      }).sort((a, b) => b.fecha_iso.localeCompare(a.fecha_iso)).map(r => ({ slug: r.slug, nombre: r.nombre, fecha_iso: r.fecha_iso, municipio: r.municipio || null })),
       season: seasonLabel(),
       totalSpain: all.length,
       generated: todayISO(),
@@ -102,7 +110,7 @@ function buildFaqs({ city, races, centers, centersTotal, nearby, months = [], ce
 }
 
 export default function CiudadPage(props) {
-  const { city, races, centers, centersTotal, nearby, nearbyRaces, season, totalSpain, generated, centerCities = [], months = [] } = props;
+  const { city, races, centers, centersTotal, nearby, nearbyRaces, season, totalSpain, generated, centerCities = [], months = [], pastRaces = [] } = props;
   const path = `/carreras-hibridas/${city.slug}`;
   const url = `${SITE_URL}${path}`;
   const indexable = races.length > 0;
@@ -202,6 +210,14 @@ export default function CiudadPage(props) {
                 : <p>Tampoco hay fechas en las zonas de alrededor. Tienes todas las de España ({totalSpain}) en el <a href="/calendario">calendario completo</a>.</p>}
               <p>¿Organizas una carrera {city.en}? <a href="/contacto-organizadores">Envíanos la fecha</a> y la publicamos gratis.</p>
             </>
+          )}
+          {pastRaces.length > 0 && (
+            <details className="cal-past">
+              <summary>Ver pruebas ya celebradas ({pastRaces.length})</summary>
+              <ul className="plain-list">
+                {pastRaces.map(r => <li key={r.slug}><a href={`/carreras/${r.slug}`}>{r.nombre}</a> · {fechaLarga(r.fecha_iso)}{r.municipio ? ` · ${r.municipio}` : ""}</li>)}
+              </ul>
+            </details>
           )}
 
           <h2 id="entrenar">Dónde entrenar en {city.name}</h2>

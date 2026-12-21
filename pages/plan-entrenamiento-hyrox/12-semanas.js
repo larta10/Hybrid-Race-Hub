@@ -90,7 +90,7 @@ export default function PlanHyrox12Semanas() {
         series de cada martes y el combinado de cada jueves. Si es tu primera vez, mira también el{" "}
         <a href="/plan-entrenamiento-hyrox/principiantes">plan para principiantes</a>; y la explicación completa de las fases y las estaciones está en la
         página del <a href="/plan-entrenamiento-hyrox">plan de entrenamiento HYROX</a>. Para elegir fecha, el{" "}
-        <a href="/blog/calendario-hyrox-espana-2026-2027">calendario HYROX de España</a>.
+        <a href="/blog/calendario-hyrox-espana-2027">calendario HYROX de España</a>.
       </p>
     </PlanLanding>
   );

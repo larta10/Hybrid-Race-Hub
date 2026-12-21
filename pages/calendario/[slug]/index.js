@@ -1,6 +1,6 @@
 /* Hub de fechas por modalidad: /calendario/deka, /calendario/spartan, /calendario/ocr…
    Solo existe si la modalidad tiene 3 o más carreras futuras. HYROX no tiene hub aquí: el suyo es
-   el artículo /blog/calendario-hyrox-espana-2026-2027. */
+   el artículo /blog/calendario-hyrox-espana-2027. */
 import Head from "next/head";
 import PageShell, { Breadcrumbs } from "../../../components/PageShell";
 import RaceList from "../../../components/RaceList";

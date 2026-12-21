@@ -1,4 +1,5 @@
 /** @type {import('next').NextConfig} */
+const RACE_REDIRECTS = require("./lib/race-redirects.json");
 
 
 const nextConfig = {
@@ -24,6 +25,16 @@ const nextConfig = {
         destination: `/carreras-hibridas/${slug}`,
         permanent: true,
       })),
+      // Fichas de ediciones ya celebradas con la siguiente edición publicada (lib/race-redirects.json)
+      ...Object.entries(RACE_REDIRECTS).filter(([k]) => !k.startsWith("_")).map(([from, to]) => ({
+        source: `/carreras/${from}`, destination: `/carreras/${to}`, statusCode: 301,
+      })),
+      // Meses de 2026 ya pasados -> mismo mes de 2027 (diciembre de 2026 lo redirige la propia página desde el 1 de enero)
+      ...["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre"].map(mes => ({
+        source: `/calendario/2026/${mes}`, destination: `/calendario/2027/${mes}`, statusCode: 301,
+      })),
+      // Pilar HYROX: la guía 2026-2027 pasa a ser la de 2027
+      { source: "/blog/calendario-hyrox-espana-2026-2027", destination: "/blog/calendario-hyrox-espana-2027", statusCode: 301 },
       // El generador de planes se mudó a la página pilar (11/2026). 301 para no perder los enlaces ni el tráfico.
       { source: "/plan-entrenamiento", destination: "/plan-entrenamiento-hyrox", statusCode: 301 },
     ];

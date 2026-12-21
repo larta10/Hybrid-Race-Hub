@@ -1907,6 +1907,12 @@ a { color: inherit; }
 .cal-empty { padding: 32px 0; display: grid; gap: 10px; justify-items: start; }
 .cal-empty-title { font-weight: 700; font-size: 18px; margin: 0; }
 .cal-more { margin-top: 40px; }
+.cal-intro { max-width: 68ch; margin: 0 0 18px; color: var(--ink-2); font-size: 16px; line-height: 1.55; }
+.cal-intro p { margin: 0 0 10px; }
+.cal-past { margin-top: 28px; border-top: 1px solid var(--line); padding-top: 12px; }
+.cal-past summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font-size: 15px; color: var(--ink-2); text-decoration: underline; text-underline-offset: 3px; }
+.race-similar { margin: 8px 0 20px; }
+.race-similar h2 { margin-top: 12px; }
 
 /* ══ Tablas: tarjetas apiladas en móvil (data-label con el título de la columna) ══ */
 @media (max-width: 720px) {

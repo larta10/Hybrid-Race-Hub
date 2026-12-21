@@ -17,15 +17,20 @@ import { isTeamRace } from "../../lib/partners";
 import { relatedForRace } from "../../lib/related";
 import { planHrefForRace } from "../../lib/plan/from-race.js";
 import { weeksUntil } from "../../lib/plan/dates.js";
+import PlanCta from "../../components/plan/PlanCta";
+import RACE_REDIRECTS from "../../lib/race-redirects.json";
 
-const NOINDEX_AFTER_DAYS = 60;
+// Las ediciones celebradas siguen indexables un año (con aviso y pruebas parecidas); las que tienen
+// la siguiente edición publicada llevan 301 (lib/race-redirects.json) y no llegan aquí.
+const NOINDEX_AFTER_DAYS = 365;
+const PREBUILD_PAST_DAYS = 60;
 const addDays = (iso, n) => { const d = new Date(`${iso}T12:00:00Z`); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
 
 export async function getStaticPaths() {
   const all = await fetchAllRaces();
-  const from = addDays(todayISO(), -NOINDEX_AFTER_DAYS);
+  const from = addDays(todayISO(), -PREBUILD_PAST_DAYS);
   // Se generan en el build las futuras y las recientes; el resto, la primera vez que alguien las pide
-  return { paths: all.filter(r => (raceEndDate(r) || "") >= from).map(r => ({ params: { slug: r.slug } })), fallback: "blocking" };
+  return { paths: all.filter(r => (raceEndDate(r) || "") >= from && !RACE_REDIRECTS[r.slug]).map(r => ({ params: { slug: r.slug } })), fallback: "blocking" };
 }
 
 /** Región de la ficha: la página de ciudad si existe; si no, la de la comunidad */
@@ -42,6 +47,7 @@ const lite = r => ({
 
 export async function getStaticProps({ params }) {
   const all = await fetchAllRaces();
+  if (RACE_REDIRECTS[params.slug]) return { redirect: { destination: `/carreras/${RACE_REDIRECTS[params.slug]}`, statusCode: 301 } };
   const race = all.find(r => r.slug === params.slug);
   if (!race) return { notFound: true, revalidate: 3600 };
   const today = todayISO();
@@ -70,13 +76,17 @@ export async function getStaticProps({ params }) {
   const topCity = centerCities[0] ? CENTER_CITY_BY_SLUG[centerCities[0].slug] : null;
   const centers = topCity ? topCity.centers.slice(0, 5).map(c => ({ nombre: c.nombre, tipo: c.tipo || null })) : [];
   const updated = String(race.updated_at || race.created_at || "").slice(0, 10) || null;
+  // Edición celebrada: 3-4 pruebas futuras parecidas (misma modalidad y, si faltan, misma comunidad)
+  const similar = past ? [...sameMod, ...upcoming.filter(r => race.comunidad && r.comunidad === race.comunidad && !sameMod.includes(r))].slice(0, 4) : [];
   return {
     props: {
       race: { ...lite(race), url: race.url || null, formato: race.formato || null, distancia: race.distancia || null, notas: race.notas || null, fecha_fin_iso: end },
       past,
       teamRace: isTeamRace(race),
       noindex: addDays(end, NOINDEX_AFTER_DAYS) < today,
-      schema: past ? null : raceEventSchema(race, SITE_URL),
+      schema: raceEventSchema(race, SITE_URL, { allowPast: true }),
+      similar: similar.map(lite),
+      isHyrox: /^hyrox/i.test(race.nombre || ""),
       organizer: raceOrganizer(race),
       mod: { slug: mod.slug, name: mod.name, about: mod.about, guide: mod.guide, ranking: mod.ranking, hub: mod.hub, hubLabel: mod.hubLabel },
       regions,
@@ -139,7 +149,7 @@ function shortDates(a, b) {
   return a.slice(0, 7) === b.slice(0, 7) ? `${d(a)}-${d(b)} ${m(a)}` : `${d(a)} ${m(a)}-${d(b)} ${m(b)}`;
 }
 
-export default function Ficha({ race, past, teamRace, noindex, schema, organizer, mod, regions, sameMod, sameRegion, sameCcaa = [], ccaaPage = null, nextEdition, centerCities, centers, updated, related, weeksLeft }) {
+export default function Ficha({ race, past, teamRace, noindex, schema, organizer, mod, regions, sameMod, sameRegion, sameCcaa = [], ccaaPage = null, nextEdition, centerCities, centers, updated, related, weeksLeft, similar = [], isHyrox = false }) {
   const path = `/carreras/${race.slug}`;
   const url = `${SITE_URL}${path}`;
   const h1 = raceDisplayName(race);
@@ -154,7 +164,15 @@ export default function Ficha({ race, past, teamRace, noindex, schema, organizer
     ...(region ? [{ name: region.name, href: `/carreras-hibridas/${region.slug}` }] : []),
     { name: h1 },
   ];
+  // Plantilla de meta (auditoría 12/2026): fecha, ciudad y precio reales primero, y un beneficio concreto (plan gratis)
+  const enCity = race.municipio ? ` en ${race.municipio}` : "";
+  const priceTxt = price ? ` ${price}.` : "";
   const desc = fitDesc([
+    ...(past ? [] : [
+      `${h1}: ${when}${enCity}.${priceTxt} Enlace a la inscripción oficial, plan de entrenamiento gratis hasta el día de la prueba y dónde entrenar cerca.`,
+      `${h1}: ${when}${enCity}.${priceTxt} Inscripción oficial, plan de entrenamiento gratis hasta la fecha y dónde entrenar.`,
+      `${h1}: ${when}${enCity}.${priceTxt} Inscripción oficial y plan de entrenamiento gratis.`,
+    ]),
     `${h1}: ${when}${race.municipio ? ` en ${race.municipio}` : ""}. ${modalityLabel(race)}${race.formato ? `, ${race.formato.toLowerCase()}` : ""}${price ? `, ${price.toLowerCase()}` : ""}. Inscripción oficial, cómo prepararla y dónde entrenar.`,
     `${h1}: ${when}${race.municipio ? ` en ${race.municipio}` : ""}. Fecha, sede, precio, estado de la inscripción y enlace oficial, y dónde entrenar cerca.`,
     `${h1}, ${when}${race.municipio ? ` en ${race.municipio}` : ""}: sede, formato, precio, estado de la inscripción, enlace oficial, cómo prepararla y dónde entrenar cerca.`,
@@ -169,10 +187,10 @@ export default function Ficha({ race, past, teamRace, noindex, schema, organizer
   return (
     <PageShell activePath="/calendario">
       <Head>
-        {/* Title con las fechas ("12-13 dic") y lo que busca la gente: inscripción y categorías */}
+        {/* Plantilla de title (auditoría 12/2026): "{Nombre} {año}: fecha, precio e inscripción", con recortes si no cabe en 60 */}
         <title>{pageTitle([
-          ...(past ? [] : [`${h1}: ${shortDates(race.fecha_iso, race.fecha_fin_iso)}, inscripción y categorías`, `${h1}: ${shortDates(race.fecha_iso, race.fecha_fin_iso)} e inscripción`]),
-          `${h1}: fecha e inscripción`, `${h1}: inscripción`, h1,
+          `${h1}: fecha, precio e inscripción`, `${h1}: fecha e inscripción`,
+          `${h1}: ${shortDates(race.fecha_iso, race.fecha_fin_iso)} e inscripción`, `${h1}: inscripción`, h1,
         ].find(t => t.length <= 60) || h1)}</title>
         <meta name="description" content={desc} />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -209,6 +227,12 @@ export default function Ficha({ race, past, teamRace, noindex, schema, organizer
                 : <>Aún no hay fecha de la próxima edición; mira el <a href={mod.hub}>{mod.hubLabel.toLowerCase()}</a>.</>}
             </p>
           )}
+          {past && similar.length > 0 && (
+            <section className="race-similar" aria-labelledby="parecidas">
+              <h2 id="parecidas">Próximas pruebas parecidas</h2>
+              <MiniList races={similar} />
+            </section>
+          )}
 
           <dl className="race-facts">
             <div><dt>Fecha</dt><dd><time dateTime={race.fecha_iso}>{when.charAt(0).toUpperCase() + when.slice(1)}</time></dd></div>
@@ -235,6 +259,11 @@ export default function Ficha({ race, past, teamRace, noindex, schema, organizer
             </p>
           )}
           {race.notas && <p className="race-notes">{race.notas}</p>}
+          <PlanCta as="section" title={past ? "Prepara tu próxima prueba con nuestro plan gratuito" : "Prepárate para esta prueba con nuestro plan gratuito"}
+            text={past ? "Elige tu siguiente carrera y pon su fecha: te damos las semanas que faltan, sesión a sesión. Sin registro." : "Con la fecha de esta carrera ya puesta: las semanas que faltan, sesión a sesión, con carrera, estaciones y descarga final. Sin registro, en PDF o Excel."}
+            href={past || weeksLeft == null || weeksLeft < 0 ? "/plan-entrenamiento-hyrox" : planHrefForRace(race)} cta="Ver mi plan gratis" />
+          {isHyrox && <p>Todas las sedes y fechas de la temporada en el <a href="/blog/calendario-hyrox-espana-2027">calendario HYROX España 2027</a>.</p>}
+          {ccaaPage && <p>Más carreras de la zona en <a href={`/carreras-hibridas/${ccaaPage.slug}`}>carreras híbridas {ccaaPage.en}</a>.</p>}
           {!past && teamRace && <PartnerBuscarPareja variant="compacta" placement="ficha_carrera" />}
           <p className="guide-note">Fecha, precio y plazas los publica el organizador y pueden cambiar: confírmalos en su web antes de pagar.</p>
 

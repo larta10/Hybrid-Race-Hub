@@ -394,6 +394,7 @@ export default function Home({ nextRaces = [], upcomingCount = 0, season, madrid
             <a href="/calendario" className="btn-solid">Ver todo el calendario</a>
             <a href="/que-es-una-carrera-hibrida" className="btn-line">Qué es una carrera híbrida</a>
           </div>
+          <p className="home-next-sub"><a href="/calendario#celebradas">Ver pruebas ya celebradas</a>.</p>
           <PartnerBuscarPareja variant="destacada" placement="home" />
         </div>
       </section>

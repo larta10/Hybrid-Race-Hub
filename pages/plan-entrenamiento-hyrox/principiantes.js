@@ -76,7 +76,7 @@ export default function PlanHyroxPrincipiantes() {
       <p>
         Si aún no tienes claro el formato, lee <a href="/blog/que-es-hyrox">qué es HYROX</a>, con las estaciones y los pesos de cada categoría, y{" "}
         <a href="/blog/carreras-hibridas-principiantes-primera-prueba">cómo elegir tu primera carrera híbrida</a>. Las sedes y fechas están en el{" "}
-        <a href="/blog/calendario-hyrox-espana-2026-2027">calendario HYROX de España</a>: cuenta al menos diez semanas desde hoy. Y si vais a ir dos, mira
+        <a href="/blog/calendario-hyrox-espana-2027">calendario HYROX de España</a>: cuenta al menos diez semanas desde hoy. Y si vais a ir dos, mira
         el <a href="/plan-entrenamiento-hyrox/dobles">plan para dobles</a>. La guía completa del plan está en la página del{" "}
         <a href="/plan-entrenamiento-hyrox">plan de entrenamiento HYROX</a>.
       </p>

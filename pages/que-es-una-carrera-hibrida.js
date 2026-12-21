@@ -207,7 +207,7 @@ export default function Guia({ upcoming, total, madrid, counts, priced, season, 
             Se corre en pabellones o recintos feriales, con el mismo recorrido y los mismos pesos en todo el mundo. Por eso tu tiempo en Valencia vale lo mismo que en Londres.
           </p>
           <p className="guide-dates">
-            Guía completa: <a href="/blog/que-es-hyrox">qué es HYROX, estaciones y pesos</a> · Fechas: <a href="/blog/calendario-hyrox-espana-2026-2027">calendario HYROX España 2026-2027</a>
+            Guía completa: <a href="/blog/que-es-hyrox">qué es HYROX, estaciones y pesos</a> · Fechas: <a href="/blog/calendario-hyrox-espana-2027">calendario HYROX España 2027</a>
           </p>
 
           <h3>OCR (carreras de obstáculos)</h3>
@@ -249,8 +249,7 @@ export default function Guia({ upcoming, total, madrid, counts, priced, season, 
           <p>
             Circuito de competiciones híbridas de una organización portuguesa que se celebra en Portugal y España, con el mismo esquema que HYROX:
             8 tramos de 1 km de carrera y 8 estaciones (SkiErg, sled push y pull, burpee broad jumps, remo, farmers carry, sandbag lunges y wall balls),
-            en individual, parejas y relevos. En 2026 ha pasado por Valencia y Torremolinos, y la próxima sede publicada es Vigo, en el IFEVI, los días 12 y 13 de diciembre de 2026.
-            Las sedes de 2027 todavía no están anunciadas en su web oficial.
+            en individual, parejas y relevos. En 2026 pasó por Valencia, Torremolinos y Vigo. Para 2027 su web solo anuncia sedes en Portugal (Aveiro, Santa Maria da Feira y Oporto).
           </p>
 
           {otherMods.length > 0 && (

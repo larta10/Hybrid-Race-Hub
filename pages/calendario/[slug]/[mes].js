@@ -23,6 +23,11 @@ export async function getStaticProps({ params }) {
   const today = todayISO();
   const months = nextMonths(today);
   const last = months[months.length - 1].key;
+  // Mes ya pasado: 301 al mismo mes del año siguiente (p. ej. diciembre de 2026 -> diciembre de 2027 desde el 1 de enero)
+  if (key < today.slice(0, 7) && key >= FIRST_MONTH) {
+    const nextKey = `${year + 1}-${key.slice(5)}`;
+    if (nextKey <= last) return { redirect: { destination: `/calendario/${year + 1}/${params.mes}`, statusCode: 301 }, revalidate: 3600 };
+  }
   if (key < FIRST_MONTH || key > last) return { notFound: true, revalidate: 3600 };
   const all = await fetchUpcomingRaces();
   const races = all.filter(r => r.fecha_iso.startsWith(key));
@@ -139,7 +144,8 @@ export default function Mes({ year, mes, key, races, regions, mods, past, months
 
           <Related links={[
             { href: "/calendario", label: "Calendario completo con filtros" },
-            { href: "/blog/calendario-hyrox-espana-2026-2027", label: "Calendario HYROX España 2026-2027" },
+            { href: "/blog/calendario-hyrox-espana-2027", label: "Calendario HYROX España 2027" },
+            { href: "/plan-entrenamiento-hyrox", label: "Plan de entrenamiento gratis para tu carrera" },
             { href: "/que-es-una-carrera-hibrida", label: "Qué es una carrera híbrida" },
             { href: "/blog/carreras-hibridas-principiantes-primera-prueba", label: "Cómo elegir tu primera carrera" },
           ]} />

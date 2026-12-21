@@ -162,7 +162,7 @@ export default function PlanHyrox() {
       </ul>
       <p>
         Cuando tengas tiempos de tus simulaciones, pásalos por la <a href="/calculadora-hyrox">calculadora HYROX</a> para estimar tu marca. Y si todavía no has
-        elegido carrera, en el <a href="/blog/calendario-hyrox-espana-2026-2027">calendario HYROX de España</a> están las sedes con fecha.
+        elegido carrera, en el <a href="/blog/calendario-hyrox-espana-2027">calendario HYROX de España</a> están las sedes con fecha.
       </p>
     </PlanLanding>
   );

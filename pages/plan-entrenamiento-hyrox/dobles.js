@@ -87,7 +87,7 @@ export default function PlanHyroxDobles() {
         <a href="/blog/formato-individual-parejas-mixtas-equipo">individual, parejas, mixtas o equipo</a> está cómo funciona cada formato. Si para uno de los dos
         es la primera carrera, mirad el <a href="/plan-entrenamiento-hyrox/principiantes">plan para principiantes</a>. La explicación de las fases y de cada
         estación está en la página del <a href="/plan-entrenamiento-hyrox">plan de entrenamiento HYROX</a>, y las fechas, en el{" "}
-        <a href="/blog/calendario-hyrox-espana-2026-2027">calendario HYROX de España</a>.
+        <a href="/blog/calendario-hyrox-espana-2027">calendario HYROX de España</a>.
       </p>
     </PlanLanding>
   );

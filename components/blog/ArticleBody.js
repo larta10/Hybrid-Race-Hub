@@ -2,6 +2,7 @@ import Image from "next/image";
 import { PODCASTS } from "../../data/podcasts";
 import PodcastCard from "./PodcastCard";
 import RaceList from "../RaceList";
+import PlanCta from "../plan/PlanCta";
 import { raceStatus } from "../../lib/race-ui";
 import { raceEndDate } from "../../lib/races-server";
 import { rangoFechas } from "../../lib/dates";
@@ -89,6 +90,7 @@ export default function ArticleBody({ html, faq, races = null, hub = null, pageU
           case "podcasts": return <PodcastList key={i} lang={attrs.lang} />;
           case "faq": return <Faq key={i} faq={faq} />;
           case "race-table": return <RaceTable key={i} races={races} />;
+          case "plan-cta": return <PlanCta key={i} title="Prepárate para esta prueba con nuestro plan gratuito" text="Pon la fecha de tu carrera y tu nivel: te damos las semanas que faltan, sesión a sesión, con carrera, estaciones y la descarga final. Sin registro." />;
           // Enlace al hub de fechas de la modalidad (o al calendario general si el hub aún no está publicado)
           case "hub-link": return hub ? <p key={i} className="art-hub">Todas las fechas, con recinto e inscripción: <a href={hub.href}>{hub.label}</a>.</p> : null;
           case "races": return races?.length

@@ -20,9 +20,9 @@ const CITY_NOTES = {
   murcia: "En Murcia el clima seco permite entrenar fuera casi todo el año. Para las estaciones con peso, busca box con trineo: no todos lo tienen.",
   alicante: "La provincia de Alicante es de las que más carreras híbridas tiene en el calendario, entre DEKA y carreras de obstáculos, así que puedes encadenar varias sin salir de casa.",
   malaga: "En la provincia de Málaga hay HYROX y DEKA en el calendario de 2027, además de competiciones de box, así que se puede competir sin salir de la Costa del Sol.",
-  zaragoza: "Zaragoza acoge el Hyatlón H8 de la Federación Española de Triatlón a final de noviembre de 2026, en la Feria de Zaragoza.",
+  zaragoza: "Zaragoza cierra el circuito Hyatlón de la Federación Española de Triatlón: el H8 vuelve del 12 al 14 de noviembre de 2027.",
   bilbao: "Desde Bilbao, la HYROX de la temporada queda a un paso, en Barakaldo, y los montes de alrededor, como el Pagasarri, dan desnivel de sobra para preparar una OCR.",
-  vigo: "Vigo es la ciudad gallega con más actividad híbrida: el IFEVI acoge el Hybrid Day de diciembre de 2026 y el DEKA de junio de 2027.",
+  vigo: "Vigo es la ciudad gallega con más actividad híbrida: el IFEVI acogió el Hybrid Day en diciembre de 2026 y recibe el DEKA del 26 y 27 de junio de 2027.",
 };
 
 // Las cuatro ciudades que más tiran en Search Console: un texto propio más largo, sin fechas

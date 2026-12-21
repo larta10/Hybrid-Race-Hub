@@ -15,15 +15,17 @@ import { hubModalities } from "../lib/modalities";
 import { HYBRID_CITIES, raceMatchesCity } from "../lib/hybrid-cities";
 import { fechaLarga } from "../lib/dates";
 import { withOfficialUrl } from "../lib/race-links";
+import RACE_REDIRECTS from "../lib/race-redirects.json";
 
 // El HTML sale ya con todas las carreras futuras (ISR cada hora): Google ve el calendario
 // sin ejecutar JS y los filtros trabajan en el navegador sobre estos datos, sin más consultas.
 export async function getStaticProps() {
   const races = (await fetchUpcomingRaces()).map(withOfficialUrl);
   const today = todayISO();
-  const d60 = new Date(Date.now() - 60 * 864e5).toISOString().slice(0, 10);
-  // Celebradas en los últimos 60 días: sus fichas siguen indexables y se enlazan desde aquí
-  const recent = (await fetchAllRaces()).filter(r => { const e = raceEndDate(r) || ""; return e < today && e >= d60; })
+  const d365 = new Date(Date.now() - 365 * 864e5).toISOString().slice(0, 10);
+  // Celebradas en el último año (sin las que redirigen a su nueva edición): van plegadas tras
+  // "Ver pruebas ya celebradas", en la misma URL, y sus fichas siguen indexables
+  const recent = (await fetchAllRaces()).filter(r => { const e = raceEndDate(r) || ""; return e < today && e >= d365 && !RACE_REDIRECTS[r.slug]; })
     .sort((a, b) => b.fecha_iso.localeCompare(a.fecha_iso))
     .map(r => ({ slug: r.slug, nombre: r.nombre, fecha_iso: r.fecha_iso, municipio: r.municipio || null }));
   return {
@@ -31,7 +33,7 @@ export async function getStaticProps() {
       races, season: seasonLabel(), today, recent,
       months: monthsWithCounts(races, today).map(m => ({ key: m.key, href: m.href, label: m.label, n: m.count })),
       hubs: hubModalities(races).map(m => ({ href: m.hub, label: m.fixedHub ? m.hubLabel : `Carreras ${m.name} en España`, n: m.count })),
-      regions: HYBRID_CITIES.map(c => ({ slug: c.slug, en: c.en || `en ${c.name}`, n: races.filter(r => raceMatchesCity(r, c)).length })).filter(c => c.n > 0),
+      regions: HYBRID_CITIES.map(c => ({ slug: c.slug, en: c.en || `en ${c.name}`, kind: c.kind, n: races.filter(r => raceMatchesCity(r, c)).length })),
     },
     revalidate: 3600,
   };
@@ -157,8 +159,8 @@ export default function Calendario({ races = [], season, today, recent = [], mon
   return (
     <>
       <Head>
-        <title>{pageTitle(`Calendario de carreras híbridas ${season} por mes`)}</title>
-        <meta name="description" content="Todas las carreras híbridas de España en un calendario: HYROX, OCR, Spartan y DEKA. Filtra por comunidad, mes y formato y guarda la fecha en tu agenda." />
+        <title>{pageTitle(`Calendario de carreras híbridas ${season} en España`)}</title>
+        <meta name="description" content={`${races.length} carreras híbridas con fecha en España: HYROX, DEKA, Hyatlón, HURBAX, ATHX y OCR. Filtra por comunidad y mes, y prepara la tuya con un plan gratis.`} />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="robots" content={ROBOTS_INDEX} />
         <link rel="canonical" href={`${SITE_URL}/calendario`} />
@@ -181,7 +183,21 @@ export default function Calendario({ races = [], season, today, recent = [], mon
 
       <main className="cal" id="contenido">
         <Breadcrumbs items={[{ name: "Inicio", href: "/" }, { name: "Calendario" }]} />
-        <h1 className="cal-h1">Calendario de carreras híbridas {season}</h1>
+        <h1 className="cal-h1">Calendario de carreras híbridas {season} en España</h1>
+        <div className="cal-intro">
+          <p>
+            Aquí están las {races.length} carreras híbridas con fecha que quedan en España, de la más próxima a la más lejana: HYROX, DEKA,
+            Hyatlón, HURBAX, ATHX, Spartan y carreras de obstáculos. Cada una lleva a su ficha, con la sede, el precio que publica el
+            organizador, el estado de la inscripción y el enlace a la web oficial, que es donde se paga.
+          </p>
+          <p>
+            Filtra por comunidad, modalidad o mes, o busca tu ciudad. Si es tu primera, mira primero el formato: un DEKA FIT o una OCR corta
+            se preparan en dos o tres meses; una HYROX individual pide más. Las fechas de HYROX tienen su propia página, el{" "}
+            <a href="/blog/calendario-hyrox-espana-2027">calendario HYROX España 2027</a>, y cuando elijas carrera, el{" "}
+            <a href="/plan-entrenamiento-hyrox">plan de entrenamiento gratis</a> te cuenta las semanas que faltan. Debajo del listado tienes
+            todas las comunidades y todos los meses de {season}.
+          </p>
+        </div>
 
         <div className="cal-filters">
           <label className="cal-search">
@@ -222,18 +238,22 @@ export default function Calendario({ races = [], season, today, recent = [], mon
           <ul className="city-links city-links--long">
             {hubs.map(h => <li key={h.href}><a href={h.href}>{h.label} ({h.n})</a></li>)}
           </ul>
-          <h2 id="por-zona">Carreras híbridas por zona</h2>
+          <h2 id="por-zona">Carreras híbridas por comunidad</h2>
           <ul className="city-links city-links--long">
-            {regions.map(r => <li key={r.slug}><a href={`/carreras-hibridas/${r.slug}`}>Carreras híbridas {r.en} ({r.n})</a></li>)}
+            {regions.filter(r => r.kind === "comunidad" || r.slug === "madrid").sort((a, b) => b.n - a.n).map(r => <li key={r.slug}><a href={`/carreras-hibridas/${r.slug}`}>Carreras híbridas {r.en} ({r.n})</a></li>)}
+          </ul>
+          <h2 id="por-ciudad">Por ciudad</h2>
+          <ul className="city-links city-links--long">
+            {regions.filter(r => r.kind === "ciudad" && r.slug !== "madrid").map(r => <li key={r.slug}><a href={`/carreras-hibridas/${r.slug}`}>Carreras híbridas {r.en} ({r.n})</a></li>)}
           </ul>
           {recent.length > 0 && (
-            <>
-              <h2 id="celebradas">Celebradas en los últimos 60 días</h2>
-              <p>Cada ficha tiene el aviso de que la edición ya se celebró y, si ya hay fecha, el enlace a la próxima edición.</p>
+            <details className="cal-past" id="celebradas">
+              <summary>Ver pruebas ya celebradas ({recent.length})</summary>
+              <p>Cada ficha tiene el aviso de que la edición ya se celebró y pruebas parecidas con fecha. Las que ya tienen nueva edición llevan directamente a ella.</p>
               <ul className="plain-list">
                 {recent.map(r => <li key={r.slug}><a href={`/carreras/${r.slug}`}>{r.nombre}</a> · {fechaLarga(r.fecha_iso)}{r.municipio ? ` · ${r.municipio}` : ""}</li>)}
               </ul>
-            </>
+            </details>
           )}
         </section>
       </main>

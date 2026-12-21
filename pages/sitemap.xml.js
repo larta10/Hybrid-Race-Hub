@@ -1,3 +1,4 @@
+import RACE_REDIRECTS from "../lib/race-redirects.json";
 import { allSummaries, PER_PAGE } from "../lib/blog";
 import { CATEGORIES } from "../lib/blog-categories";
 import { SUPABASE_URL, ANON_KEY } from "../lib/shared";
@@ -14,13 +15,13 @@ const BASE = `${SITE_URL}`;
 // Última modificación real del contenido o de las metas de cada plantilla estática.
 // Actualiza la fecha cuando cambies el texto visible o el title/description de la página.
 const STATIC_LASTMOD = {
-  "/que-es-una-carrera-hibrida": "2026-11-12",
-  "/plan-entrenamiento-hyrox": "2026-11-11",
+  "/que-es-una-carrera-hibrida": "2026-12-21",
+  "/plan-entrenamiento-hyrox": "2026-12-21",
   "/plan-entrenamiento-hyrox/principiantes": "2026-11-11",
   "/plan-entrenamiento-hyrox/12-semanas": "2026-11-11",
   "/plan-entrenamiento-hyrox/dobles": "2026-11-11",
   "/plan-entrenamiento-ocr": "2026-11-11",
-  "/centros-entrenamiento": "2026-11-12",
+  "/centros-entrenamiento": "2026-12-21",
   "/calculadora-hyrox": "2026-10-27",
   "/race-hub": "2026-10-27",
   "/productos": "2026-11-10",
@@ -29,13 +30,13 @@ const STATIC_LASTMOD = {
   "/politica-cookies": "2026-10-27",
   "/como-verificamos-las-carreras": "2026-11-03",
   "/organizadores": "2026-11-03",
-  "/carreras-hibridas": "2026-11-03",
+  "/carreras-hibridas": "2026-12-21",
   "/privacidad": "2026-11-03",
   "/aviso-legal": "2026-11-03",
 };
 const RANKINGS_LASTMOD = "2026-11-10"; // guías de material (antes rankings)
 // Fecha del último cambio de las plantillas de home, calendario y regiones
-const TEMPLATE_LASTMOD = "2026-11-12";
+const TEMPLATE_LASTMOD = "2026-12-21";
 
 const PRODUCT_SLUGS = [
   "relojes",
@@ -73,9 +74,10 @@ export async function getServerSideProps({ res }) {
   const newest = posts.reduce((m, p) => (p.updated > m ? p.updated : m), "2026-01-01");
   const blogPages = Math.max(1, Math.ceil((posts.length - 1) / PER_PAGE));
   const races = await fetchUpcomingRaces();
-  // Fichas indexables: futuras y pasadas hace menos de 60 días (después llevan noindex)
-  const d60 = new Date(Date.now() - 60 * 864e5).toISOString().slice(0, 10);
-  const fichas = (await fetchAllRaces()).filter(r => r.slug && (raceEndDate(r) || "") >= d60);
+  // Fichas indexables: futuras y celebradas hace menos de un año (después llevan noindex),
+  // sin las que redirigen con 301 a su nueva edición (lib/race-redirects.json)
+  const d365 = new Date(Date.now() - 365 * 864e5).toISOString().slice(0, 10);
+  const fichas = (await fetchAllRaces()).filter(r => r.slug && (raceEndDate(r) || "") >= d365 && !RACE_REDIRECTS[r.slug]);
   const months = monthsWithCounts(races, todayISO()).filter(m => m.count >= MIN_MONTH_RACES);
   const hubs = hubModalities(races).filter(m => !m.fixedHub);
   const racesLastmod = max(lastUpdated(races), TEMPLATE_LASTMOD);
@@ -126,8 +128,8 @@ export async function getServerSideProps({ res }) {
       changefreq: "weekly",
       priority: "0.7",
     })),
-    // Calendario por meses (solo meses con 3 o más carreras; el resto lleva noindex)
-    ...months.map((m) => ({ loc: `${BASE}${m.href}`, lastmod: racesLastmod, changefreq: "daily", priority: "0.7" })),
+    // Calendario por meses (solo meses con carreras; los vacíos llevan noindex). lastmod: último cambio de las carreras del mes
+    ...months.map((m) => ({ loc: `${BASE}${m.href}`, lastmod: max(lastUpdated(races.filter((r) => (r.fecha_iso || "").startsWith(m.key))), TEMPLATE_LASTMOD), changefreq: "daily", priority: "0.7" })),
     // Hubs por modalidad (3 o más carreras futuras)
     ...hubs.map((m) => ({ loc: `${BASE}${m.hub}`, lastmod: racesLastmod, changefreq: "daily", priority: "0.7" })),
 
