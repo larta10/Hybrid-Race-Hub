@@ -1,0 +1,105 @@
+{
+  "id": "q15-burpee-broad-jump",
+  "fecha": "2027-01-05",
+  "hora": "19:00",
+  "tipo": "tecnica",
+  "pilar": "estaciones",
+  "duracion_objetivo": 28,
+  "gancho": "80 metros de burpees: el *truco*",
+  "escenas": [
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "ilustracion": {
+        "clave": "burpee-broad-jump"
+      },
+      "texto": []
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "ilustracion": {
+        "clave": "burpee-broad-jump"
+      },
+      "texto": [
+        "Saltos medianos, no largos"
+      ]
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "Cae y baja en el mismo gesto"
+      ],
+      "tecnica": {
+        "pose": "burpee_broad_jump",
+        "comparar": false,
+        "marcas": [
+          {
+            "tipo": "trayectoria"
+          }
+        ]
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "ilustracion": {
+        "clave": "burpee-broad-jump"
+      },
+      "texto": [
+        "Ritmo de metrónomo"
+      ]
+    }
+  ],
+  "conclusion": [
+    "Ritmo,",
+    "no *distancia*"
+  ],
+  "aplicacion": [
+    "Saltos medianos y repetibles",
+    "Aterriza y baja sin pausa",
+    "Respira en cada subida"
+  ],
+  "narracion": {
+    "escenas": [
+      "Ochenta metros de burpees con salto. El truco no es saltar lejos.",
+      "Saltos medianos, que puedas repetir igual de principio a fin.",
+      "Cae del salto y baja al suelo en el mismo gesto, sin quedarte de pie.",
+      "Y busca un ritmo de metrónomo: respira en cada subida."
+    ],
+    "conclusion": "Ritmo, no distancia.",
+    "aplicacion": "Saltos medianos, aterriza y baja sin pausa, y respira en cada subida.",
+    "cierre": "Pruébalo esta semana."
+  },
+  "ilustracion_final": {
+    "clave": "burpee-broad-jump"
+  },
+  "tarjeta_final": {
+    "titulo": "Guárdalo",
+    "lineas": [
+      "hybridracehub.com/blog/que-es-hyrox",
+      "(enlace en la bio)"
+    ]
+  },
+  "musica": "auto",
+  "portada_segundo": 0.8,
+  "caption": "Los burpee broad jumps de HYROX son 80 m. Saltar al máximo en los primeros metros es la forma más rápida de pararte a mitad.\n\nSaltos medianos y repetibles, aterrizaje con las rodillas suaves y bajada al suelo en el mismo gesto. Busca un ritmo constante y respira en cada subida.\n\n¿Cuánto tardas en los 80 m?\n\nLas 8 estaciones de HYROX, explicadas: hybridracehub.com/blog/que-es-hyrox (enlace en la bio).",
+  "hashtags": [
+    "#burpees",
+    "#hyrox",
+    "#tecnicahyrox",
+    "#entrenamientohibrido"
+  ],
+  "url_destino": "/blog/que-es-hyrox",
+  "referencias": [],
+  "qa_ok": false
+}

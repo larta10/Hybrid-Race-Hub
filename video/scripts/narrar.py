@@ -336,27 +336,44 @@ def alinear_frase(modelo, wav: Path, texto: str, t0: float, t1: float) -> tuple[
     return pal, ctl
 
 
+# edge-tts: velocidad por tipo de bloque (entre -5 % y 0 %), para que el ritmo no sea plano
+RATE_POR_TIPO = {"gancho": "+0%", "texto": "-3%", "grafica": "-5%", "conclusion": "-2%", "aplicacion": "-4%", "cierre": "-1%"}
+
+
 def narrar(reel_id: str, forzar=False, voz_path: Path | None = None):
+    """Narra con la voz de voz.json; si es edge-tts y falla (red, servicio caído), repite con la voz de reserva
+    ("reserva" en voz.json, Piper es_ES con alineación forzada por Whisper)."""
+    voz_cfg = cargar(voz_path or REELS / "voz.json")
+    try:
+        _narrar(reel_id, forzar, voz_cfg)
+    except Exception as e:  # noqa: BLE001
+        if voz_cfg.get("motor") != "edge" or not voz_cfg.get("reserva"):
+            raise
+        print(f"{reel_id}: edge-tts falló ({e}). Uso la voz de reserva: {voz_cfg['reserva'].get('modelo') or voz_cfg['reserva'].get('voz')}")
+        _narrar(reel_id, forzar, voz_cfg["reserva"])
+
+
+def _narrar(reel_id: str, forzar: bool, voz_cfg: dict):
     reel_path = REELS / f"{reel_id}.json"
+    if not reel_path.exists():  # cola diaria de Reels (instagram/queue/)
+        reel_path = ROOT / "instagram" / "queue" / f"{reel_id}.json"
     reel = cargar(reel_path)
     if not reel.get("narracion"):
         print(f"{reel_id}: sin narración en el guion")
         return
     import motores
 
-    voz_cfg = cargar(voz_path or REELS / "voz.json")
+    es_edge = voz_cfg.get("motor") == "edge"
     dic = motores.diccionario(cargar(REELS / "pronunciacion.json"), voz_cfg)
     # Pronunciación propia del guion (solo cambia la huella de los reels que la usan)
     dic = {**dic, **reel.get("pronunciacion", {})}
-    h = huella(reel, voz_para_huella(voz_cfg), dic)
+    h = huella(reel, {**voz_para_huella(voz_cfg), **({"voz": motores.voz_edge(voz_cfg), "rates": RATE_POR_TIPO} if es_edge else {})}, dic)
     AUDIO.mkdir(parents=True, exist_ok=True)
     mp3 = AUDIO / f"{reel_id}.mp3"
     words_p = AUDIO / f"{reel_id}.words.json"
     if not forzar and mp3.exists() and words_p.exists() and cargar(words_p).get("hash") == h:
         print(f"{reel_id}: audio al día ({h})")
         return
-
-    from faster_whisper import WhisperModel
 
     voz = motores.cargar_motor(voz_cfg)
     tmp = Path(tempfile.mkdtemp(prefix="narra-"))
@@ -369,12 +386,16 @@ def narrar(reel_id: str, forzar=False, voz_path: Path | None = None):
         s["desde"] = t
         partes = motores.trozos(s["texto"], voz_cfg)
         for k, (f, pausa) in enumerate(partes):
-            sr_, data = motores.sintetizar_frase(voz, voz_cfg, fonetica(f.replace("*", ""), dic))
+            tiempos = None
+            if es_edge:
+                sr_, data, tiempos = motores.sintetizar_edge(voz, voz_cfg, fonetica(f.replace("*", ""), dic), RATE_POR_TIPO.get(s["tipo"]))
+            else:
+                sr_, data = motores.sintetizar_frase(voz, voz_cfg, fonetica(f.replace("*", ""), dic))
             sr = sr or sr_
             dur = len(data) / 2 / sr
             wav = tmp / f"f{len(lista_frases)}.wav"
             escribir_wav(wav, sr, data)
-            lista_frases.append({"seg": idx, "texto": f, "desde": t, "hasta": t + dur, "wav": wav})
+            lista_frases.append({"seg": idx, "texto": f, "desde": t, "hasta": t + dur, "wav": wav, "tiempos": tiempos})
             pcm += data
             t += dur
             if k < len(partes) - 1:  # pausa según la puntuación; tras la última, la de cambio de escena
@@ -397,12 +418,24 @@ def narrar(reel_id: str, forzar=False, voz_path: Path | None = None):
     crudo = tmp / "crudo.wav"
     escribir_wav(crudo, sr, pcm)
 
-    # Alineación frase a frase (los tiempos no cambian con el postproceso)
-    modelo = WhisperModel(MODELO_ALINEACION, device="cpu", compute_type="int8", download_root=str(WHISPER_DIR))
+    # Alineación frase a frase (los tiempos no cambian con el postproceso). Con edge-tts los tiempos vienen del
+    # propio servicio (WordBoundary); con Piper o Kokoro, alineación forzada con faster-whisper.
+    modelo = None
+    if not es_edge:
+        from faster_whisper import WhisperModel
+
+        modelo = WhisperModel(MODELO_ALINEACION, device="cpu", compute_type="int8", download_root=str(WHISPER_DIR))
     palabras = []
     controles = []
     for fi, f in enumerate(lista_frases):
-        pal, ctl = alinear_frase(modelo, f["wav"], f["texto"], f["desde"], f["hasta"])
+        if es_edge:
+            trans = [{"w": x["w"], "desde": f["desde"] + x["desde"], "hasta": f["desde"] + x["hasta"]} for x in f["tiempos"]]
+            orig = f["texto"].split()
+            pal = ajustar(alinear(orig, trans, f["desde"], f["hasta"]), f["desde"], f["hasta"])
+            ctl = {**control(pal, trans), "coincidencia": coincidencia(orig, trans), "intento": "edge-wordboundary",
+                   "transcripcion": " ".join(x["w"] for x in trans)}
+        else:
+            pal, ctl = alinear_frase(modelo, f["wav"], f["texto"], f["desde"], f["hasta"])
         controles.append({"frase": fi, **{k: v for k, v in ctl.items() if k != "transcripcion"}})
         if not ctl["ok"]:
             print(f"   AVISO frase {fi + 1} \"{f['texto']}\": {ctl}")

@@ -1,0 +1,109 @@
+{
+  "id": "q11-proteina-1-6",
+  "fecha": "2027-01-01",
+  "hora": "19:00",
+  "tipo": "ciencia",
+  "pilar": "nutricion",
+  "duracion_objetivo": 28,
+  "gancho": "¿Cuánta proteína *de verdad*?",
+  "escenas": [
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "ilustracion": {
+        "clave": "nutricion"
+      },
+      "texto": []
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "ilustracion": {
+        "clave": "sentadilla"
+      },
+      "texto": [
+        "Más proteína, ¿más músculo?"
+      ]
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "ilustracion": {
+        "clave": "nutricion"
+      },
+      "texto": [],
+      "grafica": {
+        "tipo": "contador",
+        "titulo": "A partir de aquí, nada extra",
+        "subtitulo": "49 ensayos, 1.863 personas que entrenaban fuerza",
+        "etiqueta": "estudio",
+        "fuente": "Morton et al., 2018, Br J Sports Med",
+        "valor": 1.6,
+        "unidad": "g/kg/día",
+        "texto": "Más allá de unos 1,6 g por kilo y día, las ganancias de músculo dejaron de crecer."
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "ilustracion": {
+        "clave": "nutricion"
+      },
+      "texto": [
+        "Repartida en tres o cuatro comidas"
+      ]
+    }
+  ],
+  "conclusion": [
+    "Llega a la cifra,",
+    "no hace falta *más*"
+  ],
+  "aplicacion": [
+    "Unos 1,6 g por kilo al día",
+    "Reparte en tres o cuatro tomas",
+    "Comida antes que batidos"
+  ],
+  "narracion": {
+    "escenas": [
+      "¿Cuánta proteína necesitas de verdad si entrenas fuerza?",
+      "Más proteína no siempre es más músculo.",
+      "Un metaanálisis de cuarenta y nueve ensayos vio que, por encima de uno coma seis gramos por kilo al día, las ganancias dejaban de crecer.",
+      "Para una persona de setenta kilos, unos ciento diez gramos al día, repartidos en varias comidas."
+    ],
+    "conclusion": "Llega a la cifra. No hace falta más.",
+    "aplicacion": "Unos uno coma seis gramos por kilo al día, repartidos en tres o cuatro tomas, mejor con comida.",
+    "cierre": "Guárdalo para tu próxima compra."
+  },
+  "ilustracion_final": {
+    "clave": "nutricion"
+  },
+  "tarjeta_final": {
+    "titulo": "Guárdalo",
+    "lineas": [
+      "hybridracehub.com/plan-entrenamiento-hyrox",
+      "(enlace en la bio)"
+    ]
+  },
+  "musica": "auto",
+  "portada_segundo": 0.8,
+  "caption": "Un metaanálisis de 2018 con 49 ensayos y 1.863 personas que entrenaban fuerza encontró que añadir proteína mejora algo las ganancias de músculo y fuerza, pero con un techo: por encima de unos 1,6 g por kilo de peso y día, las ganancias de masa muscular dejaron de aumentar.\n\nPara 70 kg, unos 110-115 g al día, sumando comida y suplementos.\n\nLimitaciones: el intervalo de confianza llega hasta unos 2,2 g/kg en algunos casos y el efecto en rendimiento híbrido no se ha medido.\n\n¿Llegas a esa cifra?\n\nPlan de entrenamiento gratis para tu próxima carrera: hybridracehub.com/plan-entrenamiento-hyrox (enlace en la bio).\n\nFuente:\nMorton RW, et al. (2018). A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength. Br J Sports Med, 52(6):376-384. PMID 28698222",
+  "hashtags": [
+    "#proteina",
+    "#nutriciondeportiva",
+    "#hyrox",
+    "#entrenamientodefuerza"
+  ],
+  "url_destino": "/plan-entrenamiento-hyrox",
+  "referencias": [
+    "Morton RW, et al. (2018). A systematic review, meta-analysis and meta-regression of the effect of protein supplementation on resistance training-induced gains in muscle mass and strength. Br J Sports Med, 52(6):376-384. PMID 28698222"
+  ],
+  "qa_ok": false
+}

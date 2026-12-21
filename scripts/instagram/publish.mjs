@@ -1,5 +1,7 @@
-// Publica el contenido del día en Instagram (Graph API): el Reel del tema si está listo y, si no
-// lo está o falla, el carrusel del mismo tema (instagram/posts) o el del calendario.
+// Publica el contenido del día en Instagram (Graph API). Orden:
+//  1. El Reel de la cola diaria (instagram/queue, uno por día a las 19:00 de Madrid).
+//  2. Si no hay cola o falla: el Reel del tema si está listo y, si no, el carrusel (instagram/posts) o el del calendario.
+// Cualquier fallo, la cola vacía o un día sin publicar manda un email a hola@hybridracehub.com (lib/alertas.mjs).
 // GitHub Actions lo ejecuta cada día; en local: DRY_RUN=true node scripts/instagram/publish.mjs
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
@@ -10,6 +12,9 @@ import { loadPosts, buildCalendarPost, fullCaption } from "./lib/posts.mjs";
 import { loadReels, reelReady, calendarReady } from "./lib/reels.mjs";
 import { renderPost } from "./render.mjs";
 import { sendReserveEmail } from "./lib/reserve.mjs";
+import { enviarAlerta } from "./lib/alertas.mjs";
+import { reelDeHoy, diasDeCola } from "./lib/cola.mjs";
+import { tokenVigente } from "./token.mjs";
 
 const VIDEO_DAYS_KEPT = 14;
 const REEL_TIMEOUT_MIN = 15;
@@ -26,6 +31,7 @@ const addDays = (iso, n) => {
   d.setUTCDate(d.getUTCDate() + n);
   return d.toISOString().slice(0, 10);
 };
+const madridHour = (d = new Date()) => Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Madrid", hour: "2-digit", hour12: false }).format(d));
 const weekday = (iso) => new Date(`${iso}T12:00:00Z`).getUTCDay(); // 0 = domingo
 
 // IG_DATE simula otro día, solo en pruebas (DRY_RUN): en real siempre manda la fecha de hoy
@@ -170,7 +176,7 @@ async function publishReel(reel, videoUrl, coverUrl) {
  * Intenta el Reel del día. Devuelve true si queda hecho (publicado, o subido en DRY_RUN).
  * Si falla, registra el fallo con tipo 'reel' y devuelve false para que salga el carrusel.
  */
-async function tryReel(topicId, reel, listo) {
+async function tryReel(topicId, reel, listo, { alertar = false } = {}) {
   const t0 = Date.now();
   try {
     const r = await renderReelFor(reel, { exigirClips: !DRY_RUN });
@@ -195,6 +201,11 @@ async function tryReel(topicId, reel, listo) {
   } catch (e) {
     console.warn(`AVISO: el reel ha fallado (${e.message}). Se publica el carrusel del mismo tema.`);
     await logRun(topicId, "failed", { tipo: "reel", error: String(e.message).slice(0, 2000) });
+    if (alertar) await enviarAlerta(`falló el Reel ${reel.id}`, `El Reel programado para ${TODAY} (${reel.id}) ha fallado:
+
+${e.message}
+
+Se intenta publicar un carrusel en su lugar.`, { dryRun: DRY_RUN });
     return false;
   }
 }
@@ -276,6 +287,18 @@ async function main() {
   console.log(`Fecha (Madrid): ${TODAY} · pilar del día: ${PILAR_DEL_DIA}${DRY_RUN ? " · DRY_RUN" : ""}`);
   if (!DRY_RUN) console.log(`Token ${mask(process.env.IG_ACCESS_TOKEN)} · cuenta ${process.env.IG_USER_ID || "(sin IG_USER_ID)"}`);
 
+  // Dos cron (17:00 y 18:00 UTC) cubren las 19:00 de Madrid en invierno y en verano: el que llega antes de hora no hace nada
+  if (!DRY_RUN && process.env.GITHUB_EVENT_NAME === "schedule" && madridHour() < 19) {
+    console.log(`Son las ${madridHour()}:xx en Madrid: se publica a partir de las 19:00. Nada que hacer en esta ejecución.`);
+    return;
+  }
+  // El token vigente está en Supabase (app_secrets, lo renueva instagram-token.yml); si no, el secreto de GitHub
+  try {
+    const t = await tokenVigente();
+    if (t) process.env.IG_ACCESS_TOKEN = t;
+  } catch (e) {
+    console.warn(`No se pudo leer app_secrets (${e.message}); se usa IG_ACCESS_TOKEN`);
+  }
   const published = await publishedIds();
   // Los reels especiales (ids "x…", scripts/instagram/publish-extra.mjs) no cuentan como publicación del día
   if (published.some((r) => r.fecha === TODAY && !/^x\d/.test(r.post_id))) {
@@ -284,6 +307,18 @@ async function main() {
   }
   const done = new Set(published.map((r) => r.post_id));
   const posts = loadPosts();
+
+  // ---- 1. Cola diaria de Reels ----
+  const qreel = reelDeHoy(TODAY, done);
+  const quedan = diasDeCola(TODAY, done);
+  if (quedan <= 5 && DOW === 0) await enviarAlerta(`quedan ${quedan} días de Reels en la cola`, `La cola de instagram/queue se acaba en ${quedan} días. Genera la siguiente tanda con scripts/instagram/build-queue.mjs.`, { dryRun: DRY_RUN });
+  if (qreel) {
+    console.log(`Reel de la cola: ${qreel.id} (${qreel.tipo}, programado para ${qreel.fecha})`);
+    if (await tryReel(qreel.id, qreel, true, { alertar: true })) {
+      await cleanupOldVideos();
+      return;
+    }
+  }
 
   let post = null;
   if (PILAR_DEL_DIA === "calendario") {
@@ -294,6 +329,7 @@ async function main() {
   if (!post) post = pickStatic(posts, done, PILAR_DEL_DIA === "calendario" ? null : PILAR_DEL_DIA);
   if (!post) {
     console.log("No quedan posts sin publicar.");
+    await enviarAlerta(`hoy (${TODAY}) no se ha publicado nada`, "No hay Reel en la cola para hoy ni carruseles pendientes. Genera más contenido (scripts/instagram/build-queue.mjs) para que la cuenta no se pare.", { dryRun: DRY_RUN });
     await checkReserve(posts, done);
     return;
   }
@@ -340,6 +376,9 @@ async function main() {
   } catch (e) {
     console.error(`ERROR: ${e.message}`);
     await logRun(post.id, "failed", { error: String(e.message).slice(0, 2000) });
+    await enviarAlerta(`falló la publicación del ${TODAY}`, `No se pudo publicar ${post.id}:
+
+${e.message}`, { dryRun: DRY_RUN });
     process.exitCode = 1;
     return;
   }
@@ -347,7 +386,10 @@ async function main() {
   await checkReserve(posts, done);
 }
 
-main().catch((e) => {
+main().catch(async (e) => {
   console.error(`ERROR: ${e.message}`);
+  await enviarAlerta(`error al publicar (${TODAY})`, `El script de publicación ha fallado:
+
+${e.stack || e.message}`, { dryRun: DRY_RUN });
   process.exit(1);
 });

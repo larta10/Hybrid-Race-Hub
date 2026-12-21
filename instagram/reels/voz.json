@@ -1,10 +1,19 @@
 {
-  "motor": "kokoro",
-  "voz": "em_alex",
-  "velocidad": 0.9,
-  "pausa_frases": 0.22,
+  "motor": "edge",
+  "voz": "es-ES-AlvaroNeural",
+  "velocidad": "-3%",
+  "tono": "+0Hz",
+  "pausa_frases": 0.25,
   "whisper": "small",
   "activa": true,
-  "licencia": "Kokoro-82M: pesos Apache-2.0; modelo base StyleTTS2-LJSpeech (código MIT, datos LJSpeech de dominio público); datos de entrenamiento permisivos o sin copyright según su model card. Programas: kokoro-onnx (MIT), onnxruntime (MIT), espeak-ng y phonemizer (GPL-3.0, solo se ejecutan). Ver instagram/reels/VOCES.md",
+  "reserva": {
+    "motor": "piper",
+    "modelo": "es_ES-davefx-medium",
+    "length_scale": 1.05,
+    "noise_scale": 0.6,
+    "noise_w": 0.8,
+    "dividir_comas": true
+  },
+  "licencia": "Voz principal: edge-tts (MIT) con las voces neuronales es-ES de Microsoft Edge, gratis y sin clave. edge-tts no ofrece en es-ES voces Multilingual ni HD (solo Alvaro, Elvira y Ximena); se elige AlvaroNeural, cambiable con la variable de entorno TTS_VOICE. Reserva automática si edge-tts falla: Piper es_ES-davefx-medium (piper-tts MIT; licencia de la voz en su MODEL_CARD de rhasspy/piper-voices) con alineación por Whisper. Muestras de todas en instagram/voice-samples/.",
   "atribucion": null
 }

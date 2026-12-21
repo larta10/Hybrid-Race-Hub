@@ -1,0 +1,687 @@
+{
+ "hash": "48589c52ff5dd062",
+ "voz": "edge-es-ES-AlvaroNeural",
+ "duracion": 35.016,
+ "segmentos": [
+  {
+   "tipo": "gancho",
+   "i": 0,
+   "desde": 0.0,
+   "voz_desde": 0.0,
+   "voz_hasta": 3.912,
+   "hasta": 4.162,
+   "transcripcion": "Si una Jáirocs te parece mucho prueba un Deca"
+  },
+  {
+   "tipo": "texto",
+   "i": 1,
+   "desde": 4.162,
+   "voz_desde": 4.162,
+   "voz_hasta": 9.058,
+   "hasta": 9.308,
+   "transcripcion": "Diez zonas de trabajo con quinientos metros de carrera entre una y otra"
+  },
+  {
+   "tipo": "texto",
+   "i": 2,
+   "desde": 9.308,
+   "voz_desde": 9.308,
+   "voz_hasta": 16.58,
+   "hasta": 16.83,
+   "transcripcion": "En dos mil veintisiete hay Deca en Torremolinos Toledo Barcelona Valencia Ibiza y Sevilla"
+  },
+  {
+   "tipo": "texto",
+   "i": 3,
+   "desde": 16.83,
+   "voz_desde": 16.83,
+   "voz_hasta": 21.534,
+   "hasta": 21.784,
+   "transcripcion": "Y en Vigo Madrid Guadalajara Alicante y Tenerife"
+  },
+  {
+   "tipo": "conclusion",
+   "desde": 21.784,
+   "voz_desde": 21.784,
+   "voz_hasta": 23.896,
+   "hasta": 24.146,
+   "transcripcion": "Corto e intenso"
+  },
+  {
+   "tipo": "aplicacion",
+   "desde": 24.146,
+   "voz_desde": 24.146,
+   "voz_hasta": 30.53,
+   "hasta": 30.78,
+   "transcripcion": "Es una buena primera prueba hay formato por equipos y la primera cita es el veintisiete de febrero"
+  },
+  {
+   "tipo": "cierre",
+   "desde": 30.78,
+   "voz_desde": 30.78,
+   "voz_hasta": 33.516,
+   "hasta": 35.016,
+   "transcripcion": "Todas las fechas en la web"
+  }
+ ],
+ "frases": [
+  {
+   "seg": 0,
+   "desde": 0.0,
+   "hasta": 3.912,
+   "texto": "Si una HYROX te parece mucho, prueba un DEKA."
+  },
+  {
+   "seg": 1,
+   "desde": 4.162,
+   "hasta": 9.058,
+   "texto": "Diez zonas de trabajo con quinientos metros de carrera entre una y otra."
+  },
+  {
+   "seg": 2,
+   "desde": 9.308,
+   "hasta": 16.58,
+   "texto": "En dos mil veintisiete hay DEKA en Torremolinos, Toledo, Barcelona, Valencia, Ibiza y Sevilla."
+  },
+  {
+   "seg": 3,
+   "desde": 16.83,
+   "hasta": 21.534,
+   "texto": "Y en Vigo, Madrid, Guadalajara, Alicante y Tenerife."
+  },
+  {
+   "seg": 4,
+   "desde": 21.784,
+   "hasta": 23.896,
+   "texto": "Corto e intenso."
+  },
+  {
+   "seg": 5,
+   "desde": 24.146,
+   "hasta": 30.53,
+   "texto": "Es una buena primera prueba, hay formato por equipos y la primera cita es el veintisiete de febrero."
+  },
+  {
+   "seg": 6,
+   "desde": 30.78,
+   "hasta": 33.516,
+   "texto": "Todas las fechas, en la web."
+  }
+ ],
+ "control": {
+  "frases_ok": 7,
+  "frases": 7,
+  "desfase_medio_ms": 1,
+  "detalle": [
+   {
+    "frase": 0,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 7,
+    "ok": true,
+    "coincidencia": 0.7777777777777778,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 1,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 13,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 2,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 13,
+    "ok": true,
+    "coincidencia": 0.9285714285714286,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 3,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 1,
+    "emparejadas": 8,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 4,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 3,
+    "emparejadas": 3,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 5,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 18,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 6,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 6,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   }
+  ]
+ },
+ "palabras": [
+  {
+   "w": "Si",
+   "desde": 0.1,
+   "hasta": 0.375,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "una",
+   "desde": 0.388,
+   "hasta": 0.525,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "HYROX",
+   "desde": 0.537,
+   "hasta": 1.038,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "te",
+   "desde": 1.05,
+   "hasta": 1.137,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "parece",
+   "desde": 1.15,
+   "hasta": 1.475,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "mucho,",
+   "desde": 1.488,
+   "hasta": 1.9,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "prueba",
+   "desde": 2.138,
+   "hasta": 2.413,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "un",
+   "desde": 2.425,
+   "hasta": 2.55,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "DEKA.",
+   "desde": 2.562,
+   "hasta": 3.763,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "Diez",
+   "desde": 4.263,
+   "hasta": 4.624,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "zonas",
+   "desde": 4.636,
+   "hasta": 4.933,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "de",
+   "desde": 4.946,
+   "hasta": 5.036,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "trabajo",
+   "desde": 5.049,
+   "hasta": 5.487,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "con",
+   "desde": 5.5,
+   "hasta": 5.693,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "quinientos",
+   "desde": 5.706,
+   "hasta": 6.17,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "metros",
+   "desde": 6.183,
+   "hasta": 6.518,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "de",
+   "desde": 6.531,
+   "hasta": 6.608,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "carrera",
+   "desde": 6.621,
+   "hasta": 7.059,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "entre",
+   "desde": 7.072,
+   "hasta": 7.368,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "una",
+   "desde": 7.381,
+   "hasta": 7.613,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "y",
+   "desde": 7.626,
+   "hasta": 7.703,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "otra.",
+   "desde": 7.716,
+   "hasta": 8.916,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "En",
+   "desde": 9.409,
+   "hasta": 9.628,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "dos",
+   "desde": 9.641,
+   "hasta": 9.808,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "mil",
+   "desde": 9.821,
+   "hasta": 9.976,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "veintisiete",
+   "desde": 9.989,
+   "hasta": 10.594,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "hay",
+   "desde": 10.607,
+   "hasta": 10.736,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "DEKA",
+   "desde": 10.749,
+   "hasta": 11.007,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "en",
+   "desde": 11.02,
+   "hasta": 11.123,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "Torremolinos,",
+   "desde": 11.136,
+   "hasta": 11.896,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "Toledo,",
+   "desde": 12.141,
+   "hasta": 12.592,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "Barcelona,",
+   "desde": 12.875,
+   "hasta": 13.455,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "Valencia,",
+   "desde": 13.764,
+   "hasta": 14.319,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "Ibiza",
+   "desde": 14.641,
+   "hasta": 14.963,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "y",
+   "desde": 14.976,
+   "hasta": 15.04,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "Sevilla.",
+   "desde": 15.053,
+   "hasta": 16.253,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "Y",
+   "desde": 16.93,
+   "hasta": 17.11,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "en",
+   "desde": 17.123,
+   "hasta": 17.239,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "Vigo,",
+   "desde": 17.252,
+   "hasta": 17.587,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "Madrid,",
+   "desde": 17.858,
+   "hasta": 18.206,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "Guadalajara,",
+   "desde": 18.476,
+   "hasta": 19.121,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "Alicante",
+   "desde": 19.417,
+   "hasta": 19.92,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "y",
+   "desde": 19.933,
+   "hasta": 19.993,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "Tenerife.",
+   "desde": 19.993,
+   "hasta": 21.193,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "Corto",
+   "desde": 21.884,
+   "hasta": 22.305,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "e",
+   "desde": 22.318,
+   "hasta": 22.378,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "intenso.",
+   "desde": 22.378,
+   "hasta": 23.578,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "Es",
+   "desde": 24.247,
+   "hasta": 24.494,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "una",
+   "desde": 24.507,
+   "hasta": 24.664,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "buena",
+   "desde": 24.677,
+   "hasta": 24.924,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "primera",
+   "desde": 24.937,
+   "hasta": 25.302,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "prueba,",
+   "desde": 25.315,
+   "hasta": 25.705,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "hay",
+   "desde": 25.979,
+   "hasta": 26.148,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "formato",
+   "desde": 26.161,
+   "hasta": 26.591,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "por",
+   "desde": 26.604,
+   "hasta": 26.76,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "equipos",
+   "desde": 26.773,
+   "hasta": 27.216,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "y",
+   "desde": 27.229,
+   "hasta": 27.289,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "la",
+   "desde": 27.289,
+   "hasta": 27.372,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "primera",
+   "desde": 27.385,
+   "hasta": 27.737,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "cita",
+   "desde": 27.75,
+   "hasta": 28.062,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "es",
+   "desde": 28.075,
+   "hasta": 28.218,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "el",
+   "desde": 28.231,
+   "hasta": 28.323,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "veintisiete",
+   "desde": 28.336,
+   "hasta": 28.882,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "de",
+   "desde": 28.896,
+   "hasta": 29.0,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "febrero.",
+   "desde": 29.013,
+   "hasta": 30.213,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "Todas",
+   "desde": 30.88,
+   "hasta": 31.209,
+   "seg": 6,
+   "frase": 6
+  },
+  {
+   "w": "las",
+   "desde": 31.221,
+   "hasta": 31.398,
+   "seg": 6,
+   "frase": 6
+  },
+  {
+   "w": "fechas,",
+   "desde": 31.411,
+   "hasta": 31.878,
+   "seg": 6,
+   "frase": 6
+  },
+  {
+   "w": "en",
+   "desde": 32.105,
+   "hasta": 32.193,
+   "seg": 6,
+   "frase": 6
+  },
+  {
+   "w": "la",
+   "desde": 32.206,
+   "hasta": 32.294,
+   "seg": 6,
+   "frase": 6
+  },
+  {
+   "w": "web.",
+   "desde": 32.307,
+   "hasta": 33.507,
+   "seg": 6,
+   "frase": 6
+  }
+ ]
+}

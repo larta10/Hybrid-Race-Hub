@@ -1,0 +1,750 @@
+{
+ "hash": "73648878c29c9d00",
+ "voz": "edge-es-ES-AlvaroNeural",
+ "duracion": 35.16,
+ "segmentos": [
+  {
+   "tipo": "gancho",
+   "i": 0,
+   "desde": 0.0,
+   "voz_desde": 0.0,
+   "voz_hasta": 3.744,
+   "hasta": 3.994,
+   "transcripcion": "En Jáirocs el que gana no es el más fuerte"
+  },
+  {
+   "tipo": "texto",
+   "i": 1,
+   "desde": 3.994,
+   "voz_desde": 3.994,
+   "voz_hasta": 8.698,
+   "hasta": 8.948,
+   "transcripcion": "Un estudio cronometró a once atletas en una simulación completa"
+  },
+  {
+   "tipo": "grafica",
+   "i": 2,
+   "desde": 8.948,
+   "voz_desde": 8.948,
+   "voz_hasta": 14.396,
+   "hasta": 14.646,
+   "transcripcion": "Pasaron unos cincuenta y un minutos corriendo y unos treinta y tres en las estaciones"
+  },
+  {
+   "tipo": "texto",
+   "i": 3,
+   "desde": 14.646,
+   "voz_desde": 14.646,
+   "voz_hasta": 20.67,
+   "hasta": 20.92,
+   "transcripcion": "Y lo que más se relacionó con el tiempo final fue el consumo máximo de oxígeno el motor"
+  },
+  {
+   "tipo": "conclusion",
+   "desde": 20.92,
+   "voz_desde": 20.92,
+   "voz_hasta": 23.872,
+   "hasta": 24.122,
+   "transcripcion": "Más motor mejor carrera"
+  },
+  {
+   "tipo": "aplicacion",
+   "desde": 24.122,
+   "voz_desde": 24.122,
+   "voz_hasta": 30.65,
+   "hasta": 30.9,
+   "transcripcion": "Corre tres días por semana mete series de un kilómetro y no abandones el fondo por las estaciones"
+  },
+  {
+   "tipo": "cierre",
+   "desde": 30.9,
+   "voz_desde": 30.9,
+   "voz_hasta": 33.66,
+   "hasta": 35.16,
+   "transcripcion": "Guárdalo para tu próximo bloque"
+  }
+ ],
+ "frases": [
+  {
+   "seg": 0,
+   "desde": 0.0,
+   "hasta": 3.744,
+   "texto": "En HYROX, el que gana no es el más fuerte."
+  },
+  {
+   "seg": 1,
+   "desde": 3.994,
+   "hasta": 8.698,
+   "texto": "Un estudio cronometró a once atletas en una simulación completa."
+  },
+  {
+   "seg": 2,
+   "desde": 8.948,
+   "hasta": 14.396,
+   "texto": "Pasaron unos cincuenta y un minutos corriendo y unos treinta y tres en las estaciones."
+  },
+  {
+   "seg": 3,
+   "desde": 14.646,
+   "hasta": 20.67,
+   "texto": "Y lo que más se relacionó con el tiempo final fue el consumo máximo de oxígeno, el motor."
+  },
+  {
+   "seg": 4,
+   "desde": 20.92,
+   "hasta": 23.872,
+   "texto": "Más motor, mejor carrera."
+  },
+  {
+   "seg": 5,
+   "desde": 24.122,
+   "hasta": 30.65,
+   "texto": "Corre tres días por semana, mete series de un kilómetro y no abandones el fondo por las estaciones."
+  },
+  {
+   "seg": 6,
+   "desde": 30.9,
+   "hasta": 33.66,
+   "texto": "Guárdalo para tu próximo bloque."
+  }
+ ],
+ "control": {
+  "frases_ok": 7,
+  "frases": 7,
+  "desfase_medio_ms": 0,
+  "detalle": [
+   {
+    "frase": 0,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 9,
+    "ok": true,
+    "coincidencia": 0.9,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 1,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 1,
+    "emparejadas": 10,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 2,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 15,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 3,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 18,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 4,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 4,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 5,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 18,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 6,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 5,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   }
+  ]
+ },
+ "palabras": [
+  {
+   "w": "En",
+   "desde": 0.1,
+   "hasta": 0.338,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "HYROX,",
+   "desde": 0.35,
+   "hasta": 0.925,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "el",
+   "desde": 1.125,
+   "hasta": 1.25,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "que",
+   "desde": 1.262,
+   "hasta": 1.375,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "gana",
+   "desde": 1.387,
+   "hasta": 1.637,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "no",
+   "desde": 1.65,
+   "hasta": 1.837,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "es",
+   "desde": 1.85,
+   "hasta": 1.975,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "el",
+   "desde": 1.988,
+   "hasta": 2.075,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "más",
+   "desde": 2.087,
+   "hasta": 2.288,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "fuerte.",
+   "desde": 2.3,
+   "hasta": 3.5,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "Un",
+   "desde": 4.094,
+   "hasta": 4.339,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "estudio",
+   "desde": 4.352,
+   "hasta": 4.777,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "cronometró",
+   "desde": 4.79,
+   "hasta": 5.357,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "a",
+   "desde": 5.37,
+   "hasta": 5.43,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "once",
+   "desde": 5.43,
+   "hasta": 5.666,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "atletas",
+   "desde": 5.679,
+   "hasta": 6.207,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "en",
+   "desde": 6.22,
+   "hasta": 6.323,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "una",
+   "desde": 6.336,
+   "hasta": 6.491,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "simulación",
+   "desde": 6.504,
+   "hasta": 7.084,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "completa.",
+   "desde": 7.097,
+   "hasta": 8.297,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "Pasaron",
+   "desde": 9.049,
+   "hasta": 9.51,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "unos",
+   "desde": 9.523,
+   "hasta": 9.747,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "cincuenta",
+   "desde": 9.76,
+   "hasta": 10.207,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "y",
+   "desde": 10.22,
+   "hasta": 10.299,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "un",
+   "desde": 10.312,
+   "hasta": 10.418,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "minutos",
+   "desde": 10.431,
+   "hasta": 10.812,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "corriendo",
+   "desde": 10.826,
+   "hasta": 11.326,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "y",
+   "desde": 11.339,
+   "hasta": 11.418,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "unos",
+   "desde": 11.431,
+   "hasta": 11.655,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "treinta",
+   "desde": 11.668,
+   "hasta": 11.957,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "y",
+   "desde": 11.97,
+   "hasta": 12.03,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "tres",
+   "desde": 12.036,
+   "hasta": 12.326,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "en",
+   "desde": 12.339,
+   "hasta": 12.418,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "las",
+   "desde": 12.431,
+   "hasta": 12.589,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "estaciones.",
+   "desde": 12.602,
+   "hasta": 13.802,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "Y",
+   "desde": 14.747,
+   "hasta": 14.901,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "lo",
+   "desde": 14.914,
+   "hasta": 15.03,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "que",
+   "desde": 15.043,
+   "hasta": 15.159,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "más",
+   "desde": 15.172,
+   "hasta": 15.352,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "se",
+   "desde": 15.365,
+   "hasta": 15.456,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "relacionó",
+   "desde": 15.468,
+   "hasta": 15.945,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "con",
+   "desde": 15.958,
+   "hasta": 16.113,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "el",
+   "desde": 16.126,
+   "hasta": 16.242,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "tiempo",
+   "desde": 16.255,
+   "hasta": 16.615,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "final",
+   "desde": 16.628,
+   "hasta": 17.028,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "fue",
+   "desde": 17.041,
+   "hasta": 17.208,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "el",
+   "desde": 17.221,
+   "hasta": 17.285,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "consumo",
+   "desde": 17.298,
+   "hasta": 17.749,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "máximo",
+   "desde": 17.762,
+   "hasta": 18.2,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "de",
+   "desde": 18.213,
+   "hasta": 18.291,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "oxígeno,",
+   "desde": 18.303,
+   "hasta": 18.858,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "el",
+   "desde": 19.077,
+   "hasta": 19.218,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "motor.",
+   "desde": 19.231,
+   "hasta": 20.431,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "Más",
+   "desde": 21.02,
+   "hasta": 21.364,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "motor,",
+   "desde": 21.377,
+   "hasta": 21.773,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "mejor",
+   "desde": 22.053,
+   "hasta": 22.385,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "carrera.",
+   "desde": 22.398,
+   "hasta": 23.598,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "Corre",
+   "desde": 24.223,
+   "hasta": 24.601,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "tres",
+   "desde": 24.614,
+   "hasta": 24.835,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "días",
+   "desde": 24.848,
+   "hasta": 25.095,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "por",
+   "desde": 25.108,
+   "hasta": 25.278,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "semana,",
+   "desde": 25.291,
+   "hasta": 25.707,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "mete",
+   "desde": 26.033,
+   "hasta": 26.267,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "series",
+   "desde": 26.28,
+   "hasta": 26.619,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "de",
+   "desde": 26.632,
+   "hasta": 26.723,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "un",
+   "desde": 26.736,
+   "hasta": 26.853,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "kilómetro",
+   "desde": 26.866,
+   "hasta": 27.4,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "y",
+   "desde": 27.413,
+   "hasta": 27.473,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "no",
+   "desde": 27.473,
+   "hasta": 27.582,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "abandones",
+   "desde": 27.595,
+   "hasta": 28.129,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "el",
+   "desde": 28.142,
+   "hasta": 28.273,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "fondo",
+   "desde": 28.286,
+   "hasta": 28.572,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "por",
+   "desde": 28.585,
+   "hasta": 28.741,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "las",
+   "desde": 28.754,
+   "hasta": 28.898,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "estaciones.",
+   "desde": 28.911,
+   "hasta": 30.111,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "Guárdalo",
+   "desde": 31.0,
+   "hasta": 31.543,
+   "seg": 6,
+   "frase": 6
+  },
+  {
+   "w": "para",
+   "desde": 31.556,
+   "hasta": 31.758,
+   "seg": 6,
+   "frase": 6
+  },
+  {
+   "w": "tu",
+   "desde": 31.77,
+   "hasta": 31.884,
+   "seg": 6,
+   "frase": 6
+  },
+  {
+   "w": "próximo",
+   "desde": 31.896,
+   "hasta": 32.326,
+   "seg": 6,
+   "frase": 6
+  },
+  {
+   "w": "bloque.",
+   "desde": 32.338,
+   "hasta": 33.538,
+   "seg": 6,
+   "frase": 6
+  }
+ ]
+}

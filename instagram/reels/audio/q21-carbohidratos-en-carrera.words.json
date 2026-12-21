@@ -1,0 +1,794 @@
+{
+ "hash": "d55b341966363ede",
+ "voz": "edge-es-ES-AlvaroNeural",
+ "duracion": 39.4,
+ "segmentos": [
+  {
+   "tipo": "gancho",
+   "i": 0,
+   "desde": 0.0,
+   "voz_desde": 0.0,
+   "voz_hasta": 2.976,
+   "hasta": 3.226,
+   "transcripcion": "Hacen falta geles en una Jáirocs"
+  },
+  {
+   "tipo": "texto",
+   "i": 1,
+   "desde": 3.226,
+   "voz_desde": 3.226,
+   "voz_hasta": 8.194,
+   "hasta": 8.444,
+   "transcripcion": "Para la mayoría la carrera dura entre una hora y una hora y media"
+  },
+  {
+   "tipo": "grafica",
+   "i": 2,
+   "desde": 8.444,
+   "voz_desde": 8.444,
+   "voz_hasta": 21.492,
+   "hasta": 21.742,
+   "transcripcion": "Según la revisión de Jeukendrup en esfuerzos de alrededor de una hora basta con poca cantidad o incluso enjuagarse la boca Los sesenta gramos por hora son para dos o tres horas"
+  },
+  {
+   "tipo": "texto",
+   "i": 3,
+   "desde": 21.742,
+   "voz_desde": 21.742,
+   "voz_hasta": 25.366,
+   "hasta": 25.616,
+   "transcripcion": "Lo importante es llegar con el depósito lleno"
+  },
+  {
+   "tipo": "conclusion",
+   "desde": 25.616,
+   "voz_desde": 25.616,
+   "voz_hasta": 28.256,
+   "hasta": 28.506,
+   "transcripcion": "Come antes no durante"
+  },
+  {
+   "tipo": "aplicacion",
+   "desde": 28.506,
+   "voz_desde": 28.506,
+   "voz_hasta": 34.794,
+   "hasta": 35.044,
+   "transcripcion": "Una comida rica en hidratos antes poca cantidad durante y pruébalo todo en un entreno"
+  },
+  {
+   "tipo": "cierre",
+   "desde": 35.044,
+   "voz_desde": 35.044,
+   "voz_hasta": 37.9,
+   "hasta": 39.4,
+   "transcripcion": "Guárdalo para tu próxima carrera"
+  }
+ ],
+ "frases": [
+  {
+   "seg": 0,
+   "desde": 0.0,
+   "hasta": 2.976,
+   "texto": "¿Hacen falta geles en una HYROX?"
+  },
+  {
+   "seg": 1,
+   "desde": 3.226,
+   "hasta": 8.194,
+   "texto": "Para la mayoría, la carrera dura entre una hora y una hora y media."
+  },
+  {
+   "seg": 2,
+   "desde": 8.444,
+   "hasta": 16.844,
+   "texto": "Según la revisión de Jeukendrup, en esfuerzos de alrededor de una hora basta con poca cantidad, o incluso enjuagarse la boca."
+  },
+  {
+   "seg": 2,
+   "desde": 17.124,
+   "hasta": 21.492,
+   "texto": "Los sesenta gramos por hora son para dos o tres horas."
+  },
+  {
+   "seg": 3,
+   "desde": 21.742,
+   "hasta": 25.366,
+   "texto": "Lo importante es llegar con el depósito lleno."
+  },
+  {
+   "seg": 4,
+   "desde": 25.616,
+   "hasta": 28.256,
+   "texto": "Come antes, no durante."
+  },
+  {
+   "seg": 5,
+   "desde": 28.506,
+   "hasta": 34.794,
+   "texto": "Una comida rica en hidratos antes, poca cantidad durante, y pruébalo todo en un entreno."
+  },
+  {
+   "seg": 6,
+   "desde": 35.044,
+   "hasta": 37.9,
+   "texto": "Guárdalo para tu próxima carrera."
+  }
+ ],
+ "control": {
+  "frases_ok": 8,
+  "frases": 8,
+  "desfase_medio_ms": 0,
+  "detalle": [
+   {
+    "frase": 0,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 5,
+    "ok": true,
+    "coincidencia": 0.8333333333333334,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 1,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 14,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 2,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 21,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 3,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 11,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 4,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 8,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 5,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 4,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 6,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 15,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 7,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 5,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   }
+  ]
+ },
+ "palabras": [
+  {
+   "w": "¿Hacen",
+   "desde": 0.1,
+   "hasta": 0.488,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "falta",
+   "desde": 0.5,
+   "hasta": 0.8,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "geles",
+   "desde": 0.812,
+   "hasta": 1.15,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "en",
+   "desde": 1.163,
+   "hasta": 1.263,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "una",
+   "desde": 1.275,
+   "hasta": 1.412,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "HYROX?",
+   "desde": 1.425,
+   "hasta": 2.625,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "Para",
+   "desde": 3.326,
+   "hasta": 3.584,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "la",
+   "desde": 3.597,
+   "hasta": 3.687,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "mayoría,",
+   "desde": 3.7,
+   "hasta": 4.228,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "la",
+   "desde": 4.512,
+   "hasta": 4.602,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "carrera",
+   "desde": 4.615,
+   "hasta": 4.988,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "dura",
+   "desde": 5.001,
+   "hasta": 5.246,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "entre",
+   "desde": 5.259,
+   "hasta": 5.53,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "una",
+   "desde": 5.543,
+   "hasta": 5.749,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "hora",
+   "desde": 5.762,
+   "hasta": 6.058,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "y",
+   "desde": 6.071,
+   "hasta": 6.148,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "una",
+   "desde": 6.161,
+   "hasta": 6.341,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "hora",
+   "desde": 6.354,
+   "hasta": 6.625,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "y",
+   "desde": 6.638,
+   "hasta": 6.702,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "media.",
+   "desde": 6.715,
+   "hasta": 7.915,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "Según",
+   "desde": 8.544,
+   "hasta": 9.005,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "la",
+   "desde": 9.018,
+   "hasta": 9.097,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "revisión",
+   "desde": 9.11,
+   "hasta": 9.544,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "de",
+   "desde": 9.557,
+   "hasta": 9.649,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "Jeukendrup,",
+   "desde": 9.662,
+   "hasta": 10.281,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "en",
+   "desde": 10.557,
+   "hasta": 10.649,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "esfuerzos",
+   "desde": 10.662,
+   "hasta": 11.162,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "de",
+   "desde": 11.176,
+   "hasta": 11.236,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "alrededor",
+   "desde": 11.241,
+   "hasta": 11.741,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "de",
+   "desde": 11.755,
+   "hasta": 11.847,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "una",
+   "desde": 11.86,
+   "hasta": 12.057,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "hora",
+   "desde": 12.07,
+   "hasta": 12.268,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "basta",
+   "desde": 12.281,
+   "hasta": 12.676,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "con",
+   "desde": 12.689,
+   "hasta": 12.912,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "poca",
+   "desde": 12.926,
+   "hasta": 13.136,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "cantidad,",
+   "desde": 13.149,
+   "hasta": 13.676,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "o",
+   "desde": 14.035,
+   "hasta": 14.258,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "incluso",
+   "desde": 14.272,
+   "hasta": 14.719,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "enjuagarse",
+   "desde": 14.732,
+   "hasta": 15.272,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "la",
+   "desde": 15.285,
+   "hasta": 15.364,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "boca.",
+   "desde": 15.377,
+   "hasta": 16.577,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "Los",
+   "desde": 17.224,
+   "hasta": 17.553,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "sesenta",
+   "desde": 17.566,
+   "hasta": 18.0,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "gramos",
+   "desde": 18.013,
+   "hasta": 18.395,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "por",
+   "desde": 18.408,
+   "hasta": 18.592,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "hora",
+   "desde": 18.606,
+   "hasta": 18.803,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "son",
+   "desde": 18.816,
+   "hasta": 19.106,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "para",
+   "desde": 19.119,
+   "hasta": 19.342,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "dos",
+   "desde": 19.356,
+   "hasta": 19.632,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "o",
+   "desde": 19.645,
+   "hasta": 19.711,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "tres",
+   "desde": 19.724,
+   "hasta": 20.0,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "horas.",
+   "desde": 20.013,
+   "hasta": 21.213,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "Lo",
+   "desde": 21.843,
+   "hasta": 22.062,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "importante",
+   "desde": 22.075,
+   "hasta": 22.693,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "es",
+   "desde": 22.706,
+   "hasta": 22.822,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "llegar",
+   "desde": 22.835,
+   "hasta": 23.131,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "con",
+   "desde": 23.144,
+   "hasta": 23.299,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "el",
+   "desde": 23.312,
+   "hasta": 23.402,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "depósito",
+   "desde": 23.415,
+   "hasta": 23.918,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "lleno.",
+   "desde": 23.93,
+   "hasta": 25.13,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "Come",
+   "desde": 25.716,
+   "hasta": 26.048,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "antes,",
+   "desde": 26.06,
+   "hasta": 26.481,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "no",
+   "desde": 26.685,
+   "hasta": 26.8,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "durante.",
+   "desde": 26.813,
+   "hasta": 28.013,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "Una",
+   "desde": 28.607,
+   "hasta": 28.88,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "comida",
+   "desde": 28.894,
+   "hasta": 29.271,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "rica",
+   "desde": 29.284,
+   "hasta": 29.558,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "en",
+   "desde": 29.571,
+   "hasta": 29.662,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "hidratos",
+   "desde": 29.675,
+   "hasta": 30.131,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "antes,",
+   "desde": 30.144,
+   "hasta": 30.586,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "poca",
+   "desde": 30.834,
+   "hasta": 31.094,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "cantidad",
+   "desde": 31.107,
+   "hasta": 31.55,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "durante,",
+   "desde": 31.563,
+   "hasta": 32.032,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "y",
+   "desde": 32.292,
+   "hasta": 32.352,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "pruébalo",
+   "desde": 32.357,
+   "hasta": 32.787,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "todo",
+   "desde": 32.8,
+   "hasta": 33.06,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "en",
+   "desde": 33.073,
+   "hasta": 33.164,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "un",
+   "desde": 33.177,
+   "hasta": 33.282,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "entreno.",
+   "desde": 33.295,
+   "hasta": 34.495,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "Guárdalo",
+   "desde": 35.144,
+   "hasta": 35.675,
+   "seg": 6,
+   "frase": 7
+  },
+  {
+   "w": "para",
+   "desde": 35.687,
+   "hasta": 35.889,
+   "seg": 6,
+   "frase": 7
+  },
+  {
+   "w": "tu",
+   "desde": 35.902,
+   "hasta": 36.028,
+   "seg": 6,
+   "frase": 7
+  },
+  {
+   "w": "próxima",
+   "desde": 36.041,
+   "hasta": 36.457,
+   "seg": 6,
+   "frase": 7
+  },
+  {
+   "w": "carrera.",
+   "desde": 36.47,
+   "hasta": 37.67,
+   "seg": 6,
+   "frase": 7
+  }
+ ]
+}

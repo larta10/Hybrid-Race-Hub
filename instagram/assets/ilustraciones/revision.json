@@ -1,0 +1,22 @@
+{
+  "_nota": "Revisión a ojo de cada ilustración de la biblioteca (true = se usa, false = no se usa y la escena sale con fondo neutro). Si se regenera una imagen, su revisión se borra a mano.",
+  "carrera-pabellon": true,
+  "salida": true,
+  "box-gym": true,
+  "rodaje-calle": true,
+  "descanso": true,
+  "calendario-mesa": {
+    "ok": false,
+    "motivo": "números y letras ilegibles en el calendario (aspecto de IA)"
+  },
+  "parejas": {
+    "ok": false,
+    "motivo": "máquinas de entrenamiento que no existen"
+  },
+  "sueno": true,
+  "cafe": true,
+  "nutricion": {
+    "ok": false,
+    "motivo": "sale como foto enmarcada con bandas blancas a los lados"
+  }
+}

@@ -1,138 +1,138 @@
 {
- "hash": "4f7d727eb73f997e",
- "voz": "kokoro-em_alex",
- "duracion": 37.334,
+ "hash": "c5adb90654e16f35",
+ "voz": "edge-es-ES-AlvaroNeural",
+ "duracion": 42.666,
  "segmentos": [
   {
    "tipo": "gancho",
    "i": 0,
    "desde": 0.0,
    "voz_desde": 0.0,
-   "voz_hasta": 3.244,
-   "hasta": 3.494,
-   "transcripcion": "Correr te quita fuerza. Vamos a los datos."
+   "voz_hasta": 4.856,
+   "hasta": 5.106,
+   "transcripcion": "Correr te quita fuerza Vamos a los datos"
   },
   {
    "tipo": "texto",
    "i": 1,
-   "desde": 3.494,
-   "voz_desde": 3.494,
-   "voz_hasta": 6.979,
-   "hasta": 7.229,
-   "transcripcion": "Fuerza y carrera en el mismo plan se pisan las ganancias."
+   "desde": 5.106,
+   "voz_desde": 5.106,
+   "voz_hasta": 9.57,
+   "hasta": 9.82,
+   "transcripcion": "Fuerza y carrera en el mismo plan se pisan las ganancias"
   },
   {
    "tipo": "grafica",
    "i": 2,
-   "desde": 7.229,
-   "voz_desde": 7.229,
-   "voz_hasta": 14.512,
-   "hasta": 14.762,
-   "transcripcion": "Un metaanálisis de cuarenta y tres estudios no encontró diferencias claras ni en fuerza máxima ni en masa muscular."
+   "desde": 9.82,
+   "voz_desde": 9.82,
+   "voz_hasta": 16.252,
+   "hasta": 16.502,
+   "transcripcion": "Un metaanálisis de cuarenta y tres estudios no encontró diferencias claras ni en fuerza máxima ni en masa muscular"
   },
   {
    "tipo": "texto",
    "i": 3,
-   "desde": 14.762,
-   "voz_desde": 14.762,
-   "voz_hasta": 20.525,
-   "hasta": 20.775,
-   "transcripcion": "La fuerza explosiva sí mejoró algo menos, sobre todo al hacer las dos cosas en la misma sesión."
+   "desde": 16.502,
+   "voz_desde": 16.502,
+   "voz_hasta": 22.886,
+   "hasta": 23.136,
+   "transcripcion": "La fuerza explosiva sí mejoró algo menos sobre todo al hacer las dos cosas en la misma sesión"
   },
   {
    "tipo": "texto",
    "i": 4,
-   "desde": 20.775,
-   "voz_desde": 20.775,
-   "voz_hasta": 24.281,
-   "hasta": 24.531,
-   "transcripcion": "Así que si puedes, haz cada cosa en una sesión distinta."
+   "desde": 23.136,
+   "voz_desde": 23.136,
+   "voz_hasta": 27.84,
+   "hasta": 28.09,
+   "transcripcion": "Así que si puedes haz cada cosa en una sesión distinta"
   },
   {
    "tipo": "conclusion",
-   "desde": 24.531,
-   "voz_desde": 24.531,
-   "voz_hasta": 26.342,
-   "hasta": 26.731,
-   "transcripcion": "fuerza y carrera si suman"
+   "desde": 28.09,
+   "voz_desde": 28.09,
+   "voz_hasta": 30.802,
+   "hasta": 31.052,
+   "transcripcion": "Fuerza y carrera sí suman"
   },
   {
    "tipo": "aplicacion",
-   "desde": 26.731,
-   "voz_desde": 26.731,
-   "voz_hasta": 32.92,
-   "hasta": 33.17,
-   "transcripcion": "Sepáralas cuando puedas, haz primero lo que más te importe ese día y no recortes kilómetros por miedo."
+   "desde": 31.052,
+   "voz_desde": 31.052,
+   "voz_hasta": 37.7,
+   "hasta": 37.95,
+   "transcripcion": "Sepáralas cuando puedas haz primero lo que más te importe ese día y no recortes kilómetros por miedo"
   },
   {
    "tipo": "cierre",
-   "desde": 33.17,
-   "voz_desde": 33.17,
-   "voz_hasta": 35.834,
-   "hasta": 37.334,
-   "transcripcion": "Guárdalo y pruébalo en tu próximo entreno."
+   "desde": 37.95,
+   "voz_desde": 37.95,
+   "voz_hasta": 41.166,
+   "hasta": 42.666,
+   "transcripcion": "Guárdalo y pruébalo en tu próximo entreno"
   }
  ],
  "frases": [
   {
    "seg": 0,
    "desde": 0.0,
-   "hasta": 1.619,
+   "hasta": 2.304,
    "texto": "¿Correr te quita fuerza?"
   },
   {
    "seg": 0,
-   "desde": 1.939,
-   "hasta": 3.244,
+   "desde": 2.624,
+   "hasta": 4.856,
    "texto": "Vamos a los datos."
   },
   {
    "seg": 1,
-   "desde": 3.494,
-   "hasta": 6.979,
+   "desde": 5.106,
+   "hasta": 9.57,
    "texto": "Fuerza y carrera en el mismo plan: ¿se pisan las ganancias?"
   },
   {
    "seg": 2,
-   "desde": 7.229,
-   "hasta": 14.512,
+   "desde": 9.82,
+   "hasta": 16.252,
    "texto": "Un metaanálisis de cuarenta y tres estudios no encontró diferencias claras ni en fuerza máxima ni en masa muscular."
   },
   {
    "seg": 3,
-   "desde": 14.762,
-   "hasta": 20.525,
+   "desde": 16.502,
+   "hasta": 22.886,
    "texto": "La fuerza explosiva sí mejoró algo menos, sobre todo al hacer las dos cosas en la misma sesión."
   },
   {
    "seg": 4,
-   "desde": 20.775,
-   "hasta": 24.281,
+   "desde": 23.136,
+   "hasta": 27.84,
    "texto": "Así que, si puedes, haz cada cosa en una sesión distinta."
   },
   {
    "seg": 5,
-   "desde": 24.531,
-   "hasta": 26.342,
+   "desde": 28.09,
+   "hasta": 30.802,
    "texto": "Fuerza y carrera sí suman."
   },
   {
    "seg": 6,
-   "desde": 26.731,
-   "hasta": 32.92,
+   "desde": 31.052,
+   "hasta": 37.7,
    "texto": "Sepáralas cuando puedas, haz primero lo que más te importe ese día y no recortes kilómetros por miedo."
   },
   {
    "seg": 7,
-   "desde": 33.17,
-   "hasta": 35.834,
+   "desde": 37.95,
+   "hasta": 41.166,
    "texto": "Guárdalo y pruébalo en tu próximo entreno."
   }
  ],
  "control": {
   "frases_ok": 9,
   "frases": 9,
-  "desfase_medio_ms": 0,
+  "desfase_medio_ms": 1,
   "detalle": [
    {
     "frase": 0,
@@ -142,17 +142,17 @@
     "emparejadas": 4,
     "ok": true,
     "coincidencia": 1.0,
-    "intento": 1
+    "intento": "edge-wordboundary"
    },
    {
     "frase": 1,
     "cortas": [],
     "largas": [],
-    "desfase_ms": 0,
+    "desfase_ms": 3,
     "emparejadas": 4,
     "ok": true,
     "coincidencia": 1.0,
-    "intento": 1
+    "intento": "edge-wordboundary"
    },
    {
     "frase": 2,
@@ -162,7 +162,7 @@
     "emparejadas": 11,
     "ok": true,
     "coincidencia": 1.0,
-    "intento": 1
+    "intento": "edge-wordboundary"
    },
    {
     "frase": 3,
@@ -172,7 +172,7 @@
     "emparejadas": 19,
     "ok": true,
     "coincidencia": 1.0,
-    "intento": 1
+    "intento": "edge-wordboundary"
    },
    {
     "frase": 4,
@@ -182,7 +182,7 @@
     "emparejadas": 18,
     "ok": true,
     "coincidencia": 1.0,
-    "intento": 1
+    "intento": "edge-wordboundary"
    },
    {
     "frase": 5,
@@ -192,17 +192,17 @@
     "emparejadas": 11,
     "ok": true,
     "coincidencia": 1.0,
-    "intento": 1
+    "intento": "edge-wordboundary"
    },
    {
     "frase": 6,
     "cortas": [],
     "largas": [],
-    "desfase_ms": 0,
+    "desfase_ms": 2,
     "emparejadas": 5,
     "ok": true,
     "coincidencia": 1.0,
-    "intento": 1
+    "intento": "edge-wordboundary"
    },
    {
     "frase": 7,
@@ -212,7 +212,7 @@
     "emparejadas": 18,
     "ok": true,
     "coincidencia": 1.0,
-    "intento": 1
+    "intento": "edge-wordboundary"
    },
    {
     "frase": 8,
@@ -222,687 +222,687 @@
     "emparejadas": 7,
     "ok": true,
     "coincidencia": 1.0,
-    "intento": 1
+    "intento": "edge-wordboundary"
    }
   ]
  },
  "palabras": [
   {
    "w": "¿Correr",
-   "desde": 0.0,
-   "hasta": 0.52,
+   "desde": 0.1,
+   "hasta": 0.512,
    "seg": 0,
    "frase": 0
   },
   {
    "w": "te",
-   "desde": 0.52,
-   "hasta": 0.74,
+   "desde": 0.525,
+   "hasta": 0.638,
    "seg": 0,
    "frase": 0
   },
   {
    "w": "quita",
-   "desde": 0.74,
-   "hasta": 1.04,
+   "desde": 0.65,
+   "hasta": 0.9,
    "seg": 0,
    "frase": 0
   },
   {
    "w": "fuerza?",
-   "desde": 1.04,
-   "hasta": 1.619,
+   "desde": 0.912,
+   "hasta": 2.112,
    "seg": 0,
    "frase": 0
   },
   {
    "w": "Vamos",
-   "desde": 1.939,
-   "hasta": 2.419,
+   "desde": 2.724,
+   "hasta": 3.211,
    "seg": 0,
    "frase": 1
   },
   {
    "w": "a",
-   "desde": 2.419,
-   "hasta": 2.599,
+   "desde": 3.224,
+   "hasta": 3.284,
    "seg": 0,
    "frase": 1
   },
   {
    "w": "los",
-   "desde": 2.599,
-   "hasta": 2.779,
+   "desde": 3.284,
+   "hasta": 3.424,
    "seg": 0,
    "frase": 1
   },
   {
    "w": "datos.",
-   "desde": 2.779,
-   "hasta": 3.244,
+   "desde": 3.436,
+   "hasta": 4.636,
    "seg": 0,
    "frase": 1
   },
   {
    "w": "Fuerza",
-   "desde": 3.494,
-   "hasta": 3.974,
+   "desde": 5.206,
+   "hasta": 5.721,
    "seg": 1,
    "frase": 2
   },
   {
    "w": "y",
-   "desde": 3.974,
-   "hasta": 4.114,
+   "desde": 5.734,
+   "hasta": 5.794,
    "seg": 1,
    "frase": 2
   },
   {
    "w": "carrera",
-   "desde": 4.114,
-   "hasta": 4.514,
+   "desde": 5.799,
+   "hasta": 6.237,
    "seg": 1,
    "frase": 2
   },
   {
    "w": "en",
-   "desde": 4.514,
-   "hasta": 4.654,
+   "desde": 6.25,
+   "hasta": 6.327,
    "seg": 1,
    "frase": 2
   },
   {
    "w": "el",
-   "desde": 4.654,
-   "hasta": 4.794,
+   "desde": 6.34,
+   "hasta": 6.443,
    "seg": 1,
    "frase": 2
   },
   {
    "w": "mismo",
-   "desde": 4.794,
-   "hasta": 5.074,
+   "desde": 6.456,
+   "hasta": 6.765,
    "seg": 1,
    "frase": 2
   },
   {
    "w": "plan:",
-   "desde": 5.074,
-   "hasta": 5.394,
+   "desde": 6.778,
+   "hasta": 7.113,
    "seg": 1,
    "frase": 2
   },
   {
    "w": "¿se",
-   "desde": 5.394,
-   "hasta": 5.814,
+   "desde": 7.306,
+   "hasta": 7.448,
    "seg": 1,
    "frase": 2
   },
   {
    "w": "pisan",
-   "desde": 5.814,
-   "hasta": 6.194,
+   "desde": 7.461,
+   "hasta": 7.758,
    "seg": 1,
    "frase": 2
   },
   {
    "w": "las",
-   "desde": 6.194,
-   "hasta": 6.354,
+   "desde": 7.77,
+   "hasta": 7.912,
    "seg": 1,
    "frase": 2
   },
   {
    "w": "ganancias?",
-   "desde": 6.354,
-   "hasta": 6.979,
+   "desde": 7.925,
+   "hasta": 9.125,
    "seg": 1,
    "frase": 2
   },
   {
    "w": "Un",
-   "desde": 7.229,
-   "hasta": 7.408,
+   "desde": 9.921,
+   "hasta": 10.158,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "metaanálisis",
-   "desde": 7.408,
-   "hasta": 8.129,
+   "desde": 10.171,
+   "hasta": 10.895,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "de",
-   "desde": 8.129,
-   "hasta": 8.328,
+   "desde": 10.908,
+   "hasta": 11.0,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "cuarenta",
-   "desde": 8.328,
-   "hasta": 8.575,
+   "desde": 11.013,
+   "hasta": 11.369,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "y",
-   "desde": 8.575,
-   "hasta": 8.822,
+   "desde": 11.382,
+   "hasta": 11.442,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "tres",
-   "desde": 8.822,
-   "hasta": 9.068,
+   "desde": 11.442,
+   "hasta": 11.658,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "estudios",
-   "desde": 9.068,
-   "hasta": 9.908,
+   "desde": 11.671,
+   "hasta": 12.211,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "no",
-   "desde": 9.908,
-   "hasta": 10.349,
+   "desde": 12.224,
+   "hasta": 12.342,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "encontró",
-   "desde": 10.349,
-   "hasta": 10.689,
+   "desde": 12.356,
+   "hasta": 12.763,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "diferencias",
-   "desde": 10.689,
-   "hasta": 11.328,
+   "desde": 12.777,
+   "hasta": 13.369,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "claras",
-   "desde": 11.328,
-   "hasta": 11.988,
+   "desde": 13.382,
+   "hasta": 13.75,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "ni",
-   "desde": 11.988,
-   "hasta": 12.228,
+   "desde": 13.763,
+   "hasta": 13.882,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "en",
-   "desde": 12.228,
-   "hasta": 12.428,
+   "desde": 13.895,
+   "hasta": 14.04,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "fuerza",
-   "desde": 12.428,
-   "hasta": 12.689,
+   "desde": 14.053,
+   "hasta": 14.355,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "máxima",
-   "desde": 12.689,
-   "hasta": 13.328,
+   "desde": 14.369,
+   "hasta": 14.842,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "ni",
-   "desde": 13.328,
-   "hasta": 13.608,
+   "desde": 14.856,
+   "hasta": 14.987,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "en",
-   "desde": 13.608,
-   "hasta": 13.768,
+   "desde": 15.0,
+   "hasta": 15.105,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "masa",
-   "desde": 13.768,
-   "hasta": 13.928,
+   "desde": 15.119,
+   "hasta": 15.369,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "muscular.",
-   "desde": 13.928,
-   "hasta": 14.512,
+   "desde": 15.382,
+   "hasta": 16.252,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "La",
-   "desde": 14.762,
-   "hasta": 14.942,
+   "desde": 16.603,
+   "hasta": 16.835,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "fuerza",
-   "desde": 14.942,
-   "hasta": 15.302,
+   "desde": 16.848,
+   "hasta": 17.157,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "explosiva",
-   "desde": 15.302,
-   "hasta": 15.942,
+   "desde": 17.17,
+   "hasta": 17.814,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "sí",
-   "desde": 15.942,
-   "hasta": 16.122,
+   "desde": 17.827,
+   "hasta": 17.956,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "mejoró",
-   "desde": 16.122,
-   "hasta": 16.542,
+   "desde": 17.969,
+   "hasta": 18.368,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "algo",
-   "desde": 16.542,
-   "hasta": 16.862,
+   "desde": 18.381,
+   "hasta": 18.587,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "menos,",
-   "desde": 16.862,
-   "hasta": 17.382,
+   "desde": 18.6,
+   "hasta": 19.025,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "sobre",
-   "desde": 17.642,
-   "hasta": 17.862,
+   "desde": 19.245,
+   "hasta": 19.541,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "todo",
-   "desde": 17.862,
-   "hasta": 18.082,
+   "desde": 19.554,
+   "hasta": 19.76,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "al",
-   "desde": 18.082,
-   "hasta": 18.242,
+   "desde": 19.773,
+   "hasta": 19.837,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "hacer",
-   "desde": 18.242,
-   "hasta": 18.542,
+   "desde": 19.85,
+   "hasta": 20.108,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "las",
-   "desde": 18.542,
-   "hasta": 18.802,
+   "desde": 20.121,
+   "hasta": 20.288,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "dos",
-   "desde": 18.802,
-   "hasta": 19.082,
+   "desde": 20.301,
+   "hasta": 20.482,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "cosas",
-   "desde": 19.082,
-   "hasta": 19.402,
+   "desde": 20.495,
+   "hasta": 20.855,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "en",
-   "desde": 19.402,
-   "hasta": 19.682,
+   "desde": 20.868,
+   "hasta": 20.946,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "la",
-   "desde": 19.682,
-   "hasta": 19.782,
+   "desde": 20.958,
+   "hasta": 21.049,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "misma",
-   "desde": 19.782,
-   "hasta": 20.042,
+   "desde": 21.062,
+   "hasta": 21.358,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "sesión.",
-   "desde": 20.042,
-   "hasta": 20.525,
+   "desde": 21.371,
+   "hasta": 22.571,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "Así",
-   "desde": 20.775,
-   "hasta": 21.075,
+   "desde": 23.236,
+   "hasta": 23.61,
    "seg": 4,
    "frase": 5
   },
   {
    "w": "que,",
-   "desde": 21.075,
-   "hasta": 21.275,
+   "desde": 23.623,
+   "hasta": 23.893,
    "seg": 4,
    "frase": 5
   },
   {
    "w": "si",
-   "desde": 21.275,
-   "hasta": 21.415,
+   "desde": 24.099,
+   "hasta": 24.254,
    "seg": 4,
    "frase": 5
   },
   {
    "w": "puedes,",
-   "desde": 21.415,
-   "hasta": 21.875,
+   "desde": 24.267,
+   "hasta": 24.692,
    "seg": 4,
    "frase": 5
   },
   {
    "w": "haz",
-   "desde": 22.135,
-   "hasta": 22.275,
+   "desde": 24.924,
+   "hasta": 25.066,
    "seg": 4,
    "frase": 5
   },
   {
    "w": "cada",
-   "desde": 22.275,
-   "hasta": 22.575,
+   "desde": 25.079,
+   "hasta": 25.285,
    "seg": 4,
    "frase": 5
   },
   {
    "w": "cosa",
-   "desde": 22.575,
-   "hasta": 22.875,
+   "desde": 25.298,
+   "hasta": 25.607,
    "seg": 4,
    "frase": 5
   },
   {
    "w": "en",
-   "desde": 22.875,
-   "hasta": 23.095,
+   "desde": 25.62,
+   "hasta": 25.723,
    "seg": 4,
    "frase": 5
   },
   {
    "w": "una",
-   "desde": 23.095,
-   "hasta": 23.235,
+   "desde": 25.736,
+   "hasta": 25.891,
    "seg": 4,
    "frase": 5
   },
   {
    "w": "sesión",
-   "desde": 23.235,
-   "hasta": 23.715,
+   "desde": 25.904,
+   "hasta": 26.251,
    "seg": 4,
    "frase": 5
   },
   {
    "w": "distinta.",
-   "desde": 23.715,
-   "hasta": 24.281,
+   "desde": 26.264,
+   "hasta": 27.464,
    "seg": 4,
    "frase": 5
   },
   {
    "w": "Fuerza",
-   "desde": 24.531,
-   "hasta": 24.991,
+   "desde": 28.19,
+   "hasta": 28.7,
    "seg": 5,
    "frase": 6
   },
   {
    "w": "y",
-   "desde": 24.991,
-   "hasta": 25.291,
+   "desde": 28.713,
+   "hasta": 28.773,
    "seg": 5,
    "frase": 6
   },
   {
    "w": "carrera",
-   "desde": 25.291,
-   "hasta": 25.651,
+   "desde": 28.773,
+   "hasta": 29.159,
    "seg": 5,
    "frase": 6
   },
   {
    "w": "sí",
-   "desde": 25.651,
-   "hasta": 25.911,
+   "desde": 29.172,
+   "hasta": 29.312,
    "seg": 5,
    "frase": 6
   },
   {
    "w": "suman.",
-   "desde": 25.911,
-   "hasta": 26.342,
+   "desde": 29.325,
+   "hasta": 30.525,
    "seg": 5,
    "frase": 6
   },
   {
    "w": "Sepáralas",
-   "desde": 26.811,
-   "hasta": 27.331,
+   "desde": 31.152,
+   "hasta": 31.868,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "cuando",
-   "desde": 27.331,
-   "hasta": 27.591,
+   "desde": 31.881,
+   "hasta": 32.142,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "puedas,",
-   "desde": 27.591,
-   "hasta": 28.271,
+   "desde": 32.155,
+   "hasta": 32.532,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "haz",
-   "desde": 28.531,
-   "hasta": 28.711,
+   "desde": 32.819,
+   "hasta": 32.936,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "primero",
-   "desde": 28.711,
-   "hasta": 29.051,
+   "desde": 32.949,
+   "hasta": 33.274,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "lo",
-   "desde": 29.051,
-   "hasta": 29.271,
+   "desde": 33.287,
+   "hasta": 33.379,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "que",
-   "desde": 29.271,
-   "hasta": 29.431,
+   "desde": 33.392,
+   "hasta": 33.509,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "más",
-   "desde": 29.431,
-   "hasta": 29.631,
+   "desde": 33.522,
+   "hasta": 33.717,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "te",
-   "desde": 29.631,
-   "hasta": 29.911,
+   "desde": 33.73,
+   "hasta": 33.821,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "importe",
-   "desde": 29.911,
-   "hasta": 30.331,
+   "desde": 33.834,
+   "hasta": 34.264,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "ese",
-   "desde": 30.331,
-   "hasta": 30.531,
+   "desde": 34.277,
+   "hasta": 34.498,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "día",
-   "desde": 30.531,
-   "hasta": 30.811,
+   "desde": 34.511,
+   "hasta": 34.785,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "y",
-   "desde": 30.811,
-   "hasta": 31.071,
+   "desde": 34.798,
+   "hasta": 34.863,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "no",
-   "desde": 31.071,
-   "hasta": 31.331,
+   "desde": 34.876,
+   "hasta": 34.993,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "recortes",
-   "desde": 31.331,
-   "hasta": 31.831,
+   "desde": 35.006,
+   "hasta": 35.54,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "kilómetros",
-   "desde": 31.831,
-   "hasta": 32.331,
+   "desde": 35.553,
+   "hasta": 36.126,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "por",
-   "desde": 32.331,
-   "hasta": 32.571,
+   "desde": 36.139,
+   "hasta": 36.308,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "miedo.",
-   "desde": 32.571,
-   "hasta": 32.92,
+   "desde": 36.321,
+   "hasta": 37.521,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "Guárdalo",
-   "desde": 33.17,
-   "hasta": 33.71,
+   "desde": 38.05,
+   "hasta": 38.555,
    "seg": 7,
    "frase": 8
   },
   {
    "w": "y",
-   "desde": 33.71,
-   "hasta": 33.97,
+   "desde": 38.568,
+   "hasta": 38.631,
    "seg": 7,
    "frase": 8
   },
   {
    "w": "pruébalo",
-   "desde": 33.97,
-   "hasta": 34.55,
+   "desde": 38.644,
+   "hasta": 39.048,
    "seg": 7,
    "frase": 8
   },
   {
    "w": "en",
-   "desde": 34.55,
-   "hasta": 34.79,
+   "desde": 39.06,
+   "hasta": 39.174,
    "seg": 7,
    "frase": 8
   },
   {
    "w": "tu",
-   "desde": 34.79,
-   "hasta": 34.93,
+   "desde": 39.187,
+   "hasta": 39.3,
    "seg": 7,
    "frase": 8
   },
   {
    "w": "próximo",
-   "desde": 34.93,
-   "hasta": 35.39,
+   "desde": 39.313,
+   "hasta": 39.717,
    "seg": 7,
    "frase": 8
   },
   {
    "w": "entreno.",
-   "desde": 35.39,
-   "hasta": 35.834,
+   "desde": 39.73,
+   "hasta": 40.93,
    "seg": 7,
    "frase": 8
   }

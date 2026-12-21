@@ -1,0 +1,107 @@
+{
+  "id": "q13-skierg-cadera",
+  "fecha": "2027-01-03",
+  "hora": "19:00",
+  "tipo": "tecnica",
+  "pilar": "estaciones",
+  "duracion_objetivo": 28,
+  "gancho": "El SkiErg no es de *brazos*",
+  "escenas": [
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "ilustracion": {
+        "clave": "skierg"
+      },
+      "texto": []
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "ilustracion": {
+        "clave": "skierg"
+      },
+      "texto": [
+        "Brazos largos arriba"
+      ]
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "Bisagra de cadera",
+        "y el peso cae"
+      ],
+      "tecnica": {
+        "pose": "ski_erg",
+        "comparar": true,
+        "marcas": [
+          {
+            "tipo": "angulo",
+            "articulacion": "cadera"
+          }
+        ]
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "ilustracion": {
+        "clave": "skierg"
+      },
+      "texto": [
+        "Rodillas suaves, no sentadilla"
+      ]
+    }
+  ],
+  "conclusion": [
+    "Cae con el *cuerpo*,",
+    "no con los brazos"
+  ],
+  "aplicacion": [
+    "Arriba con brazos largos",
+    "Dobla la cadera al tirar",
+    "Ritmo que puedas sostener"
+  ],
+  "narracion": {
+    "escenas": [
+      "El SkiErg es la primera estación de HYROX. Y no se hace con los brazos.",
+      "Empiezas arriba, con los brazos largos.",
+      "El tirón sale de doblar la cadera y dejar caer el peso del cuerpo, con los brazos casi estirados.",
+      "Rodillas un poco flexionadas, pero sin hacer una sentadilla."
+    ],
+    "conclusion": "Cae con el cuerpo.",
+    "aplicacion": "Brazos largos arriba, dobla la cadera al tirar y busca un ritmo que puedas sostener.",
+    "cierre": "Pruébalo en tu próxima sesión."
+  },
+  "ilustracion_final": {
+    "clave": "skierg"
+  },
+  "tarjeta_final": {
+    "titulo": "Guárdalo",
+    "lineas": [
+      "hybridracehub.com/blog/que-es-hyrox",
+      "(enlace en la bio)"
+    ]
+  },
+  "musica": "auto",
+  "portada_segundo": 0.8,
+  "caption": "El SkiErg (1.000 m) abre las estaciones de HYROX. Si lo haces solo con brazos, los quemas para el resto de la carrera.\n\nEl gesto: brazos largos arriba, y el tirón sale de doblar la cadera y dejar caer el peso del cuerpo, con los brazos casi estirados hasta pasar las caderas. Rodillas algo flexionadas, sin convertirlo en sentadilla.\n\nEs la primera estación: sal a un ritmo que puedas mantener.\n\n¿Lo tienes en tu box?\n\nLas 8 estaciones de HYROX, explicadas: hybridracehub.com/blog/que-es-hyrox (enlace en la bio).",
+  "hashtags": [
+    "#skierg",
+    "#hyrox",
+    "#tecnicahyrox",
+    "#entrenamientohibrido"
+  ],
+  "url_destino": "/blog/que-es-hyrox",
+  "referencias": [],
+  "qa_ok": false
+}

@@ -1,0 +1,703 @@
+{
+ "hash": "4e3da06c8f2f1fd8",
+ "voz": "edge-es-ES-AlvaroNeural",
+ "duracion": 36.808,
+ "segmentos": [
+  {
+   "tipo": "gancho",
+   "i": 0,
+   "desde": 0.0,
+   "voz_desde": 0.0,
+   "voz_hasta": 3.168,
+   "hasta": 3.418,
+   "transcripcion": "El trineo no se empuja con los brazos"
+  },
+  {
+   "tipo": "texto",
+   "i": 1,
+   "desde": 3.418,
+   "voz_desde": 3.418,
+   "voz_hasta": 9.538,
+   "hasta": 9.788,
+   "transcripcion": "Brazos largos casi estirados y el cuerpo bajo como si fueras a placar"
+  },
+  {
+   "tipo": "texto",
+   "i": 2,
+   "desde": 9.788,
+   "voz_desde": 9.788,
+   "voz_hasta": 18.876,
+   "hasta": 19.126,
+   "transcripcion": "El tronco inclinado unos cuarenta y cinco grados Pasos cortos y rápidos apoyando la parte delantera del pie"
+  },
+  {
+   "tipo": "texto",
+   "i": 3,
+   "desde": 19.126,
+   "voz_desde": 19.126,
+   "voz_hasta": 24.046,
+   "hasta": 24.296,
+   "transcripcion": "Y no pares a mitad de carril arrancarlo otra vez cuesta mucho más"
+  },
+  {
+   "tipo": "conclusion",
+   "desde": 24.296,
+   "voz_desde": 24.296,
+   "voz_hasta": 26.84,
+   "hasta": 27.09,
+   "transcripcion": "Empuja con las piernas"
+  },
+  {
+   "tipo": "aplicacion",
+   "desde": 27.09,
+   "voz_desde": 27.09,
+   "voz_hasta": 32.322,
+   "hasta": 32.572,
+   "transcripcion": "Brazos casi estirados tronco inclinado y pasos cortos sin pararte"
+  },
+  {
+   "tipo": "cierre",
+   "desde": 32.572,
+   "voz_desde": 32.572,
+   "voz_hasta": 35.308,
+   "hasta": 36.808,
+   "transcripcion": "Pruébalo en tu próxima sesión"
+  }
+ ],
+ "frases": [
+  {
+   "seg": 0,
+   "desde": 0.0,
+   "hasta": 3.168,
+   "texto": "El trineo no se empuja con los brazos."
+  },
+  {
+   "seg": 1,
+   "desde": 3.418,
+   "hasta": 9.538,
+   "texto": "Brazos largos, casi estirados, y el cuerpo bajo, como si fueras a placar."
+  },
+  {
+   "seg": 2,
+   "desde": 9.788,
+   "hasta": 13.916,
+   "texto": "El tronco, inclinado unos cuarenta y cinco grados."
+  },
+  {
+   "seg": 2,
+   "desde": 14.196,
+   "hasta": 18.876,
+   "texto": "Pasos cortos y rápidos, apoyando la parte delantera del pie."
+  },
+  {
+   "seg": 3,
+   "desde": 19.126,
+   "hasta": 24.046,
+   "texto": "Y no pares a mitad de carril: arrancarlo otra vez cuesta mucho más."
+  },
+  {
+   "seg": 4,
+   "desde": 24.296,
+   "hasta": 26.84,
+   "texto": "Empuja con las piernas."
+  },
+  {
+   "seg": 5,
+   "desde": 27.09,
+   "hasta": 32.322,
+   "texto": "Brazos casi estirados, tronco inclinado y pasos cortos sin pararte."
+  },
+  {
+   "seg": 6,
+   "desde": 32.572,
+   "hasta": 35.308,
+   "texto": "Pruébalo en tu próxima sesión."
+  }
+ ],
+ "control": {
+  "frases_ok": 8,
+  "frases": 8,
+  "desfase_medio_ms": 0,
+  "detalle": [
+   {
+    "frase": 0,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 8,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 1,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 1,
+    "emparejadas": 13,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 2,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 8,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 3,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 10,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 4,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 1,
+    "emparejadas": 13,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 5,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 4,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 6,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 10,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 7,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 5,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   }
+  ]
+ },
+ "palabras": [
+  {
+   "w": "El",
+   "desde": 0.1,
+   "hasta": 0.338,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "trineo",
+   "desde": 0.35,
+   "hasta": 0.7,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "no",
+   "desde": 0.713,
+   "hasta": 0.85,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "se",
+   "desde": 0.863,
+   "hasta": 0.988,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "empuja",
+   "desde": 1.0,
+   "hasta": 1.375,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "con",
+   "desde": 1.387,
+   "hasta": 1.525,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "los",
+   "desde": 1.538,
+   "hasta": 1.675,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "brazos.",
+   "desde": 1.688,
+   "hasta": 2.888,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "Brazos",
+   "desde": 3.518,
+   "hasta": 4.033,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "largos,",
+   "desde": 4.046,
+   "hasta": 4.523,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "casi",
+   "desde": 4.768,
+   "hasta": 5.077,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "estirados,",
+   "desde": 5.09,
+   "hasta": 5.734,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "y",
+   "desde": 6.005,
+   "hasta": 6.07,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "el",
+   "desde": 6.082,
+   "hasta": 6.185,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "cuerpo",
+   "desde": 6.198,
+   "hasta": 6.546,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "bajo,",
+   "desde": 6.559,
+   "hasta": 7.01,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "como",
+   "desde": 7.268,
+   "hasta": 7.487,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "si",
+   "desde": 7.5,
+   "hasta": 7.642,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "fueras",
+   "desde": 7.655,
+   "hasta": 8.003,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "a",
+   "desde": 8.015,
+   "hasta": 8.075,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "placar.",
+   "desde": 8.075,
+   "hasta": 9.275,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "El",
+   "desde": 9.889,
+   "hasta": 10.121,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "tronco,",
+   "desde": 10.134,
+   "hasta": 10.598,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "inclinado",
+   "desde": 10.881,
+   "hasta": 11.384,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "unos",
+   "desde": 11.396,
+   "hasta": 11.654,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "cuarenta",
+   "desde": 11.667,
+   "hasta": 12.028,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "y",
+   "desde": 12.041,
+   "hasta": 12.101,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "cinco",
+   "desde": 12.105,
+   "hasta": 12.427,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "grados.",
+   "desde": 12.44,
+   "hasta": 13.64,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "Pasos",
+   "desde": 14.297,
+   "hasta": 14.709,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "cortos",
+   "desde": 14.722,
+   "hasta": 15.109,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "y",
+   "desde": 15.121,
+   "hasta": 15.181,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "rápidos,",
+   "desde": 15.186,
+   "hasta": 15.74,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "apoyando",
+   "desde": 16.011,
+   "hasta": 16.449,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "la",
+   "desde": 16.462,
+   "hasta": 16.565,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "parte",
+   "desde": 16.578,
+   "hasta": 16.874,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "delantera",
+   "desde": 16.887,
+   "hasta": 17.402,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "del",
+   "desde": 17.415,
+   "hasta": 17.583,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "pie.",
+   "desde": 17.596,
+   "hasta": 18.796,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "Y",
+   "desde": 19.226,
+   "hasta": 19.419,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "no",
+   "desde": 19.432,
+   "hasta": 19.587,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "pares",
+   "desde": 19.6,
+   "hasta": 19.896,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "a",
+   "desde": 19.909,
+   "hasta": 19.969,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "mitad",
+   "desde": 19.969,
+   "hasta": 20.244,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "de",
+   "desde": 20.257,
+   "hasta": 20.347,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "carril:",
+   "desde": 20.36,
+   "hasta": 20.747,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "arrancarlo",
+   "desde": 21.056,
+   "hasta": 21.61,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "otra",
+   "desde": 21.623,
+   "hasta": 21.816,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "vez",
+   "desde": 21.829,
+   "hasta": 22.035,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "cuesta",
+   "desde": 22.048,
+   "hasta": 22.37,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "mucho",
+   "desde": 22.383,
+   "hasta": 22.667,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "más.",
+   "desde": 22.68,
+   "hasta": 23.88,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "Empuja",
+   "desde": 24.396,
+   "hasta": 24.932,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "con",
+   "desde": 24.945,
+   "hasta": 25.085,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "las",
+   "desde": 25.098,
+   "hasta": 25.264,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "piernas.",
+   "desde": 25.277,
+   "hasta": 26.477,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "Brazos",
+   "desde": 27.191,
+   "hasta": 27.699,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "casi",
+   "desde": 27.712,
+   "hasta": 27.985,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "estirados,",
+   "desde": 27.998,
+   "hasta": 28.597,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "tronco",
+   "desde": 28.832,
+   "hasta": 29.17,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "inclinado",
+   "desde": 29.183,
+   "hasta": 29.691,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "y",
+   "desde": 29.704,
+   "hasta": 29.782,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "pasos",
+   "desde": 29.795,
+   "hasta": 30.16,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "cortos",
+   "desde": 30.173,
+   "hasta": 30.563,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "sin",
+   "desde": 30.576,
+   "hasta": 30.759,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "pararte.",
+   "desde": 30.772,
+   "hasta": 31.972,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "Pruébalo",
+   "desde": 32.672,
+   "hasta": 33.114,
+   "seg": 6,
+   "frase": 7
+  },
+  {
+   "w": "en",
+   "desde": 33.127,
+   "hasta": 33.228,
+   "seg": 6,
+   "frase": 7
+  },
+  {
+   "w": "tu",
+   "desde": 33.24,
+   "hasta": 33.367,
+   "seg": 6,
+   "frase": 7
+  },
+  {
+   "w": "próxima",
+   "desde": 33.379,
+   "hasta": 33.796,
+   "seg": 6,
+   "frase": 7
+  },
+  {
+   "w": "sesión.",
+   "desde": 33.809,
+   "hasta": 35.009,
+   "seg": 6,
+   "frase": 7
+  }
+ ]
+}

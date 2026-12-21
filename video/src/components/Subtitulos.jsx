@@ -10,8 +10,11 @@ import { C, F, SAFE, H } from "../theme.js";
  * - La palabra que suena pasa de blanco hueso al acento sobrio (C.acento) con un pequeño "pop" (spring de 4
  *   fotogramas); las demás quedan al 85 % de opacidad. Las *palabras clave* del guion salen más grandes.
  */
-export const MAX_PALABRAS = 3;
-export const MAX_CARACTERES = 16;
+export const MAX_PALABRAS = 4;
+export const MAX_CARACTERES = 20;
+// Zona segura de los subtítulos en Reels: ni el 15 % superior ni el 25 % inferior (con margen para dos líneas)
+export const SUB_MIN_Y = 0.22;
+export const SUB_MAX_Y = 0.68;
 const limpia = (w) => w.replace(/\*/g, "");
 const clave = (w) => /\*/.test(w);
 
@@ -29,7 +32,14 @@ export function bloques(palabras) {
     if (/[.,;:?!…]\*?$/.test(p.w)) cerrar();
   });
   cerrar();
-  return out;
+  // Grupos de 2-4 palabras: un bloque suelto de una palabra se une al anterior de la misma frase si cabe
+  const res = [];
+  for (const b of out) {
+    const prev = res[res.length - 1];
+    if (b.length === 1 && prev && grupo(prev[0]) === grupo(b[0]) && prev.length < MAX_PALABRAS && !/[.?!…]*?$/.test(prev[prev.length - 1].w)) prev.push(...b);
+    else res.push(b);
+  }
+  return res;
 }
 
 /** Fin de cada frase (para no dejar un bloque en pantalla cuando la frase ya ha terminado) */
@@ -60,11 +70,12 @@ export function Subtitulos({ palabras, frases, posicionY }) {
   });
   if (idx < 0) return null;
   const b = bs[idx];
-  const fy = posicionY ? posicionY(t) : 0.65;
-  if (fy == null) return null;
+  const fy0 = posicionY ? posicionY(t) : 0.62;
+  if (fy0 == null) return null;
+  const fy = Math.min(SUB_MAX_Y, Math.max(SUB_MIN_Y, fy0));
   const y = fy * H;
   const largo = b.reduce((a, x) => a + limpia(x.w).length + 1, 0);
-  const size = largo > 13 ? 76 : 86;
+  const size = largo > 17 ? 70 : largo > 13 ? 78 : 86;
   // Palabra activa: la última que ha empezado a sonar dentro del bloque
   const activa = b.reduce((acc, x, j) => (t >= x.desde ? j : acc), 0);
   return (
@@ -82,11 +93,13 @@ export function Subtitulos({ palabras, frases, posicionY }) {
           justifyContent: "center",
           columnGap: size * 0.32,
           fontFamily: F.titular,
-          fontWeight: 800,
+          fontWeight: 700,
           lineHeight: 1.05,
           textTransform: "uppercase",
-          textShadow: "0 0 3px rgba(0,0,0,0.9), 0 3px 14px rgba(0,0,0,0.75)",
-          WebkitTextStroke: "1.5px rgba(11,12,15,0.55)",
+          // Blanco con contorno negro (el trazo va por detrás del relleno con paint-order) y sombra suave
+          textShadow: "0 3px 12px rgba(0,0,0,0.6)",
+          WebkitTextStroke: "9px #000",
+          paintOrder: "stroke fill",
           textAlign: "center",
         }}
       >
@@ -102,8 +115,8 @@ export function Subtitulos({ palabras, frases, posicionY }) {
               style={{
                 display: "inline-block",
                 fontSize: clave(p.w) ? size * 1.22 : size,
-                color: on ? C.acento : C.hueso,
-                opacity: on ? 1 : 0.85,
+                color: on ? C.acento : "#FFFFFF",
+                opacity: 1,
                 transform: `scale(${escala})`,
               }}
             >

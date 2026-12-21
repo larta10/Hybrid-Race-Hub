@@ -1,0 +1,120 @@
+{
+  "id": "q05-regla-80-20",
+  "fecha": "2026-12-26",
+  "hora": "19:00",
+  "tipo": "ciencia",
+  "pilar": "entrenamiento",
+  "duracion_objetivo": 28,
+  "gancho": "Entrenas *demasiado* fuerte",
+  "escenas": [
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "ilustracion": {
+        "clave": "rodaje-calle"
+      },
+      "texto": []
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "ilustracion": {
+        "clave": "descanso"
+      },
+      "texto": [
+        "Todo a tope, todos los días"
+      ]
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "ilustracion": {
+        "clave": "carrera-pabellon"
+      },
+      "texto": [],
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Cómo entrenan los mejores",
+        "subtitulo": "Atletas de resistencia de nivel nacional e internacional",
+        "etiqueta": "estudio",
+        "fuente": "Seiler, 2010, Int J Sports Physiol Perform",
+        "max": 100,
+        "sufijo": " %",
+        "barras": [
+          {
+            "etiqueta": "Sesiones suaves",
+            "valor": 80,
+            "destacar": true
+          },
+          {
+            "etiqueta": "Sesiones intensas",
+            "valor": 20
+          }
+        ]
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "ilustracion": {
+        "clave": "rodaje-calle"
+      },
+      "texto": [
+        "Suave de verdad:",
+        "puedes hablar mientras corres"
+      ]
+    }
+  ],
+  "conclusion": [
+    "Suave lo suave,",
+    "*duro* lo duro"
+  ],
+  "aplicacion": [
+    "Cuatro de cada cinco sesiones, suaves",
+    "Una o dos sesiones duras",
+    "Si puedes hablar, vas bien"
+  ],
+  "narracion": {
+    "escenas": [
+      "Si todas tus sesiones te dejan muerto, estás entrenando demasiado fuerte.",
+      "Es el error más común en el entrenamiento híbrido.",
+      "Los atletas de resistencia de élite hacen unas ocho de cada diez sesiones a baja intensidad. Solo dos, duras.",
+      "Suave de verdad: que puedas hablar mientras corres."
+    ],
+    "conclusion": "Suave lo suave, duro lo duro.",
+    "aplicacion": "Haz suaves cuatro de cada cinco sesiones y guarda una o dos para apretar.",
+    "cierre": "Guárdalo y revisa tu semana."
+  },
+  "ilustracion_final": {
+    "clave": "rodaje-calle"
+  },
+  "tarjeta_final": {
+    "titulo": "Guárdalo",
+    "lineas": [
+      "hybridracehub.com/plan-entrenamiento-hyrox",
+      "(enlace en la bio)"
+    ]
+  },
+  "musica": "auto",
+  "portada_segundo": 0.8,
+  "caption": "La mayoría entrena todo a la misma intensidad: medio fuerte. Y así ni descansas ni apuras de verdad.\n\nUna revisión de 2010 sobre atletas de resistencia de nivel nacional e internacional encontró un patrón muy repetido: alrededor del 80 % de las sesiones a baja intensidad y el 20 % restante con trabajo intenso, como series cerca del VO2máx.\n\nLimitaciones: son atletas de élite que entrenan 10-13 veces por semana. Con 4-5 sesiones, la proporción exacta importa menos que no hacerlo todo a tope.\n\n¿Cuántas sesiones suaves hiciste esta semana?\n\nPlan gratis con los ritmos de cada sesión: hybridracehub.com/plan-entrenamiento-hyrox (enlace en la bio).\n\nFuente:\nSeiler S. (2010). What is best practice for training intensity and duration distribution in endurance athletes? Int J Sports Physiol Perform, 5(3):276-291. PMID 20861519",
+  "hashtags": [
+    "#entrenamientopolarizado",
+    "#running",
+    "#hyrox",
+    "#entrenamientohibrido"
+  ],
+  "url_destino": "/plan-entrenamiento-hyrox",
+  "referencias": [
+    "Seiler S. (2010). What is best practice for training intensity and duration distribution in endurance athletes? Int J Sports Physiol Perform, 5(3):276-291. PMID 20861519"
+  ],
+  "qa_ok": false
+}

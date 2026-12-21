@@ -1,0 +1,708 @@
+{
+ "hash": "9b13a71a0313840a",
+ "voz": "edge-es-ES-AlvaroNeural",
+ "duracion": 33.0,
+ "segmentos": [
+  {
+   "tipo": "gancho",
+   "i": 0,
+   "desde": 0.0,
+   "voz_desde": 0.0,
+   "voz_hasta": 4.392,
+   "hasta": 4.642,
+   "transcripcion": "En el arrastre de trineo deja de tirar solo con los brazos"
+  },
+  {
+   "tipo": "texto",
+   "i": 1,
+   "desde": 4.642,
+   "voz_desde": 4.642,
+   "voz_hasta": 8.53,
+   "hasta": 8.78,
+   "transcripcion": "Siéntate un poco con la cadera baja y atrás"
+  },
+  {
+   "tipo": "texto",
+   "i": 2,
+   "desde": 8.78,
+   "voz_desde": 8.78,
+   "voz_hasta": 14.828,
+   "hasta": 15.078,
+   "transcripcion": "Los brazos largos y la fuerza sale de echar el cuerpo hacia atrás mano sobre mano"
+  },
+  {
+   "tipo": "texto",
+   "i": 3,
+   "desde": 15.078,
+   "voz_desde": 15.078,
+   "voz_hasta": 19.398,
+   "hasta": 19.648,
+   "transcripcion": "Y deja la cuerda a un lado para no pisarla al retroceder"
+  },
+  {
+   "tipo": "conclusion",
+   "desde": 19.648,
+   "voz_desde": 19.648,
+   "voz_hasta": 21.76,
+   "hasta": 22.01,
+   "transcripcion": "Tira con el cuerpo"
+  },
+  {
+   "tipo": "aplicacion",
+   "desde": 22.01,
+   "voz_desde": 22.01,
+   "voz_hasta": 28.514,
+   "hasta": 28.764,
+   "transcripcion": "Cadera baja y atrás brazos largos mano sobre mano y la cuerda siempre a un lado"
+  },
+  {
+   "tipo": "cierre",
+   "desde": 28.764,
+   "voz_desde": 28.764,
+   "voz_hasta": 31.5,
+   "hasta": 33.0,
+   "transcripcion": "Pruébalo en tu próxima sesión"
+  }
+ ],
+ "frases": [
+  {
+   "seg": 0,
+   "desde": 0.0,
+   "hasta": 4.392,
+   "texto": "En el arrastre de trineo, deja de tirar solo con los brazos."
+  },
+  {
+   "seg": 1,
+   "desde": 4.642,
+   "hasta": 8.53,
+   "texto": "Siéntate un poco, con la cadera baja y atrás."
+  },
+  {
+   "seg": 2,
+   "desde": 8.78,
+   "hasta": 14.828,
+   "texto": "Los brazos largos, y la fuerza sale de echar el cuerpo hacia atrás, mano sobre mano."
+  },
+  {
+   "seg": 3,
+   "desde": 15.078,
+   "hasta": 19.398,
+   "texto": "Y deja la cuerda a un lado, para no pisarla al retroceder."
+  },
+  {
+   "seg": 4,
+   "desde": 19.648,
+   "hasta": 21.76,
+   "texto": "Tira con el cuerpo."
+  },
+  {
+   "seg": 5,
+   "desde": 22.01,
+   "hasta": 28.514,
+   "texto": "Cadera baja y atrás, brazos largos, mano sobre mano, y la cuerda siempre a un lado."
+  },
+  {
+   "seg": 6,
+   "desde": 28.764,
+   "hasta": 31.5,
+   "texto": "Pruébalo en tu próxima sesión."
+  }
+ ],
+ "control": {
+  "frases_ok": 7,
+  "frases": 7,
+  "desfase_medio_ms": 1,
+  "detalle": [
+   {
+    "frase": 0,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 12,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 1,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 9,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 2,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 1,
+    "emparejadas": 16,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 3,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 1,
+    "emparejadas": 12,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 4,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 4,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 5,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 2,
+    "emparejadas": 16,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 6,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 5,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   }
+  ]
+ },
+ "palabras": [
+  {
+   "w": "En",
+   "desde": 0.1,
+   "hasta": 0.312,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "el",
+   "desde": 0.325,
+   "hasta": 0.425,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "arrastre",
+   "desde": 0.438,
+   "hasta": 0.812,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "de",
+   "desde": 0.825,
+   "hasta": 0.925,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "trineo,",
+   "desde": 0.938,
+   "hasta": 1.375,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "deja",
+   "desde": 1.663,
+   "hasta": 1.9,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "de",
+   "desde": 1.913,
+   "hasta": 2.013,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "tirar",
+   "desde": 2.025,
+   "hasta": 2.337,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "solo",
+   "desde": 2.35,
+   "hasta": 2.6,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "con",
+   "desde": 2.612,
+   "hasta": 2.75,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "los",
+   "desde": 2.763,
+   "hasta": 2.9,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "brazos.",
+   "desde": 2.913,
+   "hasta": 4.112,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "Siéntate",
+   "desde": 4.742,
+   "hasta": 5.322,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "un",
+   "desde": 5.335,
+   "hasta": 5.464,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "poco,",
+   "desde": 5.477,
+   "hasta": 5.863,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "con",
+   "desde": 6.056,
+   "hasta": 6.211,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "la",
+   "desde": 6.224,
+   "hasta": 6.314,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "cadera",
+   "desde": 6.327,
+   "hasta": 6.675,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "baja",
+   "desde": 6.688,
+   "hasta": 6.984,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "y",
+   "desde": 6.997,
+   "hasta": 7.057,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "atrás.",
+   "desde": 7.062,
+   "hasta": 8.262,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "Los",
+   "desde": 8.88,
+   "hasta": 9.202,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "brazos",
+   "desde": 9.215,
+   "hasta": 9.576,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "largos,",
+   "desde": 9.589,
+   "hasta": 10.04,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "y",
+   "desde": 10.272,
+   "hasta": 10.332,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "la",
+   "desde": 10.332,
+   "hasta": 10.439,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "fuerza",
+   "desde": 10.452,
+   "hasta": 10.8,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "sale",
+   "desde": 10.813,
+   "hasta": 11.058,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "de",
+   "desde": 11.071,
+   "hasta": 11.174,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "echar",
+   "desde": 11.187,
+   "hasta": 11.457,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "el",
+   "desde": 11.47,
+   "hasta": 11.56,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "cuerpo",
+   "desde": 11.573,
+   "hasta": 11.947,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "hacia",
+   "desde": 11.96,
+   "hasta": 12.179,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "atrás,",
+   "desde": 12.192,
+   "hasta": 12.591,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "mano",
+   "desde": 12.875,
+   "hasta": 13.171,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "sobre",
+   "desde": 13.184,
+   "hasta": 13.442,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "mano.",
+   "desde": 13.455,
+   "hasta": 14.655,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "Y",
+   "desde": 15.178,
+   "hasta": 15.371,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "deja",
+   "desde": 15.384,
+   "hasta": 15.629,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "la",
+   "desde": 15.642,
+   "hasta": 15.745,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "cuerda",
+   "desde": 15.758,
+   "hasta": 16.054,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "a",
+   "desde": 16.067,
+   "hasta": 16.127,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "un",
+   "desde": 16.127,
+   "hasta": 16.235,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "lado,",
+   "desde": 16.248,
+   "hasta": 16.608,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "para",
+   "desde": 16.892,
+   "hasta": 17.072,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "no",
+   "desde": 17.085,
+   "hasta": 17.214,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "pisarla",
+   "desde": 17.227,
+   "hasta": 17.665,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "al",
+   "desde": 17.678,
+   "hasta": 17.755,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "retroceder.",
+   "desde": 17.768,
+   "hasta": 18.968,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "Tira",
+   "desde": 19.749,
+   "hasta": 20.042,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "con",
+   "desde": 20.055,
+   "hasta": 20.208,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "el",
+   "desde": 20.22,
+   "hasta": 20.322,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "cuerpo.",
+   "desde": 20.335,
+   "hasta": 21.535,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "Cadera",
+   "desde": 22.11,
+   "hasta": 22.566,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "baja",
+   "desde": 22.579,
+   "hasta": 22.904,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "y",
+   "desde": 22.917,
+   "hasta": 22.982,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "atrás,",
+   "desde": 22.995,
+   "hasta": 23.399,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "brazos",
+   "desde": 23.712,
+   "hasta": 24.102,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "largos,",
+   "desde": 24.115,
+   "hasta": 24.571,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "mano",
+   "desde": 24.844,
+   "hasta": 25.118,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "sobre",
+   "desde": 25.131,
+   "hasta": 25.391,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "mano,",
+   "desde": 25.404,
+   "hasta": 25.756,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "y",
+   "desde": 26.068,
+   "hasta": 26.128,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "la",
+   "desde": 26.128,
+   "hasta": 26.225,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "cuerda",
+   "desde": 26.238,
+   "hasta": 26.55,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "siempre",
+   "desde": 26.563,
+   "hasta": 26.928,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "a",
+   "desde": 26.941,
+   "hasta": 27.001,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "un",
+   "desde": 27.001,
+   "hasta": 27.097,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "lado.",
+   "desde": 27.11,
+   "hasta": 28.31,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "Pruébalo",
+   "desde": 28.864,
+   "hasta": 29.306,
+   "seg": 6,
+   "frase": 6
+  },
+  {
+   "w": "en",
+   "desde": 29.319,
+   "hasta": 29.42,
+   "seg": 6,
+   "frase": 6
+  },
+  {
+   "w": "tu",
+   "desde": 29.432,
+   "hasta": 29.559,
+   "seg": 6,
+   "frase": 6
+  },
+  {
+   "w": "próxima",
+   "desde": 29.571,
+   "hasta": 29.988,
+   "seg": 6,
+   "frase": 6
+  },
+  {
+   "w": "sesión.",
+   "desde": 30.001,
+   "hasta": 31.201,
+   "seg": 6,
+   "frase": 6
+  }
+ ]
+}

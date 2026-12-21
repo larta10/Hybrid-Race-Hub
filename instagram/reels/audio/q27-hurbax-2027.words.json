@@ -1,0 +1,777 @@
+{
+ "hash": "58bb72ca6b969db1",
+ "voz": "edge-es-ES-AlvaroNeural",
+ "duracion": 38.736,
+ "segmentos": [
+  {
+   "tipo": "gancho",
+   "i": 0,
+   "desde": 0.0,
+   "voz_desde": 0.0,
+   "voz_hasta": 3.84,
+   "hasta": 4.09,
+   "transcripcion": "Úrbax vuelve a salir a la calle en dos mil veintisiete"
+  },
+  {
+   "tipo": "texto",
+   "i": 1,
+   "desde": 4.09,
+   "voz_desde": 4.09,
+   "voz_hasta": 8.506,
+   "hasta": 8.756,
+   "transcripcion": "Es una carrera híbrida al aire libre por el centro de la ciudad"
+  },
+  {
+   "tipo": "texto",
+   "i": 2,
+   "desde": 8.756,
+   "voz_desde": 8.756,
+   "voz_hasta": 18.484,
+   "hasta": 18.734,
+   "transcripcion": "El trece de marzo Santander El diez de abril Salamanca Y el veinticuatro Pontevedra"
+  },
+  {
+   "tipo": "texto",
+   "i": 3,
+   "desde": 18.734,
+   "voz_desde": 18.734,
+   "voz_hasta": 22.598,
+   "hasta": 22.848,
+   "transcripcion": "Después Valladolid en mayo y Oviedo en junio"
+  },
+  {
+   "tipo": "conclusion",
+   "desde": 22.848,
+   "voz_desde": 22.848,
+   "voz_hasta": 25.488,
+   "hasta": 25.738,
+   "transcripcion": "La híbrida en la calle"
+  },
+  {
+   "tipo": "aplicacion",
+   "desde": 25.738,
+   "voz_desde": 25.738,
+   "voz_hasta": 34.082,
+   "hasta": 34.332,
+   "transcripcion": "Puedes ir solo en pareja o en equipo Santander ya está abierta y el resto abre el siete de enero"
+  },
+  {
+   "tipo": "cierre",
+   "desde": 34.332,
+   "voz_desde": 34.332,
+   "voz_hasta": 37.236,
+   "hasta": 38.736,
+   "transcripcion": "Fechas y formato en la web"
+  }
+ ],
+ "frases": [
+  {
+   "seg": 0,
+   "desde": 0.0,
+   "hasta": 3.84,
+   "texto": "HURBAX vuelve a salir a la calle en dos mil veintisiete."
+  },
+  {
+   "seg": 1,
+   "desde": 4.09,
+   "hasta": 8.506,
+   "texto": "Es una carrera híbrida al aire libre, por el centro de la ciudad."
+  },
+  {
+   "seg": 2,
+   "desde": 8.756,
+   "hasta": 11.828,
+   "texto": "El trece de marzo, Santander."
+  },
+  {
+   "seg": 2,
+   "desde": 12.108,
+   "hasta": 15.132,
+   "texto": "El diez de abril, Salamanca."
+  },
+  {
+   "seg": 2,
+   "desde": 15.412,
+   "hasta": 18.484,
+   "texto": "Y el veinticuatro, Pontevedra."
+  },
+  {
+   "seg": 3,
+   "desde": 18.734,
+   "hasta": 22.598,
+   "texto": "Después, Valladolid en mayo y Oviedo en junio."
+  },
+  {
+   "seg": 4,
+   "desde": 22.848,
+   "hasta": 25.488,
+   "texto": "La híbrida, en la calle."
+  },
+  {
+   "seg": 5,
+   "desde": 25.738,
+   "hasta": 29.29,
+   "texto": "Puedes ir solo, en pareja o en equipo."
+  },
+  {
+   "seg": 5,
+   "desde": 29.57,
+   "hasta": 34.082,
+   "texto": "Santander ya está abierta y el resto abre el siete de enero."
+  },
+  {
+   "seg": 6,
+   "desde": 34.332,
+   "hasta": 37.236,
+   "texto": "Fechas y formato, en la web."
+  }
+ ],
+ "control": {
+  "frases_ok": 10,
+  "frases": 10,
+  "desfase_medio_ms": 0,
+  "detalle": [
+   {
+    "frase": 0,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 3,
+    "emparejadas": 10,
+    "ok": true,
+    "coincidencia": 0.9090909090909091,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 1,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 13,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 2,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 5,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 3,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 5,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 4,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 4,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 5,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 8,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 6,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 5,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 7,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 8,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 8,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 12,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 9,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 6,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   }
+  ]
+ },
+ "palabras": [
+  {
+   "w": "HURBAX",
+   "desde": 0.1,
+   "hasta": 0.625,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "vuelve",
+   "desde": 0.637,
+   "hasta": 0.9,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "a",
+   "desde": 0.912,
+   "hasta": 0.972,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "salir",
+   "desde": 0.972,
+   "hasta": 1.262,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "a",
+   "desde": 1.275,
+   "hasta": 1.335,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "la",
+   "desde": 1.335,
+   "hasta": 1.413,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "calle",
+   "desde": 1.425,
+   "hasta": 1.725,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "en",
+   "desde": 1.738,
+   "hasta": 1.838,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "dos",
+   "desde": 1.85,
+   "hasta": 2.013,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "mil",
+   "desde": 2.025,
+   "hasta": 2.163,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "veintisiete.",
+   "desde": 2.175,
+   "hasta": 3.375,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "Es",
+   "desde": 4.19,
+   "hasta": 4.461,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "una",
+   "desde": 4.473,
+   "hasta": 4.628,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "carrera",
+   "desde": 4.641,
+   "hasta": 5.041,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "híbrida",
+   "desde": 5.053,
+   "hasta": 5.427,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "al",
+   "desde": 5.44,
+   "hasta": 5.543,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "aire",
+   "desde": 5.556,
+   "hasta": 5.762,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "libre,",
+   "desde": 5.775,
+   "hasta": 6.136,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "por",
+   "desde": 6.355,
+   "hasta": 6.51,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "el",
+   "desde": 6.522,
+   "hasta": 6.651,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "centro",
+   "desde": 6.664,
+   "hasta": 6.973,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "de",
+   "desde": 6.986,
+   "hasta": 7.064,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "la",
+   "desde": 7.077,
+   "hasta": 7.167,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "ciudad.",
+   "desde": 7.18,
+   "hasta": 8.38,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "El",
+   "desde": 8.857,
+   "hasta": 9.102,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "trece",
+   "desde": 9.114,
+   "hasta": 9.398,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "de",
+   "desde": 9.411,
+   "hasta": 9.501,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "marzo,",
+   "desde": 9.514,
+   "hasta": 9.978,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "Santander.",
+   "desde": 10.171,
+   "hasta": 11.371,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "El",
+   "desde": 12.209,
+   "hasta": 12.441,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "diez",
+   "desde": 12.454,
+   "hasta": 12.673,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "de",
+   "desde": 12.686,
+   "hasta": 12.763,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "abril,",
+   "desde": 12.776,
+   "hasta": 13.124,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "Salamanca.",
+   "desde": 13.433,
+   "hasta": 14.633,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "Y",
+   "desde": 15.513,
+   "hasta": 15.667,
+   "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "el",
+   "desde": 15.68,
+   "hasta": 15.796,
+   "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "veinticuatro,",
+   "desde": 15.809,
+   "hasta": 16.505,
+   "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "Pontevedra.",
+   "desde": 16.814,
+   "hasta": 18.014,
+   "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "Después,",
+   "desde": 18.835,
+   "hasta": 19.479,
+   "seg": 3,
+   "frase": 5
+  },
+  {
+   "w": "Valladolid",
+   "desde": 19.698,
+   "hasta": 20.201,
+   "seg": 3,
+   "frase": 5
+  },
+  {
+   "w": "en",
+   "desde": 20.214,
+   "hasta": 20.317,
+   "seg": 3,
+   "frase": 5
+  },
+  {
+   "w": "mayo",
+   "desde": 20.33,
+   "hasta": 20.678,
+   "seg": 3,
+   "frase": 5
+  },
+  {
+   "w": "y",
+   "desde": 20.69,
+   "hasta": 20.755,
+   "seg": 3,
+   "frase": 5
+  },
+  {
+   "w": "Oviedo",
+   "desde": 20.768,
+   "hasta": 21.051,
+   "seg": 3,
+   "frase": 5
+  },
+  {
+   "w": "en",
+   "desde": 21.064,
+   "hasta": 21.154,
+   "seg": 3,
+   "frase": 5
+  },
+  {
+   "w": "junio.",
+   "desde": 21.167,
+   "hasta": 22.367,
+   "seg": 3,
+   "frase": 5
+  },
+  {
+   "w": "La",
+   "desde": 22.948,
+   "hasta": 23.216,
+   "seg": 4,
+   "frase": 6
+  },
+  {
+   "w": "híbrida,",
+   "desde": 23.229,
+   "hasta": 23.662,
+   "seg": 4,
+   "frase": 6
+  },
+  {
+   "w": "en",
+   "desde": 23.905,
+   "hasta": 23.994,
+   "seg": 4,
+   "frase": 6
+  },
+  {
+   "w": "la",
+   "desde": 24.007,
+   "hasta": 24.096,
+   "seg": 4,
+   "frase": 6
+  },
+  {
+   "w": "calle.",
+   "desde": 24.109,
+   "hasta": 25.309,
+   "seg": 4,
+   "frase": 6
+  },
+  {
+   "w": "Puedes",
+   "desde": 25.838,
+   "hasta": 26.268,
+   "seg": 5,
+   "frase": 7
+  },
+  {
+   "w": "ir",
+   "desde": 26.281,
+   "hasta": 26.411,
+   "seg": 5,
+   "frase": 7
+  },
+  {
+   "w": "solo,",
+   "desde": 26.424,
+   "hasta": 26.776,
+   "seg": 5,
+   "frase": 7
+  },
+  {
+   "w": "en",
+   "desde": 26.997,
+   "hasta": 27.166,
+   "seg": 5,
+   "frase": 7
+  },
+  {
+   "w": "pareja",
+   "desde": 27.179,
+   "hasta": 27.583,
+   "seg": 5,
+   "frase": 7
+  },
+  {
+   "w": "o",
+   "desde": 27.596,
+   "hasta": 27.713,
+   "seg": 5,
+   "frase": 7
+  },
+  {
+   "w": "en",
+   "desde": 27.726,
+   "hasta": 27.804,
+   "seg": 5,
+   "frase": 7
+  },
+  {
+   "w": "equipo.",
+   "desde": 27.817,
+   "hasta": 29.017,
+   "seg": 5,
+   "frase": 7
+  },
+  {
+   "w": "Santander",
+   "desde": 29.671,
+   "hasta": 30.387,
+   "seg": 5,
+   "frase": 8
+  },
+  {
+   "w": "ya",
+   "desde": 30.4,
+   "hasta": 30.556,
+   "seg": 5,
+   "frase": 8
+  },
+  {
+   "w": "está",
+   "desde": 30.57,
+   "hasta": 30.791,
+   "seg": 5,
+   "frase": 8
+  },
+  {
+   "w": "abierta",
+   "desde": 30.804,
+   "hasta": 31.234,
+   "seg": 5,
+   "frase": 8
+  },
+  {
+   "w": "y",
+   "desde": 31.247,
+   "hasta": 31.338,
+   "seg": 5,
+   "frase": 8
+  },
+  {
+   "w": "el",
+   "desde": 31.351,
+   "hasta": 31.494,
+   "seg": 5,
+   "frase": 8
+  },
+  {
+   "w": "resto",
+   "desde": 31.507,
+   "hasta": 31.833,
+   "seg": 5,
+   "frase": 8
+  },
+  {
+   "w": "abre",
+   "desde": 31.846,
+   "hasta": 32.054,
+   "seg": 5,
+   "frase": 8
+  },
+  {
+   "w": "el",
+   "desde": 32.067,
+   "hasta": 32.197,
+   "seg": 5,
+   "frase": 8
+  },
+  {
+   "w": "siete",
+   "desde": 32.21,
+   "hasta": 32.497,
+   "seg": 5,
+   "frase": 8
+  },
+  {
+   "w": "de",
+   "desde": 32.51,
+   "hasta": 32.614,
+   "seg": 5,
+   "frase": 8
+  },
+  {
+   "w": "enero.",
+   "desde": 32.627,
+   "hasta": 33.827,
+   "seg": 5,
+   "frase": 8
+  },
+  {
+   "w": "Fechas",
+   "desde": 34.432,
+   "hasta": 34.899,
+   "seg": 6,
+   "frase": 9
+  },
+  {
+   "w": "y",
+   "desde": 34.912,
+   "hasta": 34.972,
+   "seg": 6,
+   "frase": 9
+  },
+  {
+   "w": "formato,",
+   "desde": 34.975,
+   "hasta": 35.531,
+   "seg": 6,
+   "frase": 9
+  },
+  {
+   "w": "en",
+   "desde": 35.771,
+   "hasta": 35.897,
+   "seg": 6,
+   "frase": 9
+  },
+  {
+   "w": "la",
+   "desde": 35.91,
+   "hasta": 35.998,
+   "seg": 6,
+   "frase": 9
+  },
+  {
+   "w": "web.",
+   "desde": 36.011,
+   "hasta": 37.211,
+   "seg": 6,
+   "frase": 9
+  }
+ ]
+}

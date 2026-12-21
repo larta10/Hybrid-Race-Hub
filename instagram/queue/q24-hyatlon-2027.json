@@ -1,0 +1,101 @@
+{
+  "id": "q24-hyatlon-2027",
+  "fecha": "2027-01-14",
+  "hora": "19:00",
+  "tipo": "calendario",
+  "pilar": "comunidad",
+  "duracion_objetivo": 28,
+  "gancho": "El Hyatlón vuelve en *2027*",
+  "escenas": [
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "ilustracion": {
+        "clave": "carrera-pabellon"
+      },
+      "texto": []
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "ilustracion": {
+        "clave": "sled-pull"
+      },
+      "texto": [
+        "La carrera híbrida",
+        "de la Federación de Triatlón"
+      ]
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "ilustracion": {
+        "clave": "pabellon-publico"
+      },
+      "texto": [
+        "Sevilla · Badajoz · Logroño",
+        "Tenerife · Madrid · Zaragoza"
+      ]
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "ilustracion": {
+        "clave": "parejas"
+      },
+      "texto": [
+        "Individual, dobles y relevos"
+      ]
+    }
+  ],
+  "conclusion": [
+    "Seis sedes,",
+    "*dos* formatos"
+  ],
+  "aplicacion": [
+    "H6 si es tu primera",
+    "H8 si vienes de HYROX",
+    "Primera cita: Sevilla, 12 de febrero"
+  ],
+  "narracion": {
+    "escenas": [
+      "El Hyatlón vuelve en dos mil veintisiete.",
+      "Es la carrera híbrida de la Federación Española de Triatlón.",
+      "Seis sedes: Sevilla, Badajoz, Logroño, Tenerife, Madrid y Zaragoza.",
+      "Con formato de seis u ocho estaciones, en individual, dobles y relevos."
+    ],
+    "conclusion": "Seis sedes y dos formatos.",
+    "aplicacion": "El de seis estaciones si es tu primera, el de ocho si vienes de HYROX. La primera cita, Sevilla, en febrero.",
+    "cierre": "Fechas y formatos, en la web."
+  },
+  "ilustracion_final": {
+    "clave": "carrera-pabellon"
+  },
+  "tarjeta_final": {
+    "titulo": "Toda la info",
+    "lineas": [
+      "hybridracehub.com/blog/que-es-el-hyatlon",
+      "(enlace en la bio)"
+    ]
+  },
+  "musica": "auto",
+  "portada_segundo": 0.8,
+  "caption": "El Hyatlón, la carrera híbrida de la Federación Española de Triatlón, tiene en 2027 seis sedes:\n\nSevilla (H8) · 12-14 febrero\nBadajoz (H6) · 23-25 abril\nLogroño (H6) · 30 abril-2 mayo\nTenerife (H8) · 8-10 octubre\nMadrid (H6) · 22-24 octubre\nZaragoza (H8) · 12-14 noviembre\n\nH6 y H8 son el número de estaciones. Hay individual, dobles y relevos, y en Sevilla un H4 de iniciación.\n\n¿H6 o H8?\n\nQué es el Hyatlón y fechas de cada sede: hybridracehub.com/blog/que-es-el-hyatlon (enlace en la bio).",
+  "hashtags": [
+    "#hyatlon",
+    "#carrerashibridas",
+    "#triatlon",
+    "#entrenamientohibrido"
+  ],
+  "url_destino": "/blog/que-es-el-hyatlon",
+  "referencias": [],
+  "qa_ok": false
+}

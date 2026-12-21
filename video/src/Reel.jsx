@@ -2,6 +2,7 @@ import React from "react";
 import { AbsoluteFill, Audio, Sequence, staticFile, interpolate, useCurrentFrame } from "remotion";
 import { Fondo, Planos } from "./components/Fondo.jsx";
 import { Monigote } from "./components/Monigote.jsx";
+import { Ilustracion } from "./components/Ilustracion.jsx";
 import { Gancho, TextoCinetico, FuenteChip, Marca } from "./components/Texto.jsx";
 import { GraficaAnimada } from "./components/GraficaAnimada.jsx";
 import { SenalarMusculo } from "./components/SenalarMusculo.jsx";
@@ -61,7 +62,8 @@ function srcsEscena(i, e, assets) {
 function Escena({ s, assets, reel, conVoz }) {
   const dur = s.hasta - s.desde;
   const e = s.escena;
-  const src = assets?.clips?.[String(s.i)];
+  const ilus = assets?.ilustraciones?.[String(s.i)];
+  const src = assets?.clips?.[String(s.i)] || ilus;
   // Los anillos solo se dibujan sobre el clip para el que se colocaron a mano
   const clave = e.clip?.fuente && e.clip?.id ? `${e.clip.fuente}-${e.clip.id}` : null;
   const musculos = (e.musculo || []).filter((m) => src && m.clip && m.clip === clave && typeof m.x === "number");
@@ -69,6 +71,8 @@ function Escena({ s, assets, reel, conVoz }) {
     <AbsoluteFill>
       {e.tecnica ? (
         <Monigote tecnica={e.tecnica} />
+      ) : ilus && !assets?.clips?.[String(s.i)] ? (
+        <Ilustracion src={ilus} duracion={dur} semilla={s.i} oscuro={s.tipo === "grafica" ? 0.55 : s.tipo === "gancho" ? 0.25 : 0.35} entrada={s.i ? 5 : 0} />
       ) : (
         <Planos srcs={srcsEscena(s.i, e, assets)} duracion={dur} semilla={s.i} oscuro={s.tipo === "grafica" ? 0.5 : s.tipo === "gancho" ? 0.3 : 0.4} desenfoque={s.tipo === "grafica" ? 6 : 0} sinCortes={musculos.length > 0} />
       )}
@@ -146,7 +150,9 @@ export function Reel({ reel, assets }) {
             <Escena s={s} assets={assets} reel={reel} conVoz={Boolean(narr)} />
           ) : (
             <AbsoluteFill>
-              <Fondo src={assets?.clips?.final} clipSeg={assets?.clipSeg?.final} duracion={s.hasta - s.desde} semilla={k} oscuro={0.5} desenfoque={8} />
+              {!assets?.clips?.final && assets?.ilustraciones?.final
+                ? <Ilustracion src={assets.ilustraciones.final} duracion={s.hasta - s.desde} semilla={k} oscuro={0.62} entrada={5} />
+                : <Fondo src={assets?.clips?.final} clipSeg={assets?.clipSeg?.final} duracion={s.hasta - s.desde} semilla={k} oscuro={0.5} desenfoque={8} />}
               {s.tipo === "conclusion" && <Conclusion lineas={reel.conclusion} duracion={s.hasta - s.desde} />}
               {s.tipo === "aplicacion" && <Aplicacion puntos={reel.aplicacion} titulo={reel.aplicacion_titulo} duracion={s.hasta - s.desde} />}
               {s.tipo === "cierre" && <TarjetaFinal titulo={reel.tarjeta_final?.titulo} lineas={reel.tarjeta_final?.lineas} duracion={s.hasta - s.desde} />}

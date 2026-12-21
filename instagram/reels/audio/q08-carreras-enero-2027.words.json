@@ -1,0 +1,763 @@
+{
+ "hash": "a0757ba6f6e6a5d9",
+ "voz": "edge-es-ES-AlvaroNeural",
+ "duracion": 40.024,
+ "segmentos": [
+  {
+   "tipo": "gancho",
+   "i": 0,
+   "desde": 0.0,
+   "voz_desde": 0.0,
+   "voz_hasta": 5.048,
+   "hasta": 5.298,
+   "transcripcion": "Quieres competir en enero Estas son las fechas"
+  },
+  {
+   "tipo": "texto",
+   "i": 1,
+   "desde": 5.298,
+   "voz_desde": 5.298,
+   "voz_hasta": 13.138,
+   "hasta": 13.388,
+   "transcripcion": "El dos Úrbax de Navidad en Avilés El nueve a te hache equis bai Jái pro en Móstoles"
+  },
+  {
+   "tipo": "texto",
+   "i": 2,
+   "desde": 13.388,
+   "voz_desde": 13.388,
+   "voz_hasta": 21.492,
+   "hasta": 21.742,
+   "transcripcion": "El dieciséis Jart Fit Chálench en Sevilla Y el veintitrés KGM Jáibrid Reis en Elda"
+  },
+  {
+   "tipo": "texto",
+   "i": 3,
+   "desde": 21.742,
+   "voz_desde": 21.742,
+   "voz_hasta": 26.398,
+   "hasta": 26.648,
+   "transcripcion": "Ese mismo día una prueba de la serie Jáibrid Zon en Zamudio"
+  },
+  {
+   "tipo": "conclusion",
+   "desde": 26.648,
+   "voz_desde": 26.648,
+   "voz_hasta": 29.24,
+   "hasta": 29.49,
+   "transcripcion": "Enero también se compite"
+  },
+  {
+   "tipo": "aplicacion",
+   "desde": 29.49,
+   "voz_desde": 29.49,
+   "voz_hasta": 35.802,
+   "hasta": 36.052,
+   "transcripcion": "Mira cuál te pilla cerca comprueba cuándo cierra la inscripción y prepárala con el plan gratis"
+  },
+  {
+   "tipo": "cierre",
+   "desde": 36.052,
+   "voz_desde": 36.052,
+   "voz_hasta": 38.524,
+   "hasta": 40.024,
+   "transcripcion": "Todo el mes en la web"
+  }
+ ],
+ "frases": [
+  {
+   "seg": 0,
+   "desde": 0.0,
+   "hasta": 2.376,
+   "texto": "¿Quieres competir en enero?"
+  },
+  {
+   "seg": 0,
+   "desde": 2.696,
+   "hasta": 5.048,
+   "texto": "Estas son las fechas."
+  },
+  {
+   "seg": 1,
+   "desde": 5.298,
+   "hasta": 8.706,
+   "texto": "El dos, HURBAX de Navidad en Avilés."
+  },
+  {
+   "seg": 1,
+   "desde": 8.986,
+   "hasta": 13.138,
+   "texto": "El nueve, ATHX by HYPRO en Móstoles."
+  },
+  {
+   "seg": 2,
+   "desde": 13.388,
+   "hasta": 17.108,
+   "texto": "El dieciséis, Heart Fit Challenge en Sevilla."
+  },
+  {
+   "seg": 2,
+   "desde": 17.388,
+   "hasta": 21.492,
+   "texto": "Y el veintitrés, KGM Hybrid Race en Elda."
+  },
+  {
+   "seg": 3,
+   "desde": 21.742,
+   "hasta": 26.398,
+   "texto": "Ese mismo día, una prueba de la serie Hybrid Zone en Zamudio."
+  },
+  {
+   "seg": 4,
+   "desde": 26.648,
+   "hasta": 29.24,
+   "texto": "Enero también se compite."
+  },
+  {
+   "seg": 5,
+   "desde": 29.49,
+   "hasta": 35.802,
+   "texto": "Mira cuál te pilla cerca, comprueba cuándo cierra la inscripción y prepárala con el plan gratis."
+  },
+  {
+   "seg": 6,
+   "desde": 36.052,
+   "hasta": 38.524,
+   "texto": "Todo el mes, en la web."
+  }
+ ],
+ "control": {
+  "frases_ok": 10,
+  "frases": 10,
+  "desfase_medio_ms": 0,
+  "detalle": [
+   {
+    "frase": 0,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 4,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 1,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 4,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 2,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 6,
+    "ok": true,
+    "coincidencia": 0.8571428571428571,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 3,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 4,
+    "ok": true,
+    "coincidencia": 0.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 4,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 5,
+    "ok": true,
+    "coincidencia": 0.7142857142857143,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 5,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 6,
+    "ok": true,
+    "coincidencia": 0.75,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 6,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 10,
+    "ok": true,
+    "coincidencia": 0.8333333333333334,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 7,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 4,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 8,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 16,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 9,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 6,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   }
+  ]
+ },
+ "palabras": [
+  {
+   "w": "¿Quieres",
+   "desde": 0.1,
+   "hasta": 0.463,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "competir",
+   "desde": 0.475,
+   "hasta": 0.925,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "en",
+   "desde": 0.938,
+   "hasta": 1.025,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "enero?",
+   "desde": 1.038,
+   "hasta": 2.237,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "Estas",
+   "desde": 2.796,
+   "hasta": 3.208,
+   "seg": 0,
+   "frase": 1
+  },
+  {
+   "w": "son",
+   "desde": 3.221,
+   "hasta": 3.371,
+   "seg": 0,
+   "frase": 1
+  },
+  {
+   "w": "las",
+   "desde": 3.383,
+   "hasta": 3.546,
+   "seg": 0,
+   "frase": 1
+  },
+  {
+   "w": "fechas.",
+   "desde": 3.558,
+   "hasta": 4.758,
+   "seg": 0,
+   "frase": 1
+  },
+  {
+   "w": "El",
+   "desde": 5.399,
+   "hasta": 5.657,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "dos,",
+   "desde": 5.669,
+   "hasta": 5.953,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "HURBAX",
+   "desde": 6.223,
+   "hasta": 6.597,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "de",
+   "desde": 6.61,
+   "hasta": 6.687,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "Navidad",
+   "desde": 6.7,
+   "hasta": 7.087,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "en",
+   "desde": 7.1,
+   "hasta": 7.177,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "Avilés.",
+   "desde": 7.19,
+   "hasta": 8.39,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "El",
+   "desde": 9.087,
+   "hasta": 9.293,
+   "seg": 1,
+   "frase": 3
+  },
+  {
+   "w": "nueve,",
+   "desde": 9.306,
+   "hasta": 9.692,
+   "seg": 1,
+   "frase": 3
+  },
+  {
+   "w": "ATHX",
+   "desde": 9.924,
+   "hasta": 10.288,
+   "seg": 1,
+   "frase": 3
+  },
+  {
+   "w": "by",
+   "desde": 10.288,
+   "hasta": 10.652,
+   "seg": 1,
+   "frase": 3
+  },
+  {
+   "w": "HYPRO",
+   "desde": 10.652,
+   "hasta": 11.381,
+   "seg": 1,
+   "frase": 3
+  },
+  {
+   "w": "en",
+   "desde": 11.393,
+   "hasta": 11.484,
+   "seg": 1,
+   "frase": 3
+  },
+  {
+   "w": "Móstoles.",
+   "desde": 11.497,
+   "hasta": 12.697,
+   "seg": 1,
+   "frase": 3
+  },
+  {
+   "w": "El",
+   "desde": 13.489,
+   "hasta": 13.695,
+   "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "dieciséis,",
+   "desde": 13.708,
+   "hasta": 14.326,
+   "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "Heart",
+   "desde": 14.597,
+   "hasta": 14.855,
+   "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "Fit",
+   "desde": 14.868,
+   "hasta": 15.048,
+   "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "Challenge",
+   "desde": 15.061,
+   "hasta": 15.46,
+   "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "en",
+   "desde": 15.473,
+   "hasta": 15.576,
+   "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "Sevilla.",
+   "desde": 15.589,
+   "hasta": 16.789,
+   "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "Y",
+   "desde": 17.489,
+   "hasta": 17.656,
+   "seg": 2,
+   "frase": 5
+  },
+  {
+   "w": "el",
+   "desde": 17.669,
+   "hasta": 17.772,
+   "seg": 2,
+   "frase": 5
+  },
+  {
+   "w": "veintitrés,",
+   "desde": 17.785,
+   "hasta": 18.442,
+   "seg": 2,
+   "frase": 5
+  },
+  {
+   "w": "KGM",
+   "desde": 18.7,
+   "hasta": 19.164,
+   "seg": 2,
+   "frase": 5
+  },
+  {
+   "w": "Hybrid",
+   "desde": 19.177,
+   "hasta": 19.576,
+   "seg": 2,
+   "frase": 5
+  },
+  {
+   "w": "Race",
+   "desde": 19.576,
+   "hasta": 19.976,
+   "seg": 2,
+   "frase": 5
+  },
+  {
+   "w": "en",
+   "desde": 19.989,
+   "hasta": 20.092,
+   "seg": 2,
+   "frase": 5
+  },
+  {
+   "w": "Elda.",
+   "desde": 20.105,
+   "hasta": 21.305,
+   "seg": 2,
+   "frase": 5
+  },
+  {
+   "w": "Ese",
+   "desde": 21.843,
+   "hasta": 22.165,
+   "seg": 3,
+   "frase": 6
+  },
+  {
+   "w": "mismo",
+   "desde": 22.178,
+   "hasta": 22.487,
+   "seg": 3,
+   "frase": 6
+  },
+  {
+   "w": "día,",
+   "desde": 22.5,
+   "hasta": 22.809,
+   "seg": 3,
+   "frase": 6
+  },
+  {
+   "w": "una",
+   "desde": 23.093,
+   "hasta": 23.235,
+   "seg": 3,
+   "frase": 6
+  },
+  {
+   "w": "prueba",
+   "desde": 23.247,
+   "hasta": 23.531,
+   "seg": 3,
+   "frase": 6
+  },
+  {
+   "w": "de",
+   "desde": 23.544,
+   "hasta": 23.621,
+   "seg": 3,
+   "frase": 6
+  },
+  {
+   "w": "la",
+   "desde": 23.634,
+   "hasta": 23.737,
+   "seg": 3,
+   "frase": 6
+  },
+  {
+   "w": "serie",
+   "desde": 23.75,
+   "hasta": 24.046,
+   "seg": 3,
+   "frase": 6
+  },
+  {
+   "w": "Hybrid",
+   "desde": 24.059,
+   "hasta": 24.388,
+   "seg": 3,
+   "frase": 6
+  },
+  {
+   "w": "Zone",
+   "desde": 24.388,
+   "hasta": 24.716,
+   "seg": 3,
+   "frase": 6
+  },
+  {
+   "w": "en",
+   "desde": 24.729,
+   "hasta": 24.832,
+   "seg": 3,
+   "frase": 6
+  },
+  {
+   "w": "Zamudio.",
+   "desde": 24.845,
+   "hasta": 26.045,
+   "seg": 3,
+   "frase": 6
+  },
+  {
+   "w": "Enero",
+   "desde": 26.748,
+   "hasta": 27.169,
+   "seg": 4,
+   "frase": 7
+  },
+  {
+   "w": "también",
+   "desde": 27.182,
+   "hasta": 27.564,
+   "seg": 4,
+   "frase": 7
+  },
+  {
+   "w": "se",
+   "desde": 27.577,
+   "hasta": 27.679,
+   "seg": 4,
+   "frase": 7
+  },
+  {
+   "w": "compite.",
+   "desde": 27.692,
+   "hasta": 28.892,
+   "seg": 4,
+   "frase": 7
+  },
+  {
+   "w": "Mira",
+   "desde": 29.591,
+   "hasta": 29.956,
+   "seg": 5,
+   "frase": 8
+  },
+  {
+   "w": "cuál",
+   "desde": 29.969,
+   "hasta": 30.216,
+   "seg": 5,
+   "frase": 8
+  },
+  {
+   "w": "te",
+   "desde": 30.229,
+   "hasta": 30.346,
+   "seg": 5,
+   "frase": 8
+  },
+  {
+   "w": "pilla",
+   "desde": 30.359,
+   "hasta": 30.594,
+   "seg": 5,
+   "frase": 8
+  },
+  {
+   "w": "cerca,",
+   "desde": 30.607,
+   "hasta": 31.049,
+   "seg": 5,
+   "frase": 8
+  },
+  {
+   "w": "comprueba",
+   "desde": 31.297,
+   "hasta": 31.779,
+   "seg": 5,
+   "frase": 8
+  },
+  {
+   "w": "cuándo",
+   "desde": 31.792,
+   "hasta": 32.104,
+   "seg": 5,
+   "frase": 8
+  },
+  {
+   "w": "cierra",
+   "desde": 32.117,
+   "hasta": 32.391,
+   "seg": 5,
+   "frase": 8
+  },
+  {
+   "w": "la",
+   "desde": 32.404,
+   "hasta": 32.495,
+   "seg": 5,
+   "frase": 8
+  },
+  {
+   "w": "inscripción",
+   "desde": 32.508,
+   "hasta": 33.12,
+   "seg": 5,
+   "frase": 8
+  },
+  {
+   "w": "y",
+   "desde": 33.133,
+   "hasta": 33.193,
+   "seg": 5,
+   "frase": 8
+  },
+  {
+   "w": "prepárala",
+   "desde": 33.198,
+   "hasta": 33.719,
+   "seg": 5,
+   "frase": 8
+  },
+  {
+   "w": "con",
+   "desde": 33.732,
+   "hasta": 33.888,
+   "seg": 5,
+   "frase": 8
+  },
+  {
+   "w": "el",
+   "desde": 33.901,
+   "hasta": 34.018,
+   "seg": 5,
+   "frase": 8
+  },
+  {
+   "w": "plan",
+   "desde": 34.031,
+   "hasta": 34.253,
+   "seg": 5,
+   "frase": 8
+  },
+  {
+   "w": "gratis.",
+   "desde": 34.266,
+   "hasta": 35.466,
+   "seg": 5,
+   "frase": 8
+  },
+  {
+   "w": "Todo",
+   "desde": 36.152,
+   "hasta": 36.418,
+   "seg": 6,
+   "frase": 9
+  },
+  {
+   "w": "el",
+   "desde": 36.43,
+   "hasta": 36.506,
+   "seg": 6,
+   "frase": 9
+  },
+  {
+   "w": "mes,",
+   "desde": 36.519,
+   "hasta": 36.834,
+   "seg": 6,
+   "frase": 9
+  },
+  {
+   "w": "en",
+   "desde": 37.062,
+   "hasta": 37.15,
+   "seg": 6,
+   "frase": 9
+  },
+  {
+   "w": "la",
+   "desde": 37.163,
+   "hasta": 37.251,
+   "seg": 6,
+   "frase": 9
+  },
+  {
+   "w": "web.",
+   "desde": 37.264,
+   "hasta": 38.464,
+   "seg": 6,
+   "frase": 9
+  }
+ ]
+}

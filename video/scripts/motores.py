@@ -51,8 +51,17 @@ def asegurar_kokoro() -> Path:
     return d
 
 
+def voz_edge(cfg: dict) -> str:
+    """Voz de edge-tts: la variable de entorno TTS_VOICE manda sobre voz.json."""
+    return os.environ.get("TTS_VOICE") or cfg.get("voz") or "es-ES-AlvaroNeural"
+
+
 def cargar_motor(cfg: dict):
     motor = cfg.get("motor", "piper")
+    if motor == "edge":
+        import edge_tts  # noqa: F401  (falla aquí si no está instalado y se pasa al motor de reserva)
+
+        return {"voz": voz_edge(cfg)}
     if motor == "kokoro":
         from kokoro_onnx import Kokoro
 
@@ -67,7 +76,52 @@ def cargar_motor(cfg: dict):
 
 
 def nombre_voz(cfg: dict) -> str:
+    if cfg.get("motor") == "edge":
+        return f"edge-{voz_edge(cfg)}"
     return f"kokoro-{cfg['voz']}" if cfg.get("motor") == "kokoro" else cfg["modelo"]
+
+
+# ---------- edge-tts: voz neuronal es-ES con tiempos por palabra (WordBoundary) ----------
+EDGE_SR = 24000
+
+
+def _mp3_a_pcm(mp3: bytes, sr: int = EDGE_SR) -> bytes:
+    import subprocess
+
+    ff = os.environ.get("FFMPEG_PATH", "ffmpeg")
+    r = subprocess.run([ff, "-hide_banner", "-loglevel", "error", "-i", "pipe:0", "-f", "s16le", "-ac", "1", "-ar", str(sr), "pipe:1"], input=mp3, capture_output=True)
+    if r.returncode != 0 or not r.stdout:
+        raise RuntimeError(f"ffmpeg no pudo decodificar el audio de edge-tts: {r.stderr[-300:]!r}")
+    return r.stdout
+
+
+def sintetizar_edge(motor: dict, cfg: dict, texto: str, rate: str | None = None) -> tuple[int, bytes, list[dict]]:
+    """Sintetiza con edge-tts y devuelve (sr, pcm, palabras) con los tiempos de WordBoundary en segundos,
+    relativos al inicio del audio devuelto. rate entre -5 % y 0 % (cfg["velocidad"], p. ej. "-3%")."""
+    import asyncio
+
+    import edge_tts
+
+    async def run():
+        audio, palabras = b"", []
+        com = edge_tts.Communicate(texto, motor["voz"], rate=rate or cfg.get("velocidad", "-3%"), pitch=cfg.get("tono", "+0Hz"), boundary="WordBoundary")
+        async for ch in com.stream():
+            if ch["type"] == "audio":
+                audio += ch["data"]
+            elif ch["type"] == "WordBoundary":
+                d = ch["offset"] / 1e7
+                palabras.append({"w": ch["text"], "desde": d, "hasta": d + ch["duration"] / 1e7})
+        return audio, palabras
+
+    ultimo = None
+    for _ in range(3):  # el servicio a veces corta la conexión: tres intentos
+        try:
+            audio, palabras = asyncio.run(run())
+            if audio:
+                return EDGE_SR, _mp3_a_pcm(audio), palabras
+        except Exception as e:  # noqa: BLE001
+            ultimo = e
+    raise RuntimeError(f"edge-tts sin audio para «{texto[:40]}»: {ultimo}")
 
 
 def diccionario(base: dict, cfg: dict) -> dict:
@@ -82,6 +136,9 @@ def diccionario(base: dict, cfg: dict) -> dict:
 
 
 def sintetizar_frase(motor, cfg: dict, texto: str) -> tuple[int, bytes]:
+    if cfg.get("motor") == "edge":
+        sr, pcm, _ = sintetizar_edge(motor, cfg, texto)
+        return sr, pcm
     if cfg.get("motor") == "kokoro":
         x, sr = motor.create(texto, voice=cfg["voz"], speed=cfg.get("velocidad", 1.0), lang="es")
         x = np.asarray(x, dtype=np.float32)

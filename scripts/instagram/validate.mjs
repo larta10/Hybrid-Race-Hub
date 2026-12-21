@@ -46,6 +46,21 @@ for (const r of reels) {
   }
 }
 for (const a of avisos) console.log(`  aviso ${a}`);
+
+// Cola diaria (instagram/queue)
+const { loadQueue, validarReelCola } = await import("./lib/cola.mjs");
+const cola = loadQueue();
+const fechas = new Set();
+for (const r of cola) {
+  const errs = validarReelCola(r);
+  if (fechas.has(r.fecha)) errs.push(`${r.id}: fecha repetida (${r.fecha})`);
+  fechas.add(r.fecha);
+  if (errs.length) {
+    errors += errs.length;
+    errs.forEach((e) => console.log(`✗ queue/${e}`));
+  }
+}
+console.log(`${cola.length} Reels en la cola diaria${cola.length ? ` (del ${cola[0].fecha} al ${cola[cola.length - 1].fecha})` : ""}`);
 console.log(`${reels.length} guiones de Reel · ${listos} listos para publicar (clips revisados y control de calidad hecho)`);
 
 if (errors) {

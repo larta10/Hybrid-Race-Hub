@@ -269,7 +269,7 @@ export function GraficaAnimada({ grafica: g, duracion }) {
             color: estudio ? C.tinta : C.suave,
           }}
         >
-          {estudio ? "DATOS DEL ESTUDIO" : "EJEMPLO ILUSTRATIVO"}
+          {estudio ? "DATOS DEL ESTUDIO" : g.etiqueta === "dato" ? "DATO OFICIAL" : "EJEMPLO ILUSTRATIVO"}
         </div>
         <div style={{ fontFamily: F.titular, fontWeight: 800, fontSize: 70, lineHeight: 1, color: C.hueso, margin: "22px 0 10px", textTransform: "uppercase" }}>{g.titulo}</div>
         {g.subtitulo && <div style={{ fontFamily: F.texto, fontSize: 32, lineHeight: 1.25, color: C.suave, marginBottom: 30 }}>{g.subtitulo}</div>}

@@ -1,0 +1,724 @@
+{
+ "hash": "e8edbe0bb775cbe3",
+ "voz": "edge-es-ES-AlvaroNeural",
+ "duracion": 34.792,
+ "segmentos": [
+  {
+   "tipo": "gancho",
+   "i": 0,
+   "desde": 0.0,
+   "voz_desde": 0.0,
+   "voz_hasta": 5.944,
+   "hasta": 6.194,
+   "transcripcion": "Cien wol bols al final de una Jáirocs Así se hacen sin morir"
+  },
+  {
+   "tipo": "texto",
+   "i": 1,
+   "desde": 6.194,
+   "voz_desde": 6.194,
+   "voz_hasta": 10.514,
+   "hasta": 10.764,
+   "transcripcion": "El balón pegado al pecho con los codos debajo"
+  },
+  {
+   "tipo": "texto",
+   "i": 2,
+   "desde": 10.764,
+   "voz_desde": 10.764,
+   "voz_hasta": 17.1,
+   "hasta": 17.35,
+   "transcripcion": "Baja a sentadilla completa y sube rápido el balón sale con las piernas no con los brazos"
+  },
+  {
+   "tipo": "texto",
+   "i": 3,
+   "desde": 17.35,
+   "voz_desde": 17.35,
+   "voz_hasta": 22.366,
+   "hasta": 22.616,
+   "transcripcion": "Y parte en series cortas desde el principio no cuando ya no puedas más"
+  },
+  {
+   "tipo": "conclusion",
+   "desde": 22.616,
+   "voz_desde": 22.616,
+   "voz_hasta": 24.704,
+   "hasta": 24.954,
+   "transcripcion": "Piernas y ritmo"
+  },
+  {
+   "tipo": "aplicacion",
+   "desde": 24.954,
+   "voz_desde": 24.954,
+   "voz_hasta": 30.786,
+   "hasta": 31.036,
+   "transcripcion": "Bloques de diez a quince pausas cortas e iguales y suelta el aire al lanzar"
+  },
+  {
+   "tipo": "cierre",
+   "desde": 31.036,
+   "voz_desde": 31.036,
+   "voz_hasta": 33.292,
+   "hasta": 34.792,
+   "transcripcion": "Pruébalo esta semana"
+  }
+ ],
+ "frases": [
+  {
+   "seg": 0,
+   "desde": 0.0,
+   "hasta": 3.168,
+   "texto": "Cien wall balls al final de una HYROX."
+  },
+  {
+   "seg": 0,
+   "desde": 3.448,
+   "hasta": 5.944,
+   "texto": "Así se hacen sin morir."
+  },
+  {
+   "seg": 1,
+   "desde": 6.194,
+   "hasta": 10.514,
+   "texto": "El balón, pegado al pecho, con los codos debajo."
+  },
+  {
+   "seg": 2,
+   "desde": 10.764,
+   "hasta": 17.1,
+   "texto": "Baja a sentadilla completa y sube rápido: el balón sale con las piernas, no con los brazos."
+  },
+  {
+   "seg": 3,
+   "desde": 17.35,
+   "hasta": 22.366,
+   "texto": "Y parte en series cortas desde el principio, no cuando ya no puedas más."
+  },
+  {
+   "seg": 4,
+   "desde": 22.616,
+   "hasta": 24.704,
+   "texto": "Piernas y ritmo."
+  },
+  {
+   "seg": 5,
+   "desde": 24.954,
+   "hasta": 30.786,
+   "texto": "Bloques de diez a quince, pausas cortas e iguales, y suelta el aire al lanzar."
+  },
+  {
+   "seg": 6,
+   "desde": 31.036,
+   "hasta": 33.292,
+   "texto": "Pruébalo esta semana."
+  }
+ ],
+ "control": {
+  "frases_ok": 8,
+  "frases": 8,
+  "desfase_medio_ms": 0,
+  "detalle": [
+   {
+    "frase": 0,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 5,
+    "ok": true,
+    "coincidencia": 0.625,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 1,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 5,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 2,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 9,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 3,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 17,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 4,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 14,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 5,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 3,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 6,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 1,
+    "emparejadas": 15,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 7,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 3,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   }
+  ]
+ },
+ "palabras": [
+  {
+   "w": "Cien",
+   "desde": 0.1,
+   "hasta": 0.412,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "wall",
+   "desde": 0.425,
+   "hasta": 0.662,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "balls",
+   "desde": 0.662,
+   "hasta": 0.9,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "al",
+   "desde": 0.912,
+   "hasta": 1.012,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "final",
+   "desde": 1.025,
+   "hasta": 1.3,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "de",
+   "desde": 1.312,
+   "hasta": 1.387,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "una",
+   "desde": 1.4,
+   "hasta": 1.575,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "HYROX.",
+   "desde": 1.587,
+   "hasta": 2.787,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "Así",
+   "desde": 3.548,
+   "hasta": 3.886,
+   "seg": 0,
+   "frase": 1
+  },
+  {
+   "w": "se",
+   "desde": 3.898,
+   "hasta": 4.061,
+   "seg": 0,
+   "frase": 1
+  },
+  {
+   "w": "hacen",
+   "desde": 4.073,
+   "hasta": 4.373,
+   "seg": 0,
+   "frase": 1
+  },
+  {
+   "w": "sin",
+   "desde": 4.386,
+   "hasta": 4.548,
+   "seg": 0,
+   "frase": 1
+  },
+  {
+   "w": "morir.",
+   "desde": 4.561,
+   "hasta": 5.761,
+   "seg": 0,
+   "frase": 1
+  },
+  {
+   "w": "El",
+   "desde": 6.295,
+   "hasta": 6.514,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "balón,",
+   "desde": 6.527,
+   "hasta": 6.952,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "pegado",
+   "desde": 7.184,
+   "hasta": 7.519,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "al",
+   "desde": 7.532,
+   "hasta": 7.635,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "pecho,",
+   "desde": 7.648,
+   "hasta": 8.099,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "con",
+   "desde": 8.344,
+   "hasta": 8.498,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "los",
+   "desde": 8.511,
+   "hasta": 8.666,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "codos",
+   "desde": 8.679,
+   "hasta": 8.975,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "debajo.",
+   "desde": 8.988,
+   "hasta": 10.188,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "Baja",
+   "desde": 10.865,
+   "hasta": 11.264,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "a",
+   "desde": 11.277,
+   "hasta": 11.337,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "sentadilla",
+   "desde": 11.337,
+   "hasta": 11.831,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "completa",
+   "desde": 11.844,
+   "hasta": 12.334,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "y",
+   "desde": 12.347,
+   "hasta": 12.411,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "sube",
+   "desde": 12.424,
+   "hasta": 12.669,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "rápido:",
+   "desde": 12.682,
+   "hasta": 13.184,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "el",
+   "desde": 13.442,
+   "hasta": 13.532,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "balón",
+   "desde": 13.545,
+   "hasta": 13.829,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "sale",
+   "desde": 13.842,
+   "hasta": 14.074,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "con",
+   "desde": 14.086,
+   "hasta": 14.228,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "las",
+   "desde": 14.241,
+   "hasta": 14.421,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "piernas,",
+   "desde": 14.434,
+   "hasta": 14.924,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "no",
+   "desde": 15.13,
+   "hasta": 15.285,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "con",
+   "desde": 15.298,
+   "hasta": 15.44,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "los",
+   "desde": 15.452,
+   "hasta": 15.581,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "brazos.",
+   "desde": 15.594,
+   "hasta": 16.794,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "Y",
+   "desde": 17.45,
+   "hasta": 17.63,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "parte",
+   "desde": 17.643,
+   "hasta": 17.927,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "en",
+   "desde": 17.94,
+   "hasta": 18.043,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "series",
+   "desde": 18.056,
+   "hasta": 18.429,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "cortas",
+   "desde": 18.442,
+   "hasta": 18.803,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "desde",
+   "desde": 18.816,
+   "hasta": 18.996,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "el",
+   "desde": 19.009,
+   "hasta": 19.074,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "principio,",
+   "desde": 19.087,
+   "hasta": 19.679,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "no",
+   "desde": 19.976,
+   "hasta": 20.079,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "cuando",
+   "desde": 20.092,
+   "hasta": 20.362,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "ya",
+   "desde": 20.375,
+   "hasta": 20.517,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "no",
+   "desde": 20.53,
+   "hasta": 20.659,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "puedas",
+   "desde": 20.672,
+   "hasta": 20.994,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "más.",
+   "desde": 21.007,
+   "hasta": 22.207,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "Piernas",
+   "desde": 22.716,
+   "hasta": 23.213,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "y",
+   "desde": 23.226,
+   "hasta": 23.286,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "ritmo.",
+   "desde": 23.29,
+   "hasta": 24.49,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "Bloques",
+   "desde": 25.054,
+   "hasta": 25.549,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "de",
+   "desde": 25.562,
+   "hasta": 25.64,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "diez",
+   "desde": 25.653,
+   "hasta": 25.887,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "a",
+   "desde": 25.9,
+   "hasta": 25.96,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "quince,",
+   "desde": 25.965,
+   "hasta": 26.473,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "pausas",
+   "desde": 26.786,
+   "hasta": 27.202,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "cortas",
+   "desde": 27.215,
+   "hasta": 27.606,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "e",
+   "desde": 27.619,
+   "hasta": 27.679,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "iguales,",
+   "desde": 27.684,
+   "hasta": 28.179,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "y",
+   "desde": 28.439,
+   "hasta": 28.499,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "suelta",
+   "desde": 28.499,
+   "hasta": 28.856,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "el",
+   "desde": 28.869,
+   "hasta": 28.96,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "aire",
+   "desde": 28.973,
+   "hasta": 29.182,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "al",
+   "desde": 29.195,
+   "hasta": 29.26,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "lanzar.",
+   "desde": 29.273,
+   "hasta": 30.473,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "Pruébalo",
+   "desde": 31.136,
+   "hasta": 31.616,
+   "seg": 6,
+   "frase": 7
+  },
+  {
+   "w": "esta",
+   "desde": 31.629,
+   "hasta": 31.831,
+   "seg": 6,
+   "frase": 7
+  },
+  {
+   "w": "semana.",
+   "desde": 31.843,
+   "hasta": 33.043,
+   "seg": 6,
+   "frase": 7
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+  "id": "q01-athx-by-hypro-mostoles",
+  "fecha": "2026-12-22",
+  "hora": "19:00",
+  "tipo": "calendario",
+  "pilar": "comunidad",
+  "duracion_objetivo": 28,
+  "gancho": "La *primera* prueba de 2027",
+  "escenas": [
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "ilustracion": {
+        "clave": "salida"
+      },
+      "texto": []
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "ilustracion": {
+        "clave": "box-gym"
+      },
+      "texto": [
+        "ATHX by HYPRO",
+        "9 de enero · Móstoles"
+      ]
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "ilustracion": {
+        "clave": "skierg"
+      },
+      "texto": [
+        "Fuerza · Resistencia · Metcon"
+      ],
+      "grafica": {
+        "tipo": "contador",
+        "titulo": "Por pareja",
+        "etiqueta": "dato",
+        "fuente": "hypro.es/athx2027",
+        "valor": 60,
+        "unidad": "€",
+        "texto": "Parejas masculinas, femeninas y mixtas. Categorías ATHX y ATHX PRO."
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "ilustracion": {
+        "clave": "calendario-mesa"
+      },
+      "texto": [
+        "Inscripción hasta el 3 de enero",
+        "a las 23:59"
+      ]
+    }
+  ],
+  "conclusion": [
+    "Abre la temporada",
+    "en *parejas*"
+  ],
+  "aplicacion": [
+    "Busca pareja esta semana",
+    "Elige ATHX o ATHX PRO",
+    "Inscríbete antes del 3 de enero"
+  ],
+  "narracion": {
+    "escenas": [
+      "La primera prueba híbrida de dos mil veintisiete ya tiene fecha.",
+      "ATHX by HYPRO. Nueve de enero, en Móstoles, en el HYPRO Hybrid Club.",
+      "Se compite en parejas. Tres bloques: fuerza, resistencia con tres kilómetros y esquí, y un metcon final. Sesenta euros por pareja.",
+      "Ojo, que la inscripción cierra el tres de enero a medianoche."
+    ],
+    "conclusion": "Es la forma de abrir la temporada.",
+    "aplicacion": "Busca pareja esta semana, elige categoría y apúntate antes del tres de enero.",
+    "cierre": "Todos los detalles, en la web."
+  },
+  "ilustracion_final": {
+    "clave": "parejas"
+  },
+  "tarjeta_final": {
+    "titulo": "Toda la info",
+    "lineas": [
+      "hybridracehub.com/carreras/athx-by-hypro-mostoles-2027",
+      "(enlace en la bio)"
+    ]
+  },
+  "musica": "auto",
+  "portada_segundo": 0.8,
+  "caption": "La primera prueba híbrida de 2027 es en Móstoles: ATHX by HYPRO, el sábado 9 de enero en el HYPRO Hybrid Club.\n\nSe compite en parejas (M/M, F/F y mixtas), en categoría ATHX o ATHX PRO: un bloque de fuerza, otro de resistencia con 3 km y SkiErg, y un metcon final. Cada pareja tiene su franja de 2 horas. 60 € por pareja.\n\nLa inscripción cierra el 3 de enero a las 23:59.\n\n¿Con quién irías?\n\nHorarios, formato y enlace a la inscripción: hybridracehub.com/carreras/athx-by-hypro-mostoles-2027 (enlace en la bio).",
+  "hashtags": [
+    "#athx",
+    "#carrerashibridas",
+    "#entrenamientohibrido",
+    "#mostoles",
+    "#competicionfitness"
+  ],
+  "url_destino": "/carreras/athx-by-hypro-mostoles-2027",
+  "referencias": [],
+  "qa_ok": false
+}

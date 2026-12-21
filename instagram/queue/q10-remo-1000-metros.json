@@ -1,0 +1,108 @@
+{
+  "id": "q10-remo-1000-metros",
+  "fecha": "2026-12-31",
+  "hora": "19:00",
+  "tipo": "tecnica",
+  "pilar": "estaciones",
+  "duracion_objetivo": 28,
+  "gancho": "Reman con los *brazos* (y se nota)",
+  "escenas": [
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "ilustracion": {
+        "clave": "remo"
+      },
+      "texto": []
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "ilustracion": {
+        "clave": "remo"
+      },
+      "texto": [
+        "Piernas, cuerpo, brazos"
+      ]
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "Empuja con las piernas",
+        "y luego tira"
+      ],
+      "tecnica": {
+        "pose": "remo",
+        "comparar": true,
+        "marcas": [
+          {
+            "tipo": "angulo",
+            "articulacion": "rodilla"
+          }
+        ]
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "ilustracion": {
+        "clave": "remo"
+      },
+      "texto": [
+        "Vuelta lenta:",
+        "brazos, cuerpo, piernas"
+      ]
+    }
+  ],
+  "conclusion": [
+    "La potencia sale",
+    "de las *piernas*"
+  ],
+  "aplicacion": [
+    "Piernas, cuerpo y brazos",
+    "Vuelta el doble de lenta",
+    "Ritmo constante, no a tirones"
+  ],
+  "narracion": {
+    "escenas": [
+      "En el remo, casi todo el mundo tira con los brazos. Y se nota en el siguiente kilómetro.",
+      "El orden es piernas, cuerpo y brazos.",
+      "Primero empujas fuerte con las piernas, y cuando están casi estiradas, abres el cuerpo y tiras.",
+      "La vuelta, al revés y más lenta: brazos, cuerpo y piernas."
+    ],
+    "conclusion": "La potencia sale de las piernas.",
+    "aplicacion": "Respeta el orden, vuelve el doble de lento y mantén un ritmo constante.",
+    "cierre": "Pruébalo en tu próximo remo."
+  },
+  "ilustracion_final": {
+    "clave": "remo"
+  },
+  "tarjeta_final": {
+    "titulo": "Guárdalo",
+    "lineas": [
+      "hybridracehub.com/blog/que-es-hyrox",
+      "(enlace en la bio)"
+    ]
+  },
+  "musica": "auto",
+  "portada_segundo": 0.8,
+  "caption": "En HYROX son 1.000 m de remo. Si tiras con los brazos, llegas al siguiente kilómetro con los antebrazos cargados.\n\nOrden en la palada: piernas, cuerpo y brazos. Empuja con las piernas y, cuando están casi estiradas, abre el tronco y tira hacia el esternón. La vuelta, al revés (brazos, cuerpo, piernas) y más lenta que la ida.\n\nMejor un ritmo constante que tirones: te deja recuperar algo antes de correr.\n\n¿Cuánto tardas en 1.000 m?\n\nLas 8 estaciones de HYROX, explicadas: hybridracehub.com/blog/que-es-hyrox (enlace en la bio).",
+  "hashtags": [
+    "#remo",
+    "#hyrox",
+    "#tecnicahyrox",
+    "#rowing"
+  ],
+  "url_destino": "/blog/que-es-hyrox",
+  "referencias": [],
+  "qa_ok": false
+}

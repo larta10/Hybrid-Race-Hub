@@ -1,0 +1,29 @@
+name: Instagram token
+
+# Cada lunes comprueba el token de Instagram y lo renueva si quedan menos de 20 días (scripts/instagram/token.mjs).
+# Si no puede, manda un email a hola@hybridracehub.com con los pasos de docs/instagram-token.md.
+on:
+  schedule:
+    - cron: "15 7 * * 1"
+  workflow_dispatch:
+
+jobs:
+  token:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+      - run: npm ci
+      - name: Comprobar y renovar
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          FB_APP_ID: ${{ secrets.FB_APP_ID }}
+          FB_APP_SECRET: ${{ secrets.FB_APP_SECRET }}
+        run: node scripts/instagram/token.mjs
