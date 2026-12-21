@@ -2,35 +2,43 @@
   "_nota": "Biblioteca de ilustraciones de escena (estilo en instagram/style-guide.md). Los Reels de instagram/queue/ las citan por clave en escena.ilustracion.clave. 'archivo' lo rellena video/scripts/ilustraciones.mjs.",
   "sled-push": {
     "serie": "tecnica",
-    "prompt": "athlete pushing a heavy sled on dark carpet with both arms extended, torso low and leaning forward around 45 degrees, legs driving, seen from the side"
+    "prompt": "athlete pushing a heavy sled on dark carpet with both arms extended, torso low and leaning forward around 45 degrees, legs driving, seen from the side",
+    "archivo": "instagram/assets/ilustraciones/e7f4b79093cdecbc.jpg"
   },
   "sled-pull": {
     "serie": "tecnica",
-    "prompt": "athlete walking backwards pulling a heavy sled with a thick rope, hips low, seen from three-quarter rear"
+    "prompt": "athlete walking backwards pulling a heavy sled with a thick rope, hips low, seen from three-quarter rear",
+    "archivo": "instagram/assets/ilustraciones/221772238eb21579.jpg"
   },
   "wall-ball": {
     "serie": "tecnica",
-    "prompt": "athlete in a deep squat about to throw a medicine ball up towards a target on a tall wall, seen from the side"
+    "prompt": "athlete in a deep squat about to throw a medicine ball up towards a target on a tall wall, seen from the side",
+    "archivo": "instagram/assets/ilustraciones/42de8f123c63a5c5.jpg"
   },
   "remo": {
     "serie": "tecnica",
-    "prompt": "athlete on an indoor rowing ergometer in the middle of the drive, legs pushing, back straight, seen from the side"
+    "prompt": "athlete on an indoor rowing ergometer in the middle of the drive, legs pushing, back straight, seen from the side",
+    "archivo": "instagram/assets/ilustraciones/a152d82897045046.jpg"
   },
   "skierg": {
     "serie": "tecnica",
-    "prompt": "athlete on a ski ergometer pulling the handles down with the hips hinged and arms long, seen from three-quarter view"
+    "prompt": "athlete on a ski ergometer pulling the handles down with the hips hinged and arms long, seen from three-quarter view",
+    "archivo": "instagram/assets/ilustraciones/cf416710bb670127.jpg"
   },
   "burpee-broad-jump": {
     "serie": "tecnica",
-    "prompt": "athlete in mid-air doing a forward broad jump after a burpee on a long carpet lane, seen from the side"
+    "prompt": "athlete in mid-air doing a forward broad jump after a burpee on a long carpet lane, seen from the side",
+    "archivo": "instagram/assets/ilustraciones/d0f4e8927c4d5f3e.jpg"
   },
   "farmers-carry": {
     "serie": "tecnica",
-    "prompt": "athlete walking fast carrying two heavy kettlebells at the sides, tall posture, seen from three-quarter front at a distance"
+    "prompt": "athlete walking fast carrying two heavy kettlebells at the sides, tall posture, seen from three-quarter front at a distance",
+    "archivo": "instagram/assets/ilustraciones/3e2c36831aa5f53d.jpg"
   },
   "sandbag-lunges": {
     "serie": "tecnica",
-    "prompt": "athlete doing a walking lunge with a sandbag resting on the shoulders, back knee near the floor, seen from the side"
+    "prompt": "athlete doing a walking lunge with a sandbag resting on the shoulders, back knee near the floor, seen from the side",
+    "archivo": "instagram/assets/ilustraciones/a8e68b5fa3c40d20.jpg"
   },
   "carrera-pabellon": {
     "serie": "ciencia",
@@ -44,19 +52,23 @@
   },
   "meta": {
     "serie": "comunidad",
-    "prompt": "exhausted athlete walking past the finish line of an indoor fitness race, seen from behind, hall lights, arms hanging"
+    "prompt": "exhausted athlete walking past the finish line of an indoor fitness race, seen from behind, hall lights, arms hanging",
+    "archivo": "instagram/assets/ilustraciones/7b401fa154c5e96e.jpg"
   },
   "ocr-muro": {
     "serie": "tecnica",
-    "prompt": "athlete climbing over a tall wooden wall in an outdoor obstacle course race, muddy, seen from a distance"
+    "prompt": "athlete climbing over a tall wooden wall in an outdoor obstacle course race, muddy, seen from a distance",
+    "archivo": "instagram/assets/ilustraciones/2290c464427ca6bf.jpg"
   },
   "ocr-cuerda": {
     "serie": "tecnica",
-    "prompt": "athlete climbing a thick rope hanging from a wooden frame in an outdoor obstacle race, seen from below at a distance"
+    "prompt": "athlete climbing a thick rope hanging from a wooden frame in an outdoor obstacle race, seen from below at a distance",
+    "archivo": "instagram/assets/ilustraciones/296241e578fa48ec.jpg"
   },
   "ocr-barro": {
     "serie": "calendario",
-    "prompt": "group of obstacle course runners crossing a muddy trail in the countryside, splashes, seen at a distance"
+    "prompt": "group of obstacle course runners crossing a muddy trail in the countryside, splashes, seen at a distance",
+    "archivo": "instagram/assets/ilustraciones/4e596e2c27b77b84.jpg"
   },
   "parejas": {
     "serie": "comunidad",
@@ -85,7 +97,8 @@
   },
   "calentamiento": {
     "serie": "tecnica",
-    "prompt": "athlete doing a dynamic warm-up with leg swings next to a running track in a gym hall, seen from the side at a distance"
+    "prompt": "athlete doing a dynamic warm-up with leg swings next to a running track in a gym hall, seen from the side at a distance",
+    "archivo": "instagram/assets/ilustraciones/8876d92125478a98.jpg"
   },
   "sentadilla": {
     "serie": "ciencia",
