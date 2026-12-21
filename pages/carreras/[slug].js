@@ -167,12 +167,15 @@ export default function Ficha({ race, past, teamRace, noindex, schema, organizer
   // Plantilla de meta (auditoría 12/2026): fecha, ciudad y precio reales primero, y un beneficio concreto (plan gratis)
   const enCity = race.municipio ? ` en ${race.municipio}` : "";
   const priceTxt = price ? ` ${price}.` : "";
-  const desc = fitDesc([
-    ...(past ? [] : [
-      `${h1}: ${when}${enCity}.${priceTxt} Enlace a la inscripción oficial, plan de entrenamiento gratis hasta el día de la prueba y dónde entrenar cerca.`,
-      `${h1}: ${when}${enCity}.${priceTxt} Inscripción oficial, plan de entrenamiento gratis hasta la fecha y dónde entrenar.`,
-      `${h1}: ${when}${enCity}.${priceTxt} Inscripción oficial y plan de entrenamiento gratis.`,
-    ]),
+  const templated = past ? [] : [
+    `${h1}: ${when}${enCity}.${priceTxt} Enlace a la inscripción oficial, plan de entrenamiento gratis hasta el día de la prueba y dónde entrenar cerca.`,
+    `${h1}: ${when}${enCity}.${priceTxt} Inscripción oficial, plan de entrenamiento gratis hasta la fecha y dónde entrenar cerca.`,
+    `${h1}: ${when}${enCity}.${priceTxt} Inscripción oficial, plan de entrenamiento gratis y dónde entrenar.`,
+    `${h1}: ${when}${enCity}.${priceTxt} Inscripción oficial y plan gratis.`,
+  ];
+  // La plantilla (con fecha, ciudad y precio) manda siempre que quepa en 155; si no, las descripciones de antes
+  const fitsTemplate = templated.filter(s => s.replace(/\s+/g, " ").length <= 155);
+  const desc = fitsTemplate.length ? fitDesc(fitsTemplate) : fitDesc([
     `${h1}: ${when}${race.municipio ? ` en ${race.municipio}` : ""}. ${modalityLabel(race)}${race.formato ? `, ${race.formato.toLowerCase()}` : ""}${price ? `, ${price.toLowerCase()}` : ""}. Inscripción oficial, cómo prepararla y dónde entrenar.`,
     `${h1}: ${when}${race.municipio ? ` en ${race.municipio}` : ""}. Fecha, sede, precio, estado de la inscripción y enlace oficial, y dónde entrenar cerca.`,
     `${h1}, ${when}${race.municipio ? ` en ${race.municipio}` : ""}: sede, formato, precio, estado de la inscripción, enlace oficial, cómo prepararla y dónde entrenar cerca.`,

@@ -278,7 +278,7 @@ export default function Home({ nextRaces = [], upcomingCount = 0, season, madrid
     <>
       <Head>
         <title>{`Carreras híbridas en España ${season} | Hybrid Race Hub`}</title>
-        <meta name="description" content={`Calendario de carreras híbridas ${season} en España: HYROX, OCR, Spartan y DEKA con fechas, precios e inscripción. Mira las de 2027 y elige la tuya.`} />
+        <meta name="description" content={`Calendario de carreras híbridas en España ${season}: HYROX, DEKA, Hyatlón, OCR y Spartan con fecha, precio e inscripción oficial y plan de entrenamiento gratis.`} />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="robots" content={ROBOTS_INDEX} />
         <link rel="canonical" href={`${SITE_URL}/`} />
@@ -412,6 +412,11 @@ export default function Home({ nextRaces = [], upcomingCount = 0, season, madrid
             a <a href="/carreras-hibridas/andalucia">Andalucía</a>, <a href="/carreras-hibridas/canarias">Canarias</a> o <a href="/carreras-hibridas/galicia">Galicia</a>,
             y las que ya tienen fecha en 2027. Si es tu primera, empieza por <a href="/que-es-una-carrera-hibrida">qué es una carrera híbrida</a>.
           </p>
+          <p>
+            Todas las pruebas, mes a mes, en el <a href="/calendario">calendario de carreras híbridas {season} en España</a>; las sedes y fechas de HYROX,
+            en el <a href="/blog/calendario-hyrox-espana-2027">calendario HYROX España 2027</a>; y los boxes con trineo y SkiErg de tu ciudad, en los{" "}
+            <a href="/centros-entrenamiento">centros de entrenamiento HYROX e híbrido por ciudad</a>.
+          </p>
         </div>
       </section>
 
@@ -461,6 +466,7 @@ export default function Home({ nextRaces = [], upcomingCount = 0, season, madrid
             <ul>
               <li><a href="/que-es-una-carrera-hibrida">Qué es una carrera híbrida y qué tipos hay</a></li>
               <li><a href="/blog/que-es-hyrox">Qué es HYROX: estaciones, pesos y cómo inscribirte</a></li>
+              <li><a href="/blog/calendario-hyrox-espana-2027">Calendario HYROX España 2027: fechas y sedes</a></li>
               <li><a href="/blog/carreras-hibridas-principiantes-primera-prueba">Cómo elegir tu primera carrera híbrida</a></li>
               <li><a href="/plan-entrenamiento-hyrox">Plan de entrenamiento HYROX gratis, a tu fecha</a></li>
               <li><a href="/plan-entrenamiento-ocr">Plan para carreras de obstáculos</a></li>

@@ -98,8 +98,9 @@ function Dates({ hubs, slug, label }) {
 export default function Guia({ upcoming, total, madrid, counts, priced, season, hubs = {} }) {
   const url = `${SITE_URL}${PATH}`;
   const faqs = faqData({ madrid, priced, total });
-  const title = "Qué es una carrera híbrida: formato, estaciones y cómo empezar";
-  const desc = "Correr y hacer fuerza en la misma prueba: eso es una carrera híbrida. Formatos (HYROX, DEKA, OCR), las 8 estaciones y cómo preparar la primera.";
+  // Auditoría 12/2026 (6.660 impresiones, CTR 1 %): title más corto con el año y meta con beneficio concreto
+  const title = `Carrera híbrida: qué es, tipos y cuál hacer en ${season}`;
+  const desc = `Una carrera híbrida mezcla correr con estaciones de fuerza. HYROX, DEKA, Hyatlón y OCR explicados, y qué prueba elegir en ${season} según tu nivel.`;
   const updated = dateParts(CONTENT_UPDATED);
   const otherMods = Object.entries(counts).filter(([k]) => !["HYROX", "OCR", "Spartan", "DEKA", "DEKA FIT", "Hyatlón", "HURBAX"].includes(k));
 

@@ -339,12 +339,17 @@ export default function CentrosEntrenamiento() {
         <div className="page-hero-inner">
           <Breadcrumbs items={[{ name: "Inicio", href: "/" }, { name: "Centros de entrenamiento" }]} />
           <h1 className="page-title">
-            Centros para entrenar HYROX y carreras híbridas en España
+            Centros de entrenamiento HYROX e híbrido en España
           </h1>
           <p className="page-sub">
             {TOTAL} boxes de CrossFit y gimnasios funcionales con material para preparar una HYROX, un DEKA o una carrera de obstáculos:
             trineo, SkiErg, remo, rig para colgarse y espacio para wall balls. Busca por ciudad o código postal y llama antes de ir,
             porque no todos tienen trineo y los horarios de sala libre cambian.
+          </p>
+          <p className="page-sub">
+            Cada ciudad tiene su página con los centros, la dirección y la web, y las próximas carreras de la zona, para que sepas dónde
+            entrenar y dónde competir. Si ya tienes fecha, el <a href="/plan-entrenamiento-hyrox">plan de entrenamiento gratis</a> te dice
+            qué hacer cada semana, y en el <a href="/calendario">calendario de carreras híbridas</a> están todas las pruebas de España.
           </p>
           <p className="page-sub page-sub--cities">
             Ciudades con más centros:{" "}
