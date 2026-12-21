@@ -1,496 +1,696 @@
 {
- "hash": "ad39036328b22bf3",
- "voz": "kokoro-em_alex",
- "duracion": 29.375,
+ "hash": "7387bd6237a7ac3d",
+ "voz": "edge-es-ES-AlvaroNeural",
+ "duracion": 35.824,
  "segmentos": [
   {
    "tipo": "gancho",
    "i": 0,
-   "voz_desde": 0.0,
-   "voz_hasta": 3.379,
    "desde": 0.0,
-   "hasta": 3.629,
-   "coincidencia": 1.0,
-   "transcripcion": "¿Te has apuntado a un HYROX de dobles y no tienes pareja?"
+   "voz_desde": 0.0,
+   "voz_hasta": 4.008,
+   "hasta": 4.258,
+   "transcripcion": "Te has apuntado a un Jáirocs de dobles y no tienes pareja"
   },
   {
    "tipo": "texto",
    "i": 1,
-   "voz_desde": 3.629,
-   "voz_hasta": 5.215,
-   "desde": 3.629,
-   "hasta": 5.465,
-   "coincidencia": 1.0,
-   "transcripcion": "pasa más de lo que crees."
+   "desde": 4.258,
+   "voz_desde": 4.258,
+   "voz_hasta": 6.73,
+   "hasta": 6.98,
+   "transcripcion": "Pasa más de lo que crees"
   },
   {
    "tipo": "texto",
    "i": 2,
-   "voz_desde": 5.465,
-   "voz_hasta": 13.845,
-   "desde": 5.465,
-   "hasta": 14.095,
-   "coincidencia": 1.0,
-   "transcripcion": "Por eso queremos presentarte buscar pareja híbrida, eliges tu competición y tu categoría y ves quién busca pareja con su ritmo y su nivel."
+   "desde": 6.98,
+   "voz_desde": 6.98,
+   "voz_hasta": 16.292,
+   "hasta": 16.542,
+   "transcripcion": "Por eso queremos presentarte Buscar Pareja Híbrida eliges tu competición y tu categoría y ves quién busca pareja con su ritmo y su nivel"
   },
   {
    "tipo": "texto",
    "i": 3,
-   "voz_desde": 14.095,
-   "voz_hasta": 15.063,
-   "desde": 14.095,
-   "hasta": 15.895,
-   "coincidencia": 1.0,
-   "transcripcion": "y es gratis"
+   "desde": 16.542,
+   "voz_desde": 16.542,
+   "voz_hasta": 18.534,
+   "hasta": 18.784,
+   "transcripcion": "Y es gratis"
   },
   {
    "tipo": "conclusion",
-   "voz_desde": 15.895,
-   "voz_hasta": 20.316,
-   "desde": 15.895,
-   "hasta": 20.566,
-   "coincidencia": 1.0,
-   "transcripcion": "Nosotros te ayudamos a encontrar la carrera, ellos con quien correrla."
+   "desde": 18.784,
+   "voz_desde": 18.784,
+   "voz_hasta": 25.472,
+   "hasta": 25.722,
+   "transcripcion": "Nosotros te ayudamos a encontrar la carrera Ellos con quién correrla"
   },
   {
    "tipo": "aplicacion",
-   "voz_desde": 20.566,
-   "voz_hasta": 23.221,
-   "desde": 20.566,
-   "hasta": 24.066,
-   "coincidencia": 1.0,
-   "transcripcion": "Búscalos en arroba buscarparejahibrida."
+   "desde": 25.722,
+   "voz_desde": 25.722,
+   "voz_hasta": 29.25,
+   "hasta": 29.5,
+   "transcripcion": "Búscalos en arroba buscar pareja híbrida"
   },
   {
    "tipo": "cierre",
-   "voz_desde": 24.066,
-   "voz_hasta": 27.875,
-   "desde": 24.066,
-   "hasta": 29.375,
-   "coincidencia": 1.0,
-   "transcripcion": "y el calendario completo lo tienes en hybridracehub punto com."
+   "desde": 29.5,
+   "voz_desde": 29.5,
+   "voz_hasta": 34.324,
+   "hasta": 35.824,
+   "transcripcion": "y el calendario completo lo tienes en jáibrid reis jab punto com"
   }
  ],
+ "frases": [
+  {
+   "seg": 0,
+   "desde": 0.0,
+   "hasta": 4.008,
+   "texto": "¿Te has apuntado a un HYROX de dobles y no tienes pareja?"
+  },
+  {
+   "seg": 1,
+   "desde": 4.258,
+   "hasta": 6.73,
+   "texto": "Pasa más de lo que crees."
+  },
+  {
+   "seg": 2,
+   "desde": 6.98,
+   "hasta": 16.292,
+   "texto": "Por eso queremos presentarte Buscar Pareja Híbrida: eliges tu competición y tu categoría, y ves quién busca pareja, con su ritmo y su nivel."
+  },
+  {
+   "seg": 3,
+   "desde": 16.542,
+   "hasta": 18.534,
+   "texto": "Y es gratis."
+  },
+  {
+   "seg": 4,
+   "desde": 18.784,
+   "hasta": 22.36,
+   "texto": "Nosotros te ayudamos a encontrar la carrera."
+  },
+  {
+   "seg": 4,
+   "desde": 22.64,
+   "hasta": 25.472,
+   "texto": "Ellos, con quién correrla."
+  },
+  {
+   "seg": 5,
+   "desde": 25.722,
+   "hasta": 29.25,
+   "texto": "Búscalos en arroba buscarparejahibrida,"
+  },
+  {
+   "seg": 6,
+   "desde": 29.5,
+   "hasta": 34.324,
+   "texto": "y el calendario completo lo tienes en hybridracehub punto com."
+  }
+ ],
+ "control": {
+  "frases_ok": 8,
+  "frases": 8,
+  "desfase_medio_ms": 0,
+  "detalle": [
+   {
+    "frase": 0,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 2,
+    "emparejadas": 11,
+    "ok": true,
+    "coincidencia": 0.9166666666666666,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 1,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 6,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 2,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 24,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 3,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 3,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 4,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 1,
+    "emparejadas": 7,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 5,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 4,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 6,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 3,
+    "ok": true,
+    "coincidencia": 0.25,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 7,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 9,
+    "ok": true,
+    "coincidencia": 0.7,
+    "intento": "edge-wordboundary"
+   }
+  ]
+ },
  "palabras": [
   {
    "w": "¿Te",
-   "desde": 0.0,
-   "hasta": 0.1,
-   "seg": 0
+   "desde": 0.1,
+   "hasta": 0.3,
+   "seg": 0,
+   "frase": 0
   },
   {
    "w": "has",
-   "desde": 0.1,
-   "hasta": 0.28,
-   "seg": 0
+   "desde": 0.312,
+   "hasta": 0.438,
+   "seg": 0,
+   "frase": 0
   },
   {
    "w": "apuntado",
-   "desde": 0.28,
-   "hasta": 0.8,
-   "seg": 0
+   "desde": 0.45,
+   "hasta": 0.95,
+   "seg": 0,
+   "frase": 0
   },
   {
    "w": "a",
-   "desde": 0.8,
-   "hasta": 0.98,
-   "seg": 0
+   "desde": 0.963,
+   "hasta": 1.022,
+   "seg": 0,
+   "frase": 0
   },
   {
    "w": "un",
-   "desde": 0.98,
-   "hasta": 1.06,
-   "seg": 0
+   "desde": 1.022,
+   "hasta": 1.113,
+   "seg": 0,
+   "frase": 0
   },
   {
    "w": "HYROX",
-   "desde": 1.06,
-   "hasta": 1.68,
-   "seg": 0
+   "desde": 1.125,
+   "hasta": 1.613,
+   "seg": 0,
+   "frase": 0
   },
   {
    "w": "de",
-   "desde": 1.68,
-   "hasta": 1.82,
-   "seg": 0
+   "desde": 1.625,
+   "hasta": 1.712,
+   "seg": 0,
+   "frase": 0
   },
   {
    "w": "dobles",
-   "desde": 1.82,
-   "hasta": 2.2,
-   "seg": 0
+   "desde": 1.725,
+   "hasta": 2.087,
+   "seg": 0,
+   "frase": 0
   },
   {
    "w": "y",
-   "desde": 2.2,
-   "hasta": 2.4,
-   "seg": 0
+   "desde": 2.1,
+   "hasta": 2.16,
+   "seg": 0,
+   "frase": 0
   },
   {
    "w": "no",
-   "desde": 2.4,
-   "hasta": 2.52,
-   "seg": 0
+   "desde": 2.163,
+   "hasta": 2.275,
+   "seg": 0,
+   "frase": 0
   },
   {
    "w": "tienes",
-   "desde": 2.52,
-   "hasta": 2.88,
-   "seg": 0
+   "desde": 2.288,
+   "hasta": 2.562,
+   "seg": 0,
+   "frase": 0
   },
   {
    "w": "pareja?",
-   "desde": 2.88,
-   "hasta": 3.28,
-   "seg": 0
+   "desde": 2.575,
+   "hasta": 3.775,
+   "seg": 0,
+   "frase": 0
   },
   {
    "w": "Pasa",
-   "desde": 3.629,
-   "hasta": 3.929,
-   "seg": 1
+   "desde": 4.359,
+   "hasta": 4.72,
+   "seg": 1,
+   "frase": 1
   },
   {
    "w": "más",
-   "desde": 3.929,
-   "hasta": 4.249,
-   "seg": 1
+   "desde": 4.732,
+   "hasta": 4.939,
+   "seg": 1,
+   "frase": 1
   },
   {
    "w": "de",
-   "desde": 4.249,
-   "hasta": 4.449,
-   "seg": 1
+   "desde": 4.952,
+   "hasta": 5.029,
+   "seg": 1,
+   "frase": 1
   },
   {
    "w": "lo",
-   "desde": 4.449,
-   "hasta": 4.549,
-   "seg": 1
+   "desde": 5.042,
+   "hasta": 5.132,
+   "seg": 1,
+   "frase": 1
   },
   {
    "w": "que",
-   "desde": 4.549,
-   "hasta": 4.689,
-   "seg": 1
+   "desde": 5.145,
+   "hasta": 5.261,
+   "seg": 1,
+   "frase": 1
   },
   {
    "w": "crees.",
-   "desde": 4.689,
-   "hasta": 5.149,
-   "seg": 1
+   "desde": 5.274,
+   "hasta": 6.474,
+   "seg": 1,
+   "frase": 1
   },
   {
    "w": "Por",
-   "desde": 5.465,
-   "hasta": 5.565,
-   "seg": 2
+   "desde": 7.08,
+   "hasta": 7.312,
+   "seg": 2,
+   "frase": 2
   },
   {
    "w": "eso",
-   "desde": 5.565,
-   "hasta": 5.765,
-   "seg": 2
+   "desde": 7.325,
+   "hasta": 7.518,
+   "seg": 2,
+   "frase": 2
   },
   {
    "w": "queremos",
-   "desde": 5.765,
-   "hasta": 6.125,
-   "seg": 2
+   "desde": 7.531,
+   "hasta": 7.905,
+   "seg": 2,
+   "frase": 2
   },
   {
    "w": "presentarte",
-   "desde": 6.125,
-   "hasta": 6.865,
-   "seg": 2
+   "desde": 7.918,
+   "hasta": 8.536,
+   "seg": 2,
+   "frase": 2
   },
   {
    "w": "Buscar",
-   "desde": 6.865,
-   "hasta": 7.105,
-   "seg": 2
+   "desde": 8.549,
+   "hasta": 8.936,
+   "seg": 2,
+   "frase": 2
   },
   {
    "w": "Pareja",
-   "desde": 7.105,
-   "hasta": 7.685,
-   "seg": 2
+   "desde": 8.949,
+   "hasta": 9.348,
+   "seg": 2,
+   "frase": 2
   },
   {
    "w": "Híbrida:",
-   "desde": 7.685,
-   "hasta": 8.145,
-   "seg": 2
+   "desde": 9.361,
+   "hasta": 9.773,
+   "seg": 2,
+   "frase": 2
   },
   {
    "w": "eliges",
-   "desde": 8.645,
-   "hasta": 8.905,
-   "seg": 2
+   "desde": 10.083,
+   "hasta": 10.469,
+   "seg": 2,
+   "frase": 2
   },
   {
    "w": "tu",
-   "desde": 8.905,
-   "hasta": 9.105,
-   "seg": 2
+   "desde": 10.482,
+   "hasta": 10.572,
+   "seg": 2,
+   "frase": 2
   },
   {
    "w": "competición",
-   "desde": 9.105,
-   "hasta": 9.745,
-   "seg": 2
+   "desde": 10.585,
+   "hasta": 11.178,
+   "seg": 2,
+   "frase": 2
   },
   {
    "w": "y",
-   "desde": 9.745,
-   "hasta": 9.885,
-   "seg": 2
+   "desde": 11.191,
+   "hasta": 11.251,
+   "seg": 2,
+   "frase": 2
   },
   {
    "w": "tu",
-   "desde": 9.885,
-   "hasta": 9.985,
-   "seg": 2
+   "desde": 11.255,
+   "hasta": 11.358,
+   "seg": 2,
+   "frase": 2
   },
   {
    "w": "categoría,",
-   "desde": 9.985,
-   "hasta": 10.665,
-   "seg": 2
+   "desde": 11.371,
+   "hasta": 11.99,
+   "seg": 2,
+   "frase": 2
   },
   {
    "w": "y",
-   "desde": 10.665,
-   "hasta": 11.065,
-   "seg": 2
+   "desde": 12.301,
+   "hasta": 12.482,
+   "seg": 2,
+   "frase": 2
   },
   {
    "w": "ves",
-   "desde": 11.065,
-   "hasta": 11.205,
-   "seg": 2
+   "desde": 12.495,
+   "hasta": 12.714,
+   "seg": 2,
+   "frase": 2
   },
   {
    "w": "quién",
-   "desde": 11.205,
-   "hasta": 11.445,
-   "seg": 2
+   "desde": 12.727,
+   "hasta": 12.92,
+   "seg": 2,
+   "frase": 2
   },
   {
    "w": "busca",
-   "desde": 11.445,
-   "hasta": 11.785,
-   "seg": 2
+   "desde": 12.933,
+   "hasta": 13.255,
+   "seg": 2,
+   "frase": 2
   },
   {
    "w": "pareja,",
-   "desde": 11.785,
-   "hasta": 12.345,
-   "seg": 2
+   "desde": 13.268,
+   "hasta": 13.758,
+   "seg": 2,
+   "frase": 2
   },
   {
    "w": "con",
-   "desde": 12.345,
-   "hasta": 12.585,
-   "seg": 2
+   "desde": 13.964,
+   "hasta": 14.157,
+   "seg": 2,
+   "frase": 2
   },
   {
    "w": "su",
-   "desde": 12.585,
-   "hasta": 12.785,
-   "seg": 2
+   "desde": 14.17,
+   "hasta": 14.312,
+   "seg": 2,
+   "frase": 2
   },
   {
    "w": "ritmo",
-   "desde": 12.785,
-   "hasta": 13.205,
-   "seg": 2
+   "desde": 14.325,
+   "hasta": 14.634,
+   "seg": 2,
+   "frase": 2
   },
   {
    "w": "y",
-   "desde": 13.205,
-   "hasta": 13.345,
-   "seg": 2
+   "desde": 14.647,
+   "hasta": 14.707,
+   "seg": 2,
+   "frase": 2
   },
   {
    "w": "su",
-   "desde": 13.345,
-   "hasta": 13.425,
-   "seg": 2
+   "desde": 14.711,
+   "hasta": 14.84,
+   "seg": 2,
+   "frase": 2
   },
   {
    "w": "nivel.",
-   "desde": 13.425,
-   "hasta": 13.645,
-   "seg": 2
+   "desde": 14.853,
+   "hasta": 16.053,
+   "seg": 2,
+   "frase": 2
   },
   {
    "w": "Y",
-   "desde": 14.095,
-   "hasta": 14.255,
-   "seg": 3
+   "desde": 16.643,
+   "hasta": 16.849,
+   "seg": 3,
+   "frase": 3
   },
   {
    "w": "es",
-   "desde": 14.255,
-   "hasta": 14.415,
-   "seg": 3
+   "desde": 16.862,
+   "hasta": 17.029,
+   "seg": 3,
+   "frase": 3
   },
   {
    "w": "gratis.",
-   "desde": 14.415,
-   "hasta": 14.975,
-   "seg": 3
+   "desde": 17.042,
+   "hasta": 18.242,
+   "seg": 3,
+   "frase": 3
   },
   {
    "w": "Nosotros",
-   "desde": 15.895,
-   "hasta": 16.355,
-   "seg": 4
+   "desde": 18.884,
+   "hasta": 19.547,
+   "seg": 4,
+   "frase": 4
   },
   {
    "w": "te",
-   "desde": 16.355,
-   "hasta": 16.595,
-   "seg": 4
+   "desde": 19.56,
+   "hasta": 19.662,
+   "seg": 4,
+   "frase": 4
   },
   {
    "w": "ayudamos",
-   "desde": 16.595,
-   "hasta": 17.175,
-   "seg": 4
+   "desde": 19.675,
+   "hasta": 20.172,
+   "seg": 4,
+   "frase": 4
   },
   {
    "w": "a",
-   "desde": 17.175,
-   "hasta": 17.415,
-   "seg": 4
+   "desde": 20.185,
+   "hasta": 20.245,
+   "seg": 4,
+   "frase": 4
   },
   {
    "w": "encontrar",
-   "desde": 17.415,
-   "hasta": 17.775,
-   "seg": 4
+   "desde": 20.245,
+   "hasta": 20.746,
+   "seg": 4,
+   "frase": 4
   },
   {
    "w": "la",
-   "desde": 17.775,
-   "hasta": 18.055,
-   "seg": 4
+   "desde": 20.759,
+   "hasta": 20.848,
+   "seg": 4,
+   "frase": 4
   },
   {
    "w": "carrera.",
-   "desde": 18.055,
-   "hasta": 18.575,
-   "seg": 4
+   "desde": 20.861,
+   "hasta": 22.061,
+   "seg": 4,
+   "frase": 4
   },
   {
    "w": "Ellos,",
-   "desde": 18.815,
-   "hasta": 19.075,
-   "seg": 4
+   "desde": 22.74,
+   "hasta": 23.25,
+   "seg": 4,
+   "frase": 5
   },
   {
    "w": "con",
-   "desde": 19.075,
-   "hasta": 19.395,
-   "seg": 4
+   "desde": 23.493,
+   "hasta": 23.684,
+   "seg": 4,
+   "frase": 5
   },
   {
    "w": "quién",
-   "desde": 19.395,
-   "hasta": 19.635,
-   "seg": 4
+   "desde": 23.697,
+   "hasta": 23.888,
+   "seg": 4,
+   "frase": 5
   },
   {
    "w": "correrla.",
-   "desde": 19.635,
-   "hasta": 20.215,
-   "seg": 4
+   "desde": 23.901,
+   "hasta": 25.101,
+   "seg": 4,
+   "frase": 5
   },
   {
    "w": "Búscalos",
-   "desde": 20.566,
-   "hasta": 21.166,
-   "seg": 5
+   "desde": 25.822,
+   "hasta": 26.512,
+   "seg": 5,
+   "frase": 6
   },
   {
    "w": "en",
-   "desde": 21.166,
-   "hasta": 21.306,
-   "seg": 5
+   "desde": 26.525,
+   "hasta": 26.616,
+   "seg": 5,
+   "frase": 6
   },
   {
    "w": "arroba",
-   "desde": 21.306,
-   "hasta": 21.666,
-   "seg": 5
+   "desde": 26.629,
+   "hasta": 26.955,
+   "seg": 5,
+   "frase": 6
   },
   {
    "w": "buscarparejahibrida,",
-   "desde": 21.666,
-   "hasta": 23.106,
-   "seg": 5
+   "desde": 26.968,
+   "hasta": 28.168,
+   "seg": 5,
+   "frase": 6
   },
   {
    "w": "y",
-   "desde": 24.066,
-   "hasta": 24.146,
-   "seg": 6
+   "desde": 29.6,
+   "hasta": 29.764,
+   "seg": 6,
+   "frase": 7
   },
   {
    "w": "el",
-   "desde": 24.146,
-   "hasta": 24.246,
-   "seg": 6
+   "desde": 29.777,
+   "hasta": 29.878,
+   "seg": 6,
+   "frase": 7
   },
   {
    "w": "calendario",
-   "desde": 24.246,
-   "hasta": 24.806,
-   "seg": 6
+   "desde": 29.891,
+   "hasta": 30.459,
+   "seg": 6,
+   "frase": 7
   },
   {
    "w": "completo",
-   "desde": 24.806,
-   "hasta": 25.166,
-   "seg": 6
+   "desde": 30.471,
+   "hasta": 30.989,
+   "seg": 6,
+   "frase": 7
   },
   {
    "w": "lo",
-   "desde": 25.166,
-   "hasta": 25.446,
-   "seg": 6
+   "desde": 31.002,
+   "hasta": 31.153,
+   "seg": 6,
+   "frase": 7
   },
   {
    "w": "tienes",
-   "desde": 25.446,
-   "hasta": 25.886,
-   "seg": 6
+   "desde": 31.166,
+   "hasta": 31.519,
+   "seg": 6,
+   "frase": 7
   },
   {
    "w": "en",
-   "desde": 25.886,
-   "hasta": 26.006,
-   "seg": 6
+   "desde": 31.532,
+   "hasta": 31.684,
+   "seg": 6,
+   "frase": 7
   },
   {
    "w": "hybridracehub",
-   "desde": 26.006,
-   "hasta": 27.146,
-   "seg": 6
+   "desde": 31.696,
+   "hasta": 32.681,
+   "seg": 6,
+   "frase": 7
   },
   {
    "w": "punto",
-   "desde": 27.146,
-   "hasta": 27.406,
-   "seg": 6
+   "desde": 32.694,
+   "hasta": 32.997,
+   "seg": 6,
+   "frase": 7
   },
   {
    "w": "com.",
-   "desde": 27.406,
-   "hasta": 27.806,
-   "seg": 6
+   "desde": 33.009,
+   "hasta": 34.209,
+   "seg": 6,
+   "frase": 7
   }
  ]
 }

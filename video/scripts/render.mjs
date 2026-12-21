@@ -239,8 +239,8 @@ export async function renderReel(reelOrId, { outDir = OUT, fecha, soloRevisados 
   const clipSeg = Object.fromEntries(clipSlots(reel).map((s) => [s.clave, s.clip.tramo ?? s.duracion + 0.5]));
   const ilustraciones = ilustracionesDe(reel);
   const sinImagen = (reel.escenas || []).map((e, i) => (e.ilustracion && !ilustraciones[String(i)] ? `escena ${i + 1}` : null)).filter(Boolean);
+  // Una ilustración que falta o se rechazó en la revisión no bloquea la publicación: esa escena sale con fondo neutro
   if (sinImagen.length) {
-    if (exigirClips) throw new Error(`Reel ${reel.id} sin ilustración en: ${sinImagen.join(", ")}`);
     console.warn(`  Aviso: sin ilustración en ${sinImagen.join(", ")}. Esas escenas salen con fondo neutro.`);
   }
   const assets = preparePublic({ clipFiles, musicFile: track, voz, clipSeg, ilustraciones });

@@ -227,6 +227,8 @@ export function archivoIlustracion(il, bib = null) {
   // Revisión a ojo (revision.json): una imagen rechazada (movimiento poco creíble, deformaciones, texto) no se usa
   const rev = revision()[il.clave];
   if (b?.revisada === false || rev === false || rev?.ok === false) return null;
+  // Las de técnica (estaciones) solo se usan aprobadas a ojo: ahí es donde más se nota un movimiento falso
+  if (b?.serie === "tecnica" && !(rev === true || rev?.ok === true)) return null;
   return b?.archivo && existsSync(path.join(ROOT, b.archivo)) ? b.archivo : null;
 }
 

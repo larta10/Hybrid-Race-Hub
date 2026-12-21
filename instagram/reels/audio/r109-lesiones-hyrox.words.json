@@ -1,131 +1,131 @@
 {
- "hash": "7b9e3515b912fdfd",
- "voz": "kokoro-em_alex",
- "duracion": 37.202,
+ "hash": "51c2cc941b6260cb",
+ "voz": "edge-es-ES-AlvaroNeural",
+ "duracion": 43.842,
  "segmentos": [
   {
    "tipo": "gancho",
    "i": 0,
    "desde": 0.0,
    "voz_desde": 0.0,
-   "voz_hasta": 2.82,
-   "hasta": 3.07,
-   "transcripcion": "¿Te duele algo? No eres el único."
+   "voz_hasta": 4.352,
+   "hasta": 4.602,
+   "transcripcion": "Te duele algo No eres el único"
   },
   {
    "tipo": "texto",
    "i": 1,
-   "desde": 3.07,
-   "voz_desde": 3.07,
-   "voz_hasta": 7.803,
-   "hasta": 8.053,
-   "transcripcion": "Un estudio siguió a ochenta y nueve atletas de HYROX durante doce semanas."
+   "desde": 4.602,
+   "voz_desde": 4.602,
+   "voz_hasta": 9.882,
+   "hasta": 10.132,
+   "transcripcion": "Un estudio siguió a ochenta y nueve atletas de Jáirocs durante doce semanas"
   },
   {
    "tipo": "grafica",
    "i": 2,
-   "desde": 8.053,
-   "voz_desde": 8.053,
-   "voz_hasta": 12.56,
-   "hasta": 12.81,
-   "transcripcion": "De media cada semana, tres de cada diez tenían algún problema de salud."
+   "desde": 10.132,
+   "voz_desde": 10.132,
+   "voz_hasta": 15.628,
+   "hasta": 15.878,
+   "transcripcion": "De media cada semana tres de cada diez tenían algún problema de salud"
   },
   {
    "tipo": "grafica",
    "i": 3,
-   "desde": 12.81,
-   "voz_desde": 12.81,
-   "voz_hasta": 18.717,
-   "hasta": 18.967,
-   "transcripcion": "Y el setenta y tres por ciento de las lesiones fueron por sobrecarga se acumularon con el entreno."
+   "desde": 15.878,
+   "voz_desde": 15.878,
+   "voz_hasta": 22.166,
+   "hasta": 22.416,
+   "transcripcion": "Y el setenta y tres por ciento de las lesiones fueron por sobrecarga se acumularon con el entreno"
   },
   {
    "tipo": "texto",
    "i": 4,
-   "desde": 18.967,
-   "voz_desde": 18.967,
-   "voz_hasta": 24.026,
-   "hasta": 24.276,
-   "transcripcion": "La zona más afectada fue la rodilla, con el veintidós por ciento de los episodios."
+   "desde": 22.416,
+   "voz_desde": 22.416,
+   "voz_hasta": 27.984,
+   "hasta": 28.234,
+   "transcripcion": "La zona más afectada fue la rodilla con el veintidós por ciento de los episodios"
   },
   {
    "tipo": "conclusion",
-   "desde": 24.276,
-   "voz_desde": 24.276,
-   "voz_hasta": 25.892,
-   "hasta": 26.476,
-   "transcripcion": "Lo que duele se acumula."
+   "desde": 28.234,
+   "voz_desde": 28.234,
+   "voz_hasta": 31.042,
+   "hasta": 31.292,
+   "transcripcion": "Lo que duele se acumula"
   },
   {
    "tipo": "aplicacion",
-   "desde": 26.476,
-   "voz_desde": 26.476,
-   "voz_hasta": 33.238,
-   "hasta": 33.488,
-   "transcripcion": "Sube la carrera poco a poco, apunta cada semana lo que te molesta y si arrastras una lesión que la vea un fisio."
+   "desde": 31.292,
+   "voz_desde": 31.292,
+   "voz_hasta": 39.14,
+   "hasta": 39.39,
+   "transcripcion": "Sube la carrera poco a poco apunta cada semana lo que te molesta y si arrastras una lesión que la vea un fisio"
   },
   {
    "tipo": "cierre",
-   "desde": 33.488,
-   "voz_desde": 33.488,
-   "voz_hasta": 35.702,
-   "hasta": 37.202,
-   "transcripcion": "Guárdalo y compártelo con tu grupo."
+   "desde": 39.39,
+   "voz_desde": 39.39,
+   "voz_hasta": 42.342,
+   "hasta": 43.842,
+   "transcripcion": "Guárdalo y compártelo con tu grupo"
   }
  ],
  "frases": [
   {
    "seg": 0,
    "desde": 0.0,
-   "hasta": 1.149,
+   "hasta": 1.872,
    "texto": "¿Te duele algo?"
   },
   {
    "seg": 0,
-   "desde": 1.469,
-   "hasta": 2.82,
+   "desde": 2.192,
+   "hasta": 4.352,
    "texto": "No eres el único."
   },
   {
    "seg": 1,
-   "desde": 3.07,
-   "hasta": 7.803,
+   "desde": 4.602,
+   "hasta": 9.882,
    "texto": "Un estudio siguió a ochenta y nueve atletas de HYROX durante doce semanas."
   },
   {
    "seg": 2,
-   "desde": 8.053,
-   "hasta": 12.56,
+   "desde": 10.132,
+   "hasta": 15.628,
    "texto": "De media, cada semana, tres de cada diez tenían algún problema de salud."
   },
   {
    "seg": 3,
-   "desde": 12.81,
-   "hasta": 18.717,
+   "desde": 15.878,
+   "hasta": 22.166,
    "texto": "Y el setenta y tres por ciento de las lesiones fueron por sobrecarga: se acumularon con el entreno."
   },
   {
    "seg": 4,
-   "desde": 18.967,
-   "hasta": 24.026,
+   "desde": 22.416,
+   "hasta": 27.984,
    "texto": "La zona más afectada fue la rodilla, con el veintidós por ciento de los episodios."
   },
   {
    "seg": 5,
-   "desde": 24.276,
-   "hasta": 25.892,
+   "desde": 28.234,
+   "hasta": 31.042,
    "texto": "Lo que duele, se acumula."
   },
   {
    "seg": 6,
-   "desde": 26.476,
-   "hasta": 33.238,
+   "desde": 31.292,
+   "hasta": 39.14,
    "texto": "Sube la carrera poco a poco, apunta cada semana lo que te molesta y, si arrastras una lesión, que la vea un fisio."
   },
   {
    "seg": 7,
-   "desde": 33.488,
-   "hasta": 35.702,
+   "desde": 39.39,
+   "hasta": 42.342,
    "texto": "Guárdalo y compártelo con tu grupo."
   }
  ],
@@ -142,7 +142,7 @@
     "emparejadas": 3,
     "ok": true,
     "coincidencia": 1.0,
-    "intento": 1
+    "intento": "edge-wordboundary"
    },
    {
     "frase": 1,
@@ -152,17 +152,17 @@
     "emparejadas": 4,
     "ok": true,
     "coincidencia": 1.0,
-    "intento": 1
+    "intento": "edge-wordboundary"
    },
    {
     "frase": 2,
     "cortas": [],
     "largas": [],
-    "desfase_ms": 0,
-    "emparejadas": 13,
+    "desfase_ms": 1,
+    "emparejadas": 12,
     "ok": true,
-    "coincidencia": 1.0,
-    "intento": 1
+    "coincidencia": 0.9230769230769231,
+    "intento": "edge-wordboundary"
    },
    {
     "frase": 3,
@@ -172,7 +172,7 @@
     "emparejadas": 13,
     "ok": true,
     "coincidencia": 1.0,
-    "intento": 1
+    "intento": "edge-wordboundary"
    },
    {
     "frase": 4,
@@ -182,7 +182,7 @@
     "emparejadas": 18,
     "ok": true,
     "coincidencia": 1.0,
-    "intento": 1
+    "intento": "edge-wordboundary"
    },
    {
     "frase": 5,
@@ -192,7 +192,7 @@
     "emparejadas": 15,
     "ok": true,
     "coincidencia": 1.0,
-    "intento": 1
+    "intento": "edge-wordboundary"
    },
    {
     "frase": 6,
@@ -202,7 +202,7 @@
     "emparejadas": 5,
     "ok": true,
     "coincidencia": 1.0,
-    "intento": 1
+    "intento": "edge-wordboundary"
    },
    {
     "frase": 7,
@@ -212,7 +212,7 @@
     "emparejadas": 23,
     "ok": true,
     "coincidencia": 1.0,
-    "intento": 1
+    "intento": "edge-wordboundary"
    },
    {
     "frase": 8,
@@ -222,708 +222,708 @@
     "emparejadas": 6,
     "ok": true,
     "coincidencia": 1.0,
-    "intento": 1
+    "intento": "edge-wordboundary"
    }
   ]
  },
  "palabras": [
   {
    "w": "¿Te",
-   "desde": 0.0,
-   "hasta": 0.32,
+   "desde": 0.1,
+   "hasta": 0.287,
    "seg": 0,
    "frase": 0
   },
   {
    "w": "duele",
-   "desde": 0.32,
-   "hasta": 0.7,
+   "desde": 0.3,
+   "hasta": 0.55,
    "seg": 0,
    "frase": 0
   },
   {
    "w": "algo?",
-   "desde": 0.7,
-   "hasta": 1.149,
+   "desde": 0.562,
+   "hasta": 1.762,
    "seg": 0,
    "frase": 0
   },
   {
    "w": "No",
-   "desde": 1.469,
-   "hasta": 1.729,
+   "desde": 2.292,
+   "hasta": 2.592,
    "seg": 0,
    "frase": 1
   },
   {
    "w": "eres",
-   "desde": 1.729,
-   "hasta": 2.129,
+   "desde": 2.605,
+   "hasta": 2.83,
    "seg": 0,
    "frase": 1
   },
   {
    "w": "el",
-   "desde": 2.129,
-   "hasta": 2.269,
+   "desde": 2.842,
+   "hasta": 2.942,
    "seg": 0,
    "frase": 1
   },
   {
    "w": "único.",
-   "desde": 2.269,
-   "hasta": 2.82,
+   "desde": 2.955,
+   "hasta": 4.155,
    "seg": 0,
    "frase": 1
   },
   {
    "w": "Un",
-   "desde": 3.07,
-   "hasta": 3.29,
+   "desde": 4.702,
+   "hasta": 4.934,
    "seg": 1,
    "frase": 2
   },
   {
    "w": "estudio",
-   "desde": 3.29,
-   "hasta": 3.61,
+   "desde": 4.947,
+   "hasta": 5.385,
    "seg": 1,
    "frase": 2
   },
   {
    "w": "siguió",
-   "desde": 3.61,
-   "hasta": 4.03,
+   "desde": 5.398,
+   "hasta": 5.733,
    "seg": 1,
    "frase": 2
   },
   {
    "w": "a",
-   "desde": 4.03,
-   "hasta": 4.21,
+   "desde": 5.746,
+   "hasta": 5.806,
    "seg": 1,
    "frase": 2
   },
   {
    "w": "ochenta",
-   "desde": 4.21,
-   "hasta": 4.65,
+   "desde": 5.806,
+   "hasta": 6.197,
    "seg": 1,
    "frase": 2
   },
   {
    "w": "y",
-   "desde": 4.65,
-   "hasta": 4.97,
+   "desde": 6.21,
+   "hasta": 6.27,
    "seg": 1,
    "frase": 2
   },
   {
    "w": "nueve",
-   "desde": 4.97,
-   "hasta": 5.33,
+   "desde": 6.27,
+   "hasta": 6.506,
    "seg": 1,
    "frase": 2
   },
   {
    "w": "atletas",
-   "desde": 5.33,
-   "hasta": 5.79,
+   "desde": 6.519,
+   "hasta": 6.97,
    "seg": 1,
    "frase": 2
   },
   {
    "w": "de",
-   "desde": 5.79,
-   "hasta": 6.01,
+   "desde": 6.983,
+   "hasta": 7.073,
    "seg": 1,
    "frase": 2
   },
   {
    "w": "HYROX",
-   "desde": 6.01,
-   "hasta": 6.51,
+   "desde": 7.086,
+   "hasta": 7.64,
    "seg": 1,
    "frase": 2
   },
   {
    "w": "durante",
-   "desde": 6.51,
-   "hasta": 6.99,
+   "desde": 7.653,
+   "hasta": 8.001,
    "seg": 1,
    "frase": 2
   },
   {
    "w": "doce",
-   "desde": 6.99,
-   "hasta": 7.33,
+   "desde": 8.014,
+   "hasta": 8.272,
    "seg": 1,
    "frase": 2
   },
   {
    "w": "semanas.",
-   "desde": 7.33,
-   "hasta": 7.803,
+   "desde": 8.284,
+   "hasta": 9.484,
    "seg": 1,
    "frase": 2
   },
   {
    "w": "De",
-   "desde": 8.053,
-   "hasta": 8.333,
+   "desde": 10.233,
+   "hasta": 10.47,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "media,",
-   "desde": 8.333,
-   "hasta": 8.613,
+   "desde": 10.483,
+   "hasta": 10.865,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "cada",
-   "desde": 8.613,
-   "hasta": 8.953,
+   "desde": 11.181,
+   "hasta": 11.391,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "semana,",
-   "desde": 8.953,
-   "hasta": 9.553,
+   "desde": 11.404,
+   "hasta": 11.865,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "tres",
-   "desde": 9.853,
-   "hasta": 9.973,
+   "desde": 12.168,
+   "hasta": 12.391,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "de",
-   "desde": 9.973,
-   "hasta": 10.153,
+   "desde": 12.404,
+   "hasta": 12.483,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "cada",
-   "desde": 10.153,
-   "hasta": 10.353,
+   "desde": 12.496,
+   "hasta": 12.72,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "diez",
-   "desde": 10.353,
-   "hasta": 10.653,
+   "desde": 12.733,
+   "hasta": 12.996,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "tenían",
-   "desde": 10.653,
-   "hasta": 11.153,
+   "desde": 13.01,
+   "hasta": 13.404,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "algún",
-   "desde": 11.153,
-   "hasta": 11.553,
+   "desde": 13.418,
+   "hasta": 13.707,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "problema",
-   "desde": 11.553,
-   "hasta": 12.073,
+   "desde": 13.72,
+   "hasta": 14.141,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "de",
-   "desde": 12.073,
-   "hasta": 12.333,
+   "desde": 14.154,
+   "hasta": 14.247,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "salud.",
-   "desde": 12.333,
-   "hasta": 12.56,
+   "desde": 14.26,
+   "hasta": 15.46,
    "seg": 2,
    "frase": 3
   },
   {
    "w": "Y",
-   "desde": 12.81,
-   "hasta": 12.99,
+   "desde": 15.978,
+   "hasta": 16.175,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "el",
-   "desde": 12.99,
-   "hasta": 13.17,
+   "desde": 16.189,
+   "hasta": 16.307,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "setenta",
-   "desde": 13.17,
-   "hasta": 13.65,
+   "desde": 16.32,
+   "hasta": 16.715,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "y",
-   "desde": 13.65,
-   "hasta": 13.89,
+   "desde": 16.728,
+   "hasta": 16.788,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "tres",
-   "desde": 13.89,
-   "hasta": 14.07,
+   "desde": 16.788,
+   "hasta": 17.031,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "por",
-   "desde": 14.07,
-   "hasta": 14.31,
+   "desde": 17.044,
+   "hasta": 17.228,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "ciento",
-   "desde": 14.31,
-   "hasta": 14.61,
+   "desde": 17.241,
+   "hasta": 17.57,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "de",
-   "desde": 14.61,
-   "hasta": 14.79,
+   "desde": 17.583,
+   "hasta": 17.662,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "las",
-   "desde": 14.79,
-   "hasta": 14.97,
+   "desde": 17.675,
+   "hasta": 17.82,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "lesiones",
-   "desde": 14.97,
-   "hasta": 15.43,
+   "desde": 17.833,
+   "hasta": 18.36,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "fueron",
-   "desde": 15.43,
-   "hasta": 15.79,
+   "desde": 18.373,
+   "hasta": 18.675,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "por",
-   "desde": 15.79,
-   "hasta": 16.09,
+   "desde": 18.689,
+   "hasta": 18.846,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "sobrecarga:",
-   "desde": 16.09,
-   "hasta": 16.95,
+   "desde": 18.86,
+   "hasta": 19.491,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "se",
-   "desde": 16.95,
-   "hasta": 17.31,
+   "desde": 19.702,
+   "hasta": 19.82,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "acumularon",
-   "desde": 17.31,
-   "hasta": 17.95,
+   "desde": 19.833,
+   "hasta": 20.36,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "con",
-   "desde": 17.95,
-   "hasta": 18.15,
+   "desde": 20.373,
+   "hasta": 20.531,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "el",
-   "desde": 18.15,
-   "hasta": 18.43,
+   "desde": 20.544,
+   "hasta": 20.623,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "entreno.",
-   "desde": 18.43,
-   "hasta": 18.717,
+   "desde": 20.636,
+   "hasta": 21.836,
    "seg": 3,
    "frase": 4
   },
   {
    "w": "La",
-   "desde": 18.967,
-   "hasta": 19.147,
+   "desde": 22.516,
+   "hasta": 22.787,
    "seg": 4,
    "frase": 5
   },
   {
    "w": "zona",
-   "desde": 19.147,
-   "hasta": 19.447,
+   "desde": 22.8,
+   "hasta": 23.044,
    "seg": 4,
    "frase": 5
   },
   {
    "w": "más",
-   "desde": 19.447,
-   "hasta": 19.787,
+   "desde": 23.057,
+   "hasta": 23.263,
    "seg": 4,
    "frase": 5
   },
   {
    "w": "afectada",
-   "desde": 19.787,
-   "hasta": 20.347,
+   "desde": 23.276,
+   "hasta": 23.766,
    "seg": 4,
    "frase": 5
   },
   {
    "w": "fue",
-   "desde": 20.347,
-   "hasta": 20.547,
+   "desde": 23.779,
+   "hasta": 23.946,
    "seg": 4,
    "frase": 5
   },
   {
    "w": "la",
-   "desde": 20.547,
-   "hasta": 20.767,
+   "desde": 23.959,
+   "hasta": 24.049,
    "seg": 4,
    "frase": 5
   },
   {
    "w": "rodilla,",
-   "desde": 20.767,
-   "hasta": 21.287,
+   "desde": 24.062,
+   "hasta": 24.578,
    "seg": 4,
    "frase": 5
   },
   {
    "w": "con",
-   "desde": 21.627,
-   "hasta": 21.727,
+   "desde": 24.784,
+   "hasta": 24.939,
    "seg": 4,
    "frase": 5
   },
   {
    "w": "el",
-   "desde": 21.727,
-   "hasta": 21.887,
+   "desde": 24.952,
+   "hasta": 25.042,
    "seg": 4,
    "frase": 5
   },
   {
    "w": "veintidós",
-   "desde": 21.887,
-   "hasta": 22.447,
+   "desde": 25.055,
+   "hasta": 25.531,
    "seg": 4,
    "frase": 5
   },
   {
    "w": "por",
-   "desde": 22.447,
-   "hasta": 22.707,
+   "desde": 25.544,
+   "hasta": 25.712,
    "seg": 4,
    "frase": 5
   },
   {
    "w": "ciento",
-   "desde": 22.707,
-   "hasta": 23.047,
+   "desde": 25.725,
+   "hasta": 26.021,
    "seg": 4,
    "frase": 5
   },
   {
    "w": "de",
-   "desde": 23.047,
-   "hasta": 23.247,
+   "desde": 26.034,
+   "hasta": 26.111,
    "seg": 4,
    "frase": 5
   },
   {
    "w": "los",
-   "desde": 23.247,
-   "hasta": 23.427,
+   "desde": 26.124,
+   "hasta": 26.279,
    "seg": 4,
    "frase": 5
   },
   {
    "w": "episodios.",
-   "desde": 23.427,
-   "hasta": 24.026,
+   "desde": 26.292,
+   "hasta": 27.492,
    "seg": 4,
    "frase": 5
   },
   {
    "w": "Lo",
-   "desde": 24.276,
-   "hasta": 24.496,
+   "desde": 28.334,
+   "hasta": 28.589,
    "seg": 5,
    "frase": 6
   },
   {
    "w": "que",
-   "desde": 24.496,
-   "hasta": 24.696,
+   "desde": 28.602,
+   "hasta": 28.717,
    "seg": 5,
    "frase": 6
   },
   {
    "w": "duele,",
-   "desde": 24.696,
-   "hasta": 25.096,
+   "desde": 28.729,
+   "hasta": 29.112,
    "seg": 5,
    "frase": 6
   },
   {
    "w": "se",
-   "desde": 25.096,
-   "hasta": 25.336,
+   "desde": 29.367,
+   "hasta": 29.495,
    "seg": 5,
    "frase": 6
   },
   {
    "w": "acumula.",
-   "desde": 25.336,
-   "hasta": 25.892,
+   "desde": 29.507,
+   "hasta": 30.707,
    "seg": 5,
    "frase": 6
   },
   {
    "w": "Sube",
-   "desde": 26.476,
-   "hasta": 26.776,
+   "desde": 31.393,
+   "hasta": 31.758,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "la",
-   "desde": 26.776,
-   "hasta": 27.016,
+   "desde": 31.771,
+   "hasta": 31.862,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "carrera",
-   "desde": 27.016,
-   "hasta": 27.296,
+   "desde": 31.875,
+   "hasta": 32.278,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "poco",
-   "desde": 27.296,
-   "hasta": 27.576,
+   "desde": 32.291,
+   "hasta": 32.591,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "a",
-   "desde": 27.576,
-   "hasta": 27.876,
+   "desde": 32.604,
+   "hasta": 32.664,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "poco,",
-   "desde": 27.876,
-   "hasta": 28.156,
+   "desde": 32.669,
+   "hasta": 33.06,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "apunta",
-   "desde": 28.516,
-   "hasta": 28.796,
+   "desde": 33.294,
+   "hasta": 33.698,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "cada",
-   "desde": 28.796,
-   "hasta": 29.076,
+   "desde": 33.711,
+   "hasta": 33.919,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "semana",
-   "desde": 29.076,
-   "hasta": 29.456,
+   "desde": 33.932,
+   "hasta": 34.323,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "lo",
-   "desde": 29.456,
-   "hasta": 29.696,
+   "desde": 34.336,
+   "hasta": 34.453,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "que",
-   "desde": 29.696,
-   "hasta": 29.796,
+   "desde": 34.466,
+   "hasta": 34.57,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "te",
-   "desde": 29.796,
-   "hasta": 30.016,
+   "desde": 34.583,
+   "hasta": 34.674,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "molesta",
-   "desde": 30.016,
-   "hasta": 30.496,
+   "desde": 34.687,
+   "hasta": 35.156,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "y,",
-   "desde": 30.496,
-   "hasta": 30.856,
+   "desde": 35.169,
+   "hasta": 35.229,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "si",
-   "desde": 30.856,
-   "hasta": 31.016,
+   "desde": 35.416,
+   "hasta": 35.56,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "arrastras",
-   "desde": 31.016,
-   "hasta": 31.456,
+   "desde": 35.573,
+   "hasta": 36.015,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "una",
-   "desde": 31.456,
-   "hasta": 31.636,
+   "desde": 36.028,
+   "hasta": 36.172,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "lesión,",
-   "desde": 31.636,
-   "hasta": 32.176,
+   "desde": 36.185,
+   "hasta": 36.679,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "que",
-   "desde": 32.176,
-   "hasta": 32.376,
+   "desde": 36.981,
+   "hasta": 37.163,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "la",
-   "desde": 32.376,
-   "hasta": 32.496,
+   "desde": 37.176,
+   "hasta": 37.281,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "vea",
-   "desde": 32.496,
-   "hasta": 32.676,
+   "desde": 37.294,
+   "hasta": 37.489,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "un",
-   "desde": 32.676,
-   "hasta": 32.916,
+   "desde": 37.502,
+   "hasta": 37.632,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "fisio.",
-   "desde": 32.916,
-   "hasta": 33.238,
+   "desde": 37.645,
+   "hasta": 38.845,
    "seg": 6,
    "frase": 7
   },
   {
    "w": "Guárdalo",
-   "desde": 33.488,
-   "hasta": 34.048,
+   "desde": 39.49,
+   "hasta": 40.033,
    "seg": 7,
    "frase": 8
   },
   {
    "w": "y",
-   "desde": 34.048,
-   "hasta": 34.448,
+   "desde": 40.046,
+   "hasta": 40.106,
    "seg": 7,
    "frase": 8
   },
   {
    "w": "compártelo",
-   "desde": 34.448,
-   "hasta": 34.868,
+   "desde": 40.109,
+   "hasta": 40.689,
    "seg": 7,
    "frase": 8
   },
   {
    "w": "con",
-   "desde": 34.868,
-   "hasta": 35.168,
+   "desde": 40.702,
+   "hasta": 40.892,
    "seg": 7,
    "frase": 8
   },
   {
    "w": "tu",
-   "desde": 35.168,
-   "hasta": 35.268,
+   "desde": 40.904,
+   "hasta": 40.992,
    "seg": 7,
    "frase": 8
   },
   {
    "w": "grupo.",
-   "desde": 35.268,
-   "hasta": 35.702,
+   "desde": 41.005,
+   "hasta": 42.205,
    "seg": 7,
    "frase": 8
   }

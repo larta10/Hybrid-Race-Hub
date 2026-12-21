@@ -89,7 +89,8 @@
   },
   "sentadilla": {
     "serie": "ciencia",
-    "prompt": "athlete doing a heavy back squat in a squat rack in an industrial gym, seen from the side at a distance"
+    "prompt": "athlete doing a heavy back squat in a squat rack in an industrial gym, seen from the side at a distance",
+    "archivo": "instagram/assets/ilustraciones/c6d6adabf877610b.jpg"
   },
   "box-gym": {
     "serie": "comunidad",
@@ -108,6 +109,7 @@
   },
   "pabellon-publico": {
     "serie": "calendario",
-    "prompt": "huge exhibition hall seen from above during a fitness race, lanes, stations and spectators, tiny figures"
+    "prompt": "huge exhibition hall seen from above during a fitness race, lanes, stations and spectators, tiny figures",
+    "archivo": "instagram/assets/ilustraciones/634aa7849a631dda.jpg"
   }
 }

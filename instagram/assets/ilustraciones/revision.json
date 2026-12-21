@@ -18,5 +18,10 @@
   "nutricion": {
     "ok": false,
     "motivo": "sale como foto enmarcada con bandas blancas a los lados"
+  },
+  "pabellon-publico": true,
+  "sentadilla": {
+    "ok": false,
+    "motivo": "barra por encima de la cabeza en una postura de rodillas: no es una sentadilla"
   }
 }

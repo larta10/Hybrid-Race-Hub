@@ -1,674 +1,933 @@
 {
- "hash": "106c8f29735a316a",
- "voz": "kokoro-em_alex",
- "duracion": 36.803,
+ "hash": "918ffc66f36f611f",
+ "voz": "edge-es-ES-AlvaroNeural",
+ "duracion": 44.794,
  "segmentos": [
   {
    "tipo": "gancho",
    "i": 0,
-   "voz_desde": 0.0,
-   "voz_hasta": 2.805,
    "desde": 0.0,
-   "hasta": 3.055,
-   "coincidencia": 1.0,
-   "transcripcion": "¿Tu primer HYROX? Esto te espera."
+   "voz_desde": 0.0,
+   "voz_hasta": 4.4,
+   "hasta": 4.65,
+   "transcripcion": "Tu primer Jáirocs Esto te espera"
   },
   {
    "tipo": "texto",
    "i": 1,
-   "voz_desde": 3.055,
-   "voz_hasta": 6.667,
-   "desde": 3.055,
-   "hasta": 6.917,
-   "coincidencia": 1.0,
-   "transcripcion": "ocho kilómetros de carrera y tras cada uno una estación."
+   "desde": 4.65,
+   "voz_desde": 4.65,
+   "voz_hasta": 9.306,
+   "hasta": 9.556,
+   "transcripcion": "Ocho kilómetros de carrera y tras cada uno una estación"
   },
   {
    "tipo": "grafica",
    "i": 2,
-   "voz_desde": 6.917,
-   "voz_hasta": 13.086,
-   "desde": 6.917,
-   "hasta": 13.336,
-   "coincidencia": 1.0,
-   "transcripcion": "En una simulación con once atletas populares, el tiempo mediano fue de ochenta y seis minutos y medio."
+   "desde": 9.556,
+   "voz_desde": 9.556,
+   "voz_hasta": 16.348,
+   "hasta": 16.598,
+   "transcripcion": "En una simulación con once atletas populares el tiempo mediano fue de ochenta y seis minutos y medio"
   },
   {
    "tipo": "grafica",
    "i": 3,
-   "voz_desde": 13.336,
-   "voz_hasta": 18.499,
-   "desde": 13.336,
-   "hasta": 18.749,
-   "coincidencia": 1.0,
-   "transcripcion": "Unos cincuenta y un minutos, corriendo. En las estaciones, unos treinta y tres."
+   "desde": 16.598,
+   "voz_desde": 16.598,
+   "voz_hasta": 23.91,
+   "hasta": 24.16,
+   "transcripcion": "Unos cincuenta y un minutos corriendo En las estaciones unos treinta y tres"
   },
   {
    "tipo": "texto",
    "i": 4,
-   "voz_desde": 18.749,
-   "voz_hasta": 22.613,
-   "desde": 18.749,
-   "hasta": 22.863,
-   "coincidencia": 1.0,
-   "transcripcion": "El pulso y el lactato tocaron techo al final en los wall balls."
+   "desde": 24.16,
+   "voz_desde": 24.16,
+   "voz_hasta": 28.72,
+   "hasta": 28.97,
+   "transcripcion": "El pulso y el lactato tocaron techo al final en los wol bols"
   },
   {
    "tipo": "conclusion",
-   "voz_desde": 22.863,
-   "voz_hasta": 25.077,
-   "desde": 22.863,
-   "hasta": 25.327,
-   "coincidencia": 1.0,
-   "transcripcion": "vas a correr más de lo que crees."
+   "desde": 28.97,
+   "voz_desde": 28.97,
+   "voz_hasta": 31.898,
+   "hasta": 32.148,
+   "transcripcion": "Vas a correr más de lo que crees"
   },
   {
    "tipo": "aplicacion",
-   "voz_desde": 25.327,
-   "voz_hasta": 32.389,
-   "desde": 25.327,
-   "hasta": 32.639,
-   "coincidencia": 1.0,
-   "transcripcion": "Dale a la carrera un sitio fijo en tu semana. Haz una simulación completa antes de debutar y guarda algo para el final."
+   "desde": 32.148,
+   "voz_desde": 32.148,
+   "voz_hasta": 39.828,
+   "hasta": 40.078,
+   "transcripcion": "Dale a la carrera un sitio fijo en tu semana haz una simulación completa antes de debutar y guarda algo para el final"
   },
   {
    "tipo": "cierre",
-   "voz_desde": 32.639,
-   "voz_hasta": 35.303,
-   "desde": 32.639,
-   "hasta": 36.803,
-   "coincidencia": 1.0,
-   "transcripcion": "Guárdalo y pruébalo en tu próximo entreno."
+   "desde": 40.078,
+   "voz_desde": 40.078,
+   "voz_hasta": 43.294,
+   "hasta": 44.794,
+   "transcripcion": "Guárdalo y pruébalo en tu próximo entreno"
   }
  ],
+ "frases": [
+  {
+   "seg": 0,
+   "desde": 0.0,
+   "hasta": 2.112,
+   "texto": "¿Tu primer HYROX?"
+  },
+  {
+   "seg": 0,
+   "desde": 2.432,
+   "hasta": 4.4,
+   "texto": "Esto te espera."
+  },
+  {
+   "seg": 1,
+   "desde": 4.65,
+   "hasta": 9.306,
+   "texto": "Ocho kilómetros de carrera y, tras cada uno, una estación."
+  },
+  {
+   "seg": 2,
+   "desde": 9.556,
+   "hasta": 16.348,
+   "texto": "En una simulación con once atletas populares, el tiempo mediano fue de ochenta y seis minutos y medio."
+  },
+  {
+   "seg": 3,
+   "desde": 16.598,
+   "hasta": 20.15,
+   "texto": "Unos cincuenta y un minutos, corriendo."
+  },
+  {
+   "seg": 3,
+   "desde": 20.43,
+   "hasta": 23.91,
+   "texto": "En las estaciones, unos treinta y tres."
+  },
+  {
+   "seg": 4,
+   "desde": 24.16,
+   "hasta": 28.72,
+   "texto": "El pulso y el lactato tocaron techo al final, en los wall balls."
+  },
+  {
+   "seg": 5,
+   "desde": 28.97,
+   "hasta": 31.898,
+   "texto": "Vas a correr más de lo que crees."
+  },
+  {
+   "seg": 6,
+   "desde": 32.148,
+   "hasta": 39.828,
+   "texto": "Dale a la carrera un sitio fijo en tu semana, haz una simulación completa antes de debutar y guarda algo para el final."
+  },
+  {
+   "seg": 7,
+   "desde": 40.078,
+   "hasta": 43.294,
+   "texto": "Guárdalo y pruébalo en tu próximo entreno."
+  }
+ ],
+ "control": {
+  "frases_ok": 10,
+  "frases": 10,
+  "desfase_medio_ms": 0,
+  "detalle": [
+   {
+    "frase": 0,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 2,
+    "ok": true,
+    "coincidencia": 0.6666666666666666,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 1,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 3,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 2,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 10,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 3,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 18,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 4,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 6,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 5,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 1,
+    "emparejadas": 7,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 6,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 11,
+    "ok": true,
+    "coincidencia": 0.8461538461538461,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 7,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 8,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 8,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 1,
+    "emparejadas": 23,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 9,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 7,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   }
+  ]
+ },
  "palabras": [
   {
    "w": "¿Tu",
-   "desde": 0.0,
-   "hasta": 0.1,
-   "seg": 0
+   "desde": 0.1,
+   "hasta": 0.287,
+   "seg": 0,
+   "frase": 0
   },
   {
    "w": "primer",
-   "desde": 0.1,
-   "hasta": 0.48,
-   "seg": 0
+   "desde": 0.3,
+   "hasta": 0.575,
+   "seg": 0,
+   "frase": 0
   },
   {
    "w": "HYROX?",
-   "desde": 0.48,
-   "hasta": 1.32,
-   "seg": 0
+   "desde": 0.588,
+   "hasta": 1.788,
+   "seg": 0,
+   "frase": 0
   },
   {
    "w": "Esto",
-   "desde": 1.6,
-   "hasta": 1.9,
-   "seg": 0
+   "desde": 2.532,
+   "hasta": 2.894,
+   "seg": 0,
+   "frase": 1
   },
   {
    "w": "te",
-   "desde": 1.9,
-   "hasta": 2.14,
-   "seg": 0
+   "desde": 2.907,
+   "hasta": 3.007,
+   "seg": 0,
+   "frase": 1
   },
   {
    "w": "espera.",
-   "desde": 2.14,
-   "hasta": 2.56,
-   "seg": 0
+   "desde": 3.019,
+   "hasta": 4.22,
+   "seg": 0,
+   "frase": 1
   },
   {
    "w": "Ocho",
-   "desde": 3.055,
-   "hasta": 3.295,
-   "seg": 1
+   "desde": 4.75,
+   "hasta": 5.124,
+   "seg": 1,
+   "frase": 2
   },
   {
    "w": "kilómetros",
-   "desde": 3.295,
-   "hasta": 3.895,
-   "seg": 1
+   "desde": 5.137,
+   "hasta": 5.691,
+   "seg": 1,
+   "frase": 2
   },
   {
    "w": "de",
-   "desde": 3.895,
-   "hasta": 4.055,
-   "seg": 1
+   "desde": 5.704,
+   "hasta": 5.781,
+   "seg": 1,
+   "frase": 2
   },
   {
    "w": "carrera",
-   "desde": 4.055,
-   "hasta": 4.535,
-   "seg": 1
+   "desde": 5.794,
+   "hasta": 6.206,
+   "seg": 1,
+   "frase": 2
   },
   {
    "w": "y,",
-   "desde": 4.535,
-   "hasta": 4.815,
-   "seg": 1
+   "desde": 6.219,
+   "hasta": 6.283,
+   "seg": 1,
+   "frase": 2
   },
   {
    "w": "tras",
-   "desde": 4.815,
-   "hasta": 5.015,
-   "seg": 1
+   "desde": 6.528,
+   "hasta": 6.76,
+   "seg": 1,
+   "frase": 2
   },
   {
    "w": "cada",
-   "desde": 5.015,
-   "hasta": 5.335,
-   "seg": 1
+   "desde": 6.773,
+   "hasta": 6.954,
+   "seg": 1,
+   "frase": 2
   },
   {
    "w": "uno,",
-   "desde": 5.335,
-   "hasta": 5.655,
-   "seg": 1
+   "desde": 6.966,
+   "hasta": 7.237,
+   "seg": 1,
+   "frase": 2
   },
   {
    "w": "una",
-   "desde": 5.655,
-   "hasta": 5.995,
-   "seg": 1
+   "desde": 7.546,
+   "hasta": 7.701,
+   "seg": 1,
+   "frase": 2
   },
   {
    "w": "estación.",
-   "desde": 5.995,
-   "hasta": 6.515,
-   "seg": 1
+   "desde": 7.714,
+   "hasta": 8.914,
+   "seg": 1,
+   "frase": 2
   },
   {
    "w": "En",
-   "desde": 6.917,
-   "hasta": 7.037,
-   "seg": 2
+   "desde": 9.657,
+   "hasta": 9.868,
+   "seg": 2,
+   "frase": 3
   },
   {
    "w": "una",
-   "desde": 7.037,
-   "hasta": 7.177,
-   "seg": 2
+   "desde": 9.881,
+   "hasta": 10.039,
+   "seg": 2,
+   "frase": 3
   },
   {
    "w": "simulación",
-   "desde": 7.177,
-   "hasta": 7.757,
-   "seg": 2
+   "desde": 10.052,
+   "hasta": 10.67,
+   "seg": 2,
+   "frase": 3
   },
   {
    "w": "con",
-   "desde": 7.757,
-   "hasta": 7.997,
-   "seg": 2
+   "desde": 10.684,
+   "hasta": 10.842,
+   "seg": 2,
+   "frase": 3
   },
   {
    "w": "once",
-   "desde": 7.997,
-   "hasta": 8.277,
-   "seg": 2
+   "desde": 10.855,
+   "hasta": 11.091,
+   "seg": 2,
+   "frase": 3
   },
   {
    "w": "atletas",
-   "desde": 8.277,
-   "hasta": 8.757,
-   "seg": 2
+   "desde": 11.105,
+   "hasta": 11.526,
+   "seg": 2,
+   "frase": 3
   },
   {
    "w": "populares,",
-   "desde": 8.757,
-   "hasta": 9.497,
-   "seg": 2
+   "desde": 11.539,
+   "hasta": 12.184,
+   "seg": 2,
+   "frase": 3
   },
   {
    "w": "el",
-   "desde": 9.917,
-   "hasta": 9.977,
-   "seg": 2
+   "desde": 12.381,
+   "hasta": 12.539,
+   "seg": 2,
+   "frase": 3
   },
   {
    "w": "tiempo",
-   "desde": 9.977,
-   "hasta": 10.297,
-   "seg": 2
+   "desde": 12.552,
+   "hasta": 12.881,
+   "seg": 2,
+   "frase": 3
   },
   {
    "w": "mediano",
-   "desde": 10.297,
-   "hasta": 10.757,
-   "seg": 2
+   "desde": 12.894,
+   "hasta": 13.328,
+   "seg": 2,
+   "frase": 3
   },
   {
    "w": "fue",
-   "desde": 10.757,
-   "hasta": 10.997,
-   "seg": 2
+   "desde": 13.342,
+   "hasta": 13.526,
+   "seg": 2,
+   "frase": 3
   },
   {
    "w": "de",
-   "desde": 10.997,
-   "hasta": 11.117,
-   "seg": 2
+   "desde": 13.539,
+   "hasta": 13.631,
+   "seg": 2,
+   "frase": 3
   },
   {
    "w": "ochenta",
-   "desde": 11.117,
-   "hasta": 11.271,
-   "seg": 2
+   "desde": 13.644,
+   "hasta": 13.999,
+   "seg": 2,
+   "frase": 3
   },
   {
    "w": "y",
-   "desde": 11.271,
-   "hasta": 11.424,
-   "seg": 2
+   "desde": 14.013,
+   "hasta": 14.078,
+   "seg": 2,
+   "frase": 3
   },
   {
    "w": "seis",
-   "desde": 11.424,
-   "hasta": 11.577,
-   "seg": 2
+   "desde": 14.092,
+   "hasta": 14.328,
+   "seg": 2,
+   "frase": 3
   },
   {
    "w": "minutos",
-   "desde": 11.577,
-   "hasta": 12.357,
-   "seg": 2
+   "desde": 14.342,
+   "hasta": 14.789,
+   "seg": 2,
+   "frase": 3
   },
   {
    "w": "y",
-   "desde": 12.357,
-   "hasta": 12.677,
-   "seg": 2
+   "desde": 14.802,
+   "hasta": 14.862,
+   "seg": 2,
+   "frase": 3
   },
   {
    "w": "medio.",
-   "desde": 12.677,
-   "hasta": 12.937,
-   "seg": 2
+   "desde": 14.868,
+   "hasta": 16.068,
+   "seg": 2,
+   "frase": 3
   },
   {
    "w": "Unos",
-   "desde": 13.336,
-   "hasta": 13.616,
-   "seg": 3
+   "desde": 16.698,
+   "hasta": 17.066,
+   "seg": 3,
+   "frase": 4
   },
   {
    "w": "cincuenta",
-   "desde": 13.616,
-   "hasta": 14.196,
-   "seg": 3
+   "desde": 17.08,
+   "hasta": 17.514,
+   "seg": 3,
+   "frase": 4
   },
   {
    "w": "y",
-   "desde": 14.196,
-   "hasta": 14.436,
-   "seg": 3
+   "desde": 17.527,
+   "hasta": 17.606,
+   "seg": 3,
+   "frase": 4
   },
   {
    "w": "un",
-   "desde": 14.436,
-   "hasta": 14.536,
-   "seg": 3
+   "desde": 17.619,
+   "hasta": 17.698,
+   "seg": 3,
+   "frase": 4
   },
   {
    "w": "minutos,",
-   "desde": 14.536,
-   "hasta": 14.956,
-   "seg": 3
+   "desde": 17.711,
+   "hasta": 18.264,
+   "seg": 3,
+   "frase": 4
   },
   {
    "w": "corriendo.",
-   "desde": 15.096,
-   "hasta": 15.636,
-   "seg": 3
+   "desde": 18.514,
+   "hasta": 19.714,
+   "seg": 3,
+   "frase": 4
   },
   {
    "w": "En",
-   "desde": 15.996,
-   "hasta": 16.096,
-   "seg": 3
+   "desde": 20.531,
+   "hasta": 20.716,
+   "seg": 3,
+   "frase": 5
   },
   {
    "w": "las",
-   "desde": 16.096,
-   "hasta": 16.236,
-   "seg": 3
+   "desde": 20.729,
+   "hasta": 20.9,
+   "seg": 3,
+   "frase": 5
   },
   {
    "w": "estaciones,",
-   "desde": 16.236,
-   "hasta": 16.836,
-   "seg": 3
+   "desde": 20.913,
+   "hasta": 21.61,
+   "seg": 3,
+   "frase": 5
   },
   {
    "w": "unos",
-   "desde": 17.176,
-   "hasta": 17.336,
-   "seg": 3
+   "desde": 21.86,
+   "hasta": 22.097,
+   "seg": 3,
+   "frase": 5
   },
   {
    "w": "treinta",
-   "desde": 17.336,
-   "hasta": 17.856,
-   "seg": 3
+   "desde": 22.11,
+   "hasta": 22.4,
+   "seg": 3,
+   "frase": 5
   },
   {
    "w": "y",
-   "desde": 17.856,
-   "hasta": 18.036,
-   "seg": 3
+   "desde": 22.413,
+   "hasta": 22.473,
+   "seg": 3,
+   "frase": 5
   },
   {
    "w": "tres.",
-   "desde": 18.036,
-   "hasta": 18.296,
-   "seg": 3
+   "desde": 22.473,
+   "hasta": 23.673,
+   "seg": 3,
+   "frase": 5
   },
   {
    "w": "El",
-   "desde": 18.749,
-   "hasta": 18.87,
-   "seg": 4
+   "desde": 24.26,
+   "hasta": 24.531,
+   "seg": 4,
+   "frase": 6
   },
   {
    "w": "pulso",
-   "desde": 18.87,
-   "hasta": 19.289,
-   "seg": 4
+   "desde": 24.544,
+   "hasta": 24.917,
+   "seg": 4,
+   "frase": 6
   },
   {
    "w": "y",
-   "desde": 19.289,
-   "hasta": 19.409,
-   "seg": 4
+   "desde": 24.93,
+   "hasta": 24.994,
+   "seg": 4,
+   "frase": 6
   },
   {
    "w": "el",
-   "desde": 19.409,
-   "hasta": 19.51,
-   "seg": 4
+   "desde": 25.007,
+   "hasta": 25.085,
+   "seg": 4,
+   "frase": 6
   },
   {
    "w": "lactato",
-   "desde": 19.51,
-   "hasta": 20.03,
-   "seg": 4
+   "desde": 25.098,
+   "hasta": 25.523,
+   "seg": 4,
+   "frase": 6
   },
   {
    "w": "tocaron",
-   "desde": 20.03,
-   "hasta": 20.55,
-   "seg": 4
+   "desde": 25.536,
+   "hasta": 25.974,
+   "seg": 4,
+   "frase": 6
   },
   {
    "w": "techo",
-   "desde": 20.55,
-   "hasta": 20.89,
-   "seg": 4
+   "desde": 25.987,
+   "hasta": 26.257,
+   "seg": 4,
+   "frase": 6
   },
   {
    "w": "al",
-   "desde": 20.89,
-   "hasta": 20.99,
-   "seg": 4
+   "desde": 26.27,
+   "hasta": 26.348,
+   "seg": 4,
+   "frase": 6
   },
   {
    "w": "final,",
-   "desde": 20.99,
-   "hasta": 21.329,
-   "seg": 4
+   "desde": 26.361,
+   "hasta": 26.708,
+   "seg": 4,
+   "frase": 6
   },
   {
    "w": "en",
-   "desde": 21.329,
-   "hasta": 21.69,
-   "seg": 4
+   "desde": 26.94,
+   "hasta": 27.005,
+   "seg": 4,
+   "frase": 6
   },
   {
    "w": "los",
-   "desde": 21.69,
-   "hasta": 21.809,
-   "seg": 4
+   "desde": 27.018,
+   "hasta": 27.16,
+   "seg": 4,
+   "frase": 6
   },
   {
    "w": "wall",
-   "desde": 21.809,
-   "hasta": 22.089,
-   "seg": 4
+   "desde": 27.172,
+   "hasta": 27.501,
+   "seg": 4,
+   "frase": 6
   },
   {
    "w": "balls.",
-   "desde": 22.089,
-   "hasta": 22.409,
-   "seg": 4
+   "desde": 27.501,
+   "hasta": 28.701,
+   "seg": 4,
+   "frase": 6
   },
   {
    "w": "Vas",
-   "desde": 22.863,
-   "hasta": 23.083,
-   "seg": 5
+   "desde": 29.07,
+   "hasta": 29.428,
+   "seg": 5,
+   "frase": 7
   },
   {
    "w": "a",
-   "desde": 23.083,
-   "hasta": 23.323,
-   "seg": 5
+   "desde": 29.44,
+   "hasta": 29.5,
+   "seg": 5,
+   "frase": 7
   },
   {
    "w": "correr",
-   "desde": 23.323,
-   "hasta": 23.603,
-   "seg": 5
+   "desde": 29.504,
+   "hasta": 29.874,
+   "seg": 5,
+   "frase": 7
   },
   {
    "w": "más",
-   "desde": 23.603,
-   "hasta": 24.083,
-   "seg": 5
+   "desde": 29.887,
+   "hasta": 30.091,
+   "seg": 5,
+   "frase": 7
   },
   {
    "w": "de",
-   "desde": 24.083,
-   "hasta": 24.303,
-   "seg": 5
+   "desde": 30.104,
+   "hasta": 30.18,
+   "seg": 5,
+   "frase": 7
   },
   {
    "w": "lo",
-   "desde": 24.303,
-   "hasta": 24.383,
-   "seg": 5
+   "desde": 30.193,
+   "hasta": 30.282,
+   "seg": 5,
+   "frase": 7
   },
   {
    "w": "que",
-   "desde": 24.383,
-   "hasta": 24.523,
-   "seg": 5
+   "desde": 30.295,
+   "hasta": 30.41,
+   "seg": 5,
+   "frase": 7
   },
   {
    "w": "crees.",
-   "desde": 24.523,
-   "hasta": 25.023,
-   "seg": 5
+   "desde": 30.423,
+   "hasta": 31.623,
+   "seg": 5,
+   "frase": 7
   },
   {
    "w": "Dale",
-   "desde": 25.327,
-   "hasta": 25.527,
-   "seg": 6
+   "desde": 32.248,
+   "hasta": 32.639,
+   "seg": 6,
+   "frase": 8
   },
   {
    "w": "a",
-   "desde": 25.527,
-   "hasta": 25.667,
-   "seg": 6
+   "desde": 32.652,
+   "hasta": 32.712,
+   "seg": 6,
+   "frase": 8
   },
   {
    "w": "la",
-   "desde": 25.667,
-   "hasta": 25.747,
-   "seg": 6
+   "desde": 32.712,
+   "hasta": 32.782,
+   "seg": 6,
+   "frase": 8
   },
   {
    "w": "carrera",
-   "desde": 25.747,
-   "hasta": 26.147,
-   "seg": 6
+   "desde": 32.795,
+   "hasta": 33.159,
+   "seg": 6,
+   "frase": 8
   },
   {
    "w": "un",
-   "desde": 26.147,
-   "hasta": 26.307,
-   "seg": 6
+   "desde": 33.172,
+   "hasta": 33.303,
+   "seg": 6,
+   "frase": 8
   },
   {
    "w": "sitio",
-   "desde": 26.307,
-   "hasta": 26.587,
-   "seg": 6
+   "desde": 33.316,
+   "hasta": 33.628,
+   "seg": 6,
+   "frase": 8
   },
   {
    "w": "fijo",
-   "desde": 26.587,
-   "hasta": 27.007,
-   "seg": 6
+   "desde": 33.641,
+   "hasta": 33.941,
+   "seg": 6,
+   "frase": 8
   },
   {
    "w": "en",
-   "desde": 27.007,
-   "hasta": 27.127,
-   "seg": 6
+   "desde": 33.954,
+   "hasta": 34.032,
+   "seg": 6,
+   "frase": 8
   },
   {
    "w": "tu",
-   "desde": 27.127,
-   "hasta": 27.247,
-   "seg": 6
+   "desde": 34.045,
+   "hasta": 34.149,
+   "seg": 6,
+   "frase": 8
   },
   {
    "w": "semana,",
-   "desde": 27.247,
-   "hasta": 27.647,
-   "seg": 6
+   "desde": 34.162,
+   "hasta": 34.618,
+   "seg": 6,
+   "frase": 8
   },
   {
    "w": "haz",
-   "desde": 28.127,
-   "hasta": 28.307,
-   "seg": 6
+   "desde": 34.919,
+   "hasta": 35.206,
+   "seg": 6,
+   "frase": 8
   },
   {
    "w": "una",
-   "desde": 28.307,
-   "hasta": 28.467,
-   "seg": 6
+   "desde": 35.219,
+   "hasta": 35.375,
+   "seg": 6,
+   "frase": 8
   },
   {
    "w": "simulación",
-   "desde": 28.467,
-   "hasta": 29.067,
-   "seg": 6
+   "desde": 35.388,
+   "hasta": 36.0,
+   "seg": 6,
+   "frase": 8
   },
   {
    "w": "completa",
-   "desde": 29.067,
-   "hasta": 29.507,
-   "seg": 6
+   "desde": 36.013,
+   "hasta": 36.521,
+   "seg": 6,
+   "frase": 8
   },
   {
    "w": "antes",
-   "desde": 29.507,
-   "hasta": 30.107,
-   "seg": 6
+   "desde": 36.534,
+   "hasta": 36.833,
+   "seg": 6,
+   "frase": 8
   },
   {
    "w": "de",
-   "desde": 30.107,
-   "hasta": 30.267,
-   "seg": 6
+   "desde": 36.846,
+   "hasta": 36.925,
+   "seg": 6,
+   "frase": 8
   },
   {
    "w": "debutar",
-   "desde": 30.267,
-   "hasta": 30.807,
-   "seg": 6
+   "desde": 36.938,
+   "hasta": 37.393,
+   "seg": 6,
+   "frase": 8
   },
   {
    "w": "y",
-   "desde": 30.807,
-   "hasta": 30.967,
-   "seg": 6
+   "desde": 37.406,
+   "hasta": 37.466,
+   "seg": 6,
+   "frase": 8
   },
   {
    "w": "guarda",
-   "desde": 30.967,
-   "hasta": 31.367,
-   "seg": 6
+   "desde": 37.466,
+   "hasta": 37.81,
+   "seg": 6,
+   "frase": 8
   },
   {
    "w": "algo",
-   "desde": 31.367,
-   "hasta": 31.647,
-   "seg": 6
+   "desde": 37.823,
+   "hasta": 38.07,
+   "seg": 6,
+   "frase": 8
   },
   {
    "w": "para",
-   "desde": 31.647,
-   "hasta": 31.867,
-   "seg": 6
+   "desde": 38.083,
+   "hasta": 38.266,
+   "seg": 6,
+   "frase": 8
   },
   {
    "w": "el",
-   "desde": 31.867,
-   "hasta": 32.007,
-   "seg": 6
+   "desde": 38.279,
+   "hasta": 38.37,
+   "seg": 6,
+   "frase": 8
   },
   {
    "w": "final.",
-   "desde": 32.007,
-   "hasta": 32.227,
-   "seg": 6
+   "desde": 38.383,
+   "hasta": 39.583,
+   "seg": 6,
+   "frase": 8
   },
   {
    "w": "Guárdalo",
-   "desde": 32.639,
-   "hasta": 33.119,
-   "seg": 7
+   "desde": 40.178,
+   "hasta": 40.683,
+   "seg": 7,
+   "frase": 9
   },
   {
    "w": "y",
-   "desde": 33.119,
-   "hasta": 33.279,
-   "seg": 7
+   "desde": 40.696,
+   "hasta": 40.759,
+   "seg": 7,
+   "frase": 9
   },
   {
    "w": "pruébalo",
-   "desde": 33.279,
-   "hasta": 33.899,
-   "seg": 7
+   "desde": 40.772,
+   "hasta": 41.176,
+   "seg": 7,
+   "frase": 9
   },
   {
    "w": "en",
-   "desde": 33.899,
-   "hasta": 34.139,
-   "seg": 7
+   "desde": 41.188,
+   "hasta": 41.302,
+   "seg": 7,
+   "frase": 9
   },
   {
    "w": "tu",
-   "desde": 34.139,
-   "hasta": 34.279,
-   "seg": 7
+   "desde": 41.315,
+   "hasta": 41.428,
+   "seg": 7,
+   "frase": 9
   },
   {
    "w": "próximo",
-   "desde": 34.279,
-   "hasta": 34.659,
-   "seg": 7
+   "desde": 41.441,
+   "hasta": 41.845,
+   "seg": 7,
+   "frase": 9
   },
   {
    "w": "entreno.",
-   "desde": 34.659,
-   "hasta": 35.319,
-   "seg": 7
+   "desde": 41.858,
+   "hasta": 43.058,
+   "seg": 7,
+   "frase": 9
   }
  ]
 }
