@@ -6108,6 +6108,27 @@
     "telefono": "+34 622 44 34 95",
     "web": "https://sporttraining.es",
     "lat": null,
-    "lng": null
+    "lng": null,
+    "instagram": "https://www.instagram.com/sporttraining.mu/",
+    "descripcion": "Club oficial HYROX. También entrenamiento funcional."
+  },
+  {
+    "id": 473,
+    "tipo": "HYROX",
+    "nombre": "HYPRO Hybrid Club",
+    "ciudad": "Móstoles",
+    "codigo_postal": "28938",
+    "direccion": "Calle Marcelino Camacho, 33",
+    "ccaa": "Madrid",
+    "telefono": "",
+    "web": "https://hypro.es",
+    "lat": null,
+    "lng": null,
+    "instagram": "https://www.instagram.com/hypro.hybridclub/",
+    "email": "info@hypro.es",
+    "descripcion": "Centro de entrenamiento híbrido. Organiza ATHX by HYPRO, la primera prueba ATHX de 2027.",
+    "carreras": [
+      "athx-by-hypro-mostoles-2027"
+    ]
   }
 ]

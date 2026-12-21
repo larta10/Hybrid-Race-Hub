@@ -2169,3 +2169,4 @@ input, select, textarea { font-size: 16px; }
 .art-credit a { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--border2); }
 .art-credit a:hover { color: var(--text); }
 @media (max-width: 720px) { .art-cover-fig { margin-bottom: var(--s3); } }
+.city-summary { font-size: 15px; color: var(--ink-2); margin: 0 0 10px; }

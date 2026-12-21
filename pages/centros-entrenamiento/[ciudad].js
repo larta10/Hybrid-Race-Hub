@@ -1,9 +1,10 @@
 import Head from "next/head";
 import { useEffect } from "react";
 import PageShell, { Breadcrumbs } from "../../components/PageShell";
-import { SITE_URL, SITE_NAME, fitDesc, breadcrumbLd, ROBOTS_INDEX } from "../../lib/site";
+import { SITE_URL, fitDesc, breadcrumbLd, ROBOTS_INDEX } from "../../lib/site";
 import { fechaLarga } from "../../lib/dates";
-import { fetchUpcomingRaces, todayISO, dateParts } from "../../lib/races-server";
+import { fetchUpcomingRaces, todayISO, dateParts, focusYear } from "../../lib/races-server";
+import CENTROS from "../../lib/centros-entrenamiento.json";
 import { HYBRID_CITIES } from "../../lib/hybrid-cities";
 import { CENTER_CITIES, CENTER_CITY_BY_SLUG } from "../../lib/center-cities";
 import { trackRegionView, trackCenterOutbound } from "../../lib/track";
@@ -64,10 +65,22 @@ export async function getStaticProps({ params }) {
   // Página de la comunidad (si existe): es la que enlaza el bloque de próximas carreras
   const ccaaRegion = HYBRID_CITIES.find(h => h.kind === "comunidad" && h.cp.includes(city.cp)) || region;
   const pick = r => ({ nombre: r.nombre, fecha_iso: r.fecha_iso, municipio: r.municipio || null, url: r.url || null, modalidad: r.modalidad || null, slug: r.slug || null });
-  const centers = city.centers.map(c => ({
-    nombre: c.nombre, tipo: c.tipo || null, direccion: c.direccion || null, cp: c.codigo_postal || null,
-    telefono: c.telefono || null, web: c.web || null, lat: c.lat ?? null, lng: c.lng ?? null,
-  }));
+  // Carreras que organiza el centro (campo "carreras" del JSON): solo las futuras, con su ficha
+  const raceLinks = c => (c.carreras || []).map(s => all.find(r => r.slug === s)).filter(Boolean).map(r => ({ slug: r.slug, nombre: r.nombre, fecha_iso: r.fecha_iso }));
+  const toCard = c => ({
+    nombre: c.nombre, tipo: c.tipo || null, direccion: c.direccion || null, cp: c.codigo_postal || null, ciudad: c.ciudad || null,
+    telefono: c.telefono || null, web: c.web || null, instagram: c.instagram || null, lat: c.lat ?? null, lng: c.lng ?? null,
+    races: raceLinks(c),
+  });
+  const centers = city.centers.map(toCard);
+  // La ciudad con más centros de cada provincia recoge también los municipios de la provincia sin página propia
+  // (en Madrid: Móstoles, Getafe, Alcorcón…)
+  const pageCities = new Set(CENTER_CITIES.map(c => c.fullName));
+  const isProvinceHub = CENTER_CITIES.find(c => c.cp === city.cp)?.slug === city.slug;
+  const provinceCenters = !isProvinceHub || !city.cp ? [] : CENTROS
+    .filter(c => String(c.codigo_postal || "").padStart(5, "0").startsWith(city.cp) && c.ciudad && !pageCities.has(c.ciudad) && c.ciudad !== city.fullName)
+    .sort((a, b) => a.ciudad.localeCompare(b.ciudad, "es"))
+    .map(toCard);
   const types = {};
   centers.forEach(c => { if (c.tipo) types[c.tipo] = (types[c.tipo] || 0) + 1; });
   const others = CENTER_CITIES.filter(c => c.slug !== city.slug && (c.cp === city.cp || (city.ccaa && c.ccaa === city.ccaa))).slice(0, 8)
@@ -75,7 +88,7 @@ export async function getStaticProps({ params }) {
   return {
     props: {
       city: { slug: city.slug, name: city.name, fullName: city.fullName, province: city.province, ccaa: city.ccaa },
-      centers, types,
+      centers, types, provinceCenters, year: focusYear(),
       provinceRaces: inProvince.slice(0, 10).map(pick),
       // Reparto por código postal (los datos no traen barrio; el código postal es lo más fino que hay)
       byCp: centers.length >= 10 ? Object.entries(centers.reduce((m, c) => { if (c.cp) m[c.cp] = (m[c.cp] || 0) + 1; return m; }, {})).sort((a, b) => a[0].localeCompare(b[0])) : [],
@@ -92,13 +105,76 @@ export async function getStaticProps({ params }) {
   };
 }
 
-// "HYROX en {Ciudad}: {N} centros para entrenar | Hybrid Race Hub"; sin la marca si pasa de 60 caracteres
-function cityTitle(name, n) {
-  const base = `HYROX en ${name}: ${n} ${n === 1 ? "centro" : "centros"} para entrenar`;
-  return [`${base} | ${SITE_NAME}`, base, `HYROX en ${name}: dónde entrenar`].find(t => t.length <= 60) || base;
+// Plantilla (auditoría 12/2026): "HYROX {Ciudad} {año}: dónde entrenar y próximas carreras", con recortes hasta 60 caracteres.
+// Cubre las dos intenciones de "hyrox {ciudad}": entrenar y competir.
+function cityTitle(name, year) {
+  return [
+    `HYROX ${name} ${year}: dónde entrenar y próximas carreras`,
+    `HYROX ${name} ${year}: dónde entrenar y carreras`,
+    `HYROX ${name} ${year}: dónde entrenar`,
+    `HYROX ${name}: dónde entrenar`,
+  ].find(t => t.length <= 60) || `HYROX ${name}`;
 }
 
 const joinEs = arr => (arr.length > 1 ? `${arr.slice(0, -1).join(", ")} y ${arr[arr.length - 1]}` : arr.join(""));
+
+function cityFaqs({ city, centers, nearRaces, ccaaRegion }) {
+  const n = centers.length;
+  const hyrox = centers.filter(c => c.tipo === "HYROX").map(c => c.nombre);
+  const next = nearRaces[0];
+  return [
+    {
+      q: `¿Dónde entrenar HYROX en ${city.name}?`,
+      a: `Tenemos ${n} centros en ${city.fullName}${hyrox.length ? `; los que se presentan como centro HYROX son ${joinEs(hyrox.slice(0, 4))}` : ""}. Antes de apuntarte, pregunta si tienen trineo con pista larga, SkiErg y remo, y si te dejan usarlos fuera de clase.`,
+    },
+    {
+      q: `¿Cuál es la próxima carrera híbrida cerca de ${city.name}?`,
+      a: next
+        ? `${next.nombre}, el ${fechaLarga(next.fecha_iso)}${next.municipio ? ` en ${next.municipio}` : ""}.${nearRaces.length > 1 ? ` Después vienen ${joinEs(nearRaces.slice(1).map(r => r.nombre))}.` : ""}`
+        : "Ahora mismo no hay ninguna con fecha en la zona. Las tienes todas en el calendario de carreras híbridas de España.",
+    },
+    {
+      q: `¿Hay HYROX en ${city.name}?`,
+      a: `Las HYROX con fecha en España en 2027 son Bilbao (Barakaldo), Madrid y Málaga; Barcelona y Valencia aún no han publicado fecha. Si no hay HYROX en ${city.name}, ${ccaaRegion ? `en carreras híbridas en ${ccaaRegion.name} tienes` : "en el calendario tienes"} DEKA, Hyatlón, HURBAX y otras pruebas que se preparan igual.`,
+    },
+  ];
+}
+
+function CenterItem({ c, city }) {
+  return (
+    <li>
+      <span className="center-name">{c.nombre}</span>
+      <span className="center-meta">{[c.tipo, c.direccion && c.direccion.replace(/<[^>]+>/g, " "), c.cp, c.ciudad !== city.fullName ? c.ciudad : null].filter(Boolean).join(" · ")}</span>
+      {c.races?.map(r => <span key={r.slug} className="center-meta">Organiza <a href={`/carreras/${r.slug}`}>{r.nombre}</a> ({fechaLarga(r.fecha_iso)})</span>)}
+      {c.web && <a href={c.web.startsWith("http") ? c.web : `https://${c.web}`} target="_blank" rel="nofollow noopener noreferrer" onClick={() => trackCenterOutbound({ center: c.nombre, city: city.slug, link_type: "web" })}>Web</a>}
+      {c.instagram && <a href={c.instagram} target="_blank" rel="nofollow noopener noreferrer" onClick={() => trackCenterOutbound({ center: c.nombre, city: city.slug, link_type: "instagram" })}>Instagram</a>}
+      {c.telefono && <a href={`tel:${c.telefono.replace(/[\s-]/g, "")}`} onClick={() => trackCenterOutbound({ center: c.nombre, city: city.slug, link_type: "telefono" })}>Llamar</a>}
+    </li>
+  );
+}
+
+function RacesBlock({ city, nearRaces, ccaaRegion, region }) {
+  return (
+    <>
+      <h2 id="carreras">Próximas carreras cerca de {city.name}</h2>
+      {nearRaces.length > 0 ? (
+        <ul className="plain-list">
+          {nearRaces.map((r, i) => (
+            <li key={i}>{r.slug ? <a href={`/carreras/${r.slug}`}><strong>{r.nombre}</strong></a> : <strong>{r.nombre}</strong>} · {dateParts(r.fecha_iso)?.long}{r.municipio ? ` · ${r.municipio}` : ""}</li>
+          ))}
+        </ul>
+      ) : (
+        <p>No hay carreras con fecha en la zona ahora mismo.</p>
+      )}
+      <p>
+        {ccaaRegion
+          ? <>Todas las fechas de la zona, con precio e inscripción, en <a href={`/carreras-hibridas/${ccaaRegion.slug}`}>carreras híbridas en {ccaaRegion.name}</a>{region && region.slug !== ccaaRegion.slug ? <> y en <a href={`/carreras-hibridas/${region.slug}`}>carreras híbridas en {region.name}</a></> : null}. El resto de España, en el <a href="/calendario">calendario</a>.</>
+          : <>Fechas, precios e inscripción en el <a href="/calendario">calendario de carreras híbridas de España</a>.</>}
+        {" "}Para preparar la primera, hazte el <a href="/plan-entrenamiento-hyrox">plan de entrenamiento HYROX gratis</a>.
+      </p>
+    </>
+  );
+}
 
 function intro({ city, centers, types, provinceRaces, provinceCount, ccaaRaces }) {
   const n = centers.length;
@@ -117,10 +193,11 @@ function intro({ city, centers, types, provinceRaces, provinceCount, ccaaRaces }
 }
 
 export default function CentrosCiudad(props) {
-  const { city, centers, provinceRaces, region, others, generated, byCp = [], nearRaces = [], ccaaRegion = null } = props;
+  const { city, centers, provinceRaces, region, others, generated, byCp = [], nearRaces = [], ccaaRegion = null, provinceCenters = [], year } = props;
   const path = `/centros-entrenamiento/${city.slug}`;
   const url = `${SITE_URL}${path}`;
-  const title = cityTitle(city.name, centers.length);
+  const title = cityTitle(city.name, year);
+  const faqs = cityFaqs({ city, centers, nearRaces, ccaaRegion });
   const h1 = `Dónde entrenar HYROX en ${city.name}`;
   const next = nearRaces[0];
   const zona = ccaaRegion?.name || city.ccaa || city.province || city.name;
@@ -167,6 +244,11 @@ export default function CentrosCiudad(props) {
         },
       })),
     },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": faqs.map(f => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } })),
+    },
   ];
 
   return (
@@ -197,7 +279,9 @@ export default function CentrosCiudad(props) {
         </div>
 
         <div className="guide-body">
+          <p className="city-summary"><strong>{centers.length} centros en {city.fullName}</strong>{provinceCenters.length ? ` y ${provinceCenters.length} más en otros municipios de la provincia` : ""} · {nearRaces.length ? `${nearRaces.length} ${nearRaces.length === 1 ? "carrera" : "carreras"} con fecha cerca` : "sin carreras con fecha cerca ahora"}</p>
           <p className="guide-lead">{lead}</p>
+          <RacesBlock city={city} nearRaces={nearRaces} ccaaRegion={ccaaRegion} region={region} />
           {CITY_NOTES[city.slug] && <p>{CITY_NOTES[city.slug]}</p>}
           {(CITY_EXTRA[city.slug] || []).map((p, i) => <p key={i}>{p}</p>)}
           <p>
@@ -214,14 +298,7 @@ export default function CentrosCiudad(props) {
 
           <h2 id="centros">Gimnasios y boxes en {city.fullName}</h2>
           <ul className="center-list">
-            {centers.map((c, i) => (
-              <li key={i}>
-                <span className="center-name">{c.nombre}</span>
-                <span className="center-meta">{[c.tipo, c.direccion && c.direccion.replace(/<[^>]+>/g, " "), c.cp].filter(Boolean).join(" · ")}</span>
-                {c.web && <a href={c.web.startsWith("http") ? c.web : `https://${c.web}`} target="_blank" rel="nofollow noopener noreferrer" onClick={() => trackCenterOutbound({ center: c.nombre, city: city.slug, link_type: "web" })}>Web</a>}
-                {c.telefono && <a href={`tel:${c.telefono.replace(/[\s-]/g, "")}`} onClick={() => trackCenterOutbound({ center: c.nombre, city: city.slug, link_type: "telefono" })}>Llamar</a>}
-              </li>
-            ))}
+            {centers.map((c, i) => <CenterItem key={i} c={c} city={city} />)}
           </ul>
           {byCp.length > 0 && (
             <>
@@ -231,24 +308,21 @@ export default function CentrosCiudad(props) {
               </p>
             </>
           )}
+          {provinceCenters.length > 0 && (
+            <>
+              <h2 id="provincia">Otros municipios de la provincia de {city.province}</h2>
+              <p>Centros en localidades que aún no tienen página propia{city.slug === "madrid" ? ", como los de la zona sur (Móstoles, Getafe, Alcorcón…)" : ""}.</p>
+              <ul className="center-list">
+                {provinceCenters.map((c, i) => <CenterItem key={i} c={c} city={city} />)}
+              </ul>
+            </>
+          )}
           <p>¿Falta tu centro o hay un dato mal? <a href="/contacto-organizadores">Escríbenos</a> y lo corregimos.</p>
 
-          <h2 id="carreras">Próximas carreras cerca de {city.name}</h2>
-          {nearRaces.length > 0 ? (
-            <ul className="plain-list">
-              {nearRaces.map((r, i) => (
-                <li key={i}>{r.slug ? <a href={`/carreras/${r.slug}`}><strong>{r.nombre}</strong></a> : <strong>{r.nombre}</strong>} · {dateParts(r.fecha_iso)?.long}{r.municipio ? ` · ${r.municipio}` : ""}</li>
-              ))}
-            </ul>
-          ) : (
-            <p>No hay carreras con fecha en la zona ahora mismo.</p>
-          )}
-          <p>
-            {ccaaRegion
-              ? <>Todas las fechas de la zona, con precio e inscripción, en <a href={`/carreras-hibridas/${ccaaRegion.slug}`}>carreras híbridas en {ccaaRegion.name}</a>{region && region.slug !== ccaaRegion.slug ? <> y en <a href={`/carreras-hibridas/${region.slug}`}>carreras híbridas en {region.name}</a></> : null}. El resto de España, en el <a href="/calendario">calendario</a>.</>
-              : <>Fechas, precios e inscripción en el <a href="/calendario">calendario de carreras híbridas de España</a>.</>}
-            {" "}Para preparar la primera, hazte el <a href="/plan-entrenamiento-hyrox">plan de entrenamiento HYROX gratis</a>.
-          </p>
+          <h2 id="faq">Preguntas frecuentes</h2>
+          <dl className="faq-list">
+            {faqs.map((f, i) => <div key={i}><dt>{f.q}</dt><dd>{f.a}</dd></div>)}
+          </dl>
 
           {others.length > 0 && (
             <>
