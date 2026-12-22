@@ -1,0 +1,559 @@
+{
+ "hash": "afe0fdffa3d3e622",
+ "voz": "edge-es-ES-AlvaroNeural",
+ "duracion": 28.998,
+ "segmentos": [
+  {
+   "tipo": "gancho",
+   "i": 0,
+   "desde": 0.0,
+   "voz_desde": 0.0,
+   "voz_hasta": 5.608,
+   "hasta": 5.858,
+   "transcripcion": "Cuatro formas de entrenar la resistencia Una salió mejor"
+  },
+  {
+   "tipo": "grafica",
+   "i": 1,
+   "desde": 5.858,
+   "voz_desde": 5.858,
+   "voz_hasta": 14.042,
+   "hasta": 14.292,
+   "transcripcion": "En nueve semanas el grupo polarizado mejoró su consumo máximo de oxígeno casi un doce por ciento más que los demás"
+  },
+  {
+   "tipo": "texto",
+   "i": 2,
+   "desde": 14.292,
+   "voz_desde": 14.292,
+   "voz_hasta": 18.66,
+   "hasta": 18.91,
+   "transcripcion": "Polarizado es mucho suave algo muy duro y poco en medio"
+  },
+  {
+   "tipo": "conclusion",
+   "desde": 18.91,
+   "voz_desde": 18.91,
+   "voz_hasta": 21.094,
+   "hasta": 21.344,
+   "transcripcion": "Polariza tu semana"
+  },
+  {
+   "tipo": "aplicacion",
+   "desde": 21.344,
+   "voz_desde": 21.344,
+   "voz_hasta": 25.376,
+   "hasta": 25.626,
+   "transcripcion": "Mucho suave algo duro y evita el medio fuerte"
+  },
+  {
+   "tipo": "cierre",
+   "desde": 25.626,
+   "voz_desde": 25.626,
+   "voz_hasta": 27.498,
+   "hasta": 28.998,
+   "transcripcion": "Guárdalo"
+  }
+ ],
+ "frases": [
+  {
+   "seg": 0,
+   "desde": 0.0,
+   "hasta": 3.264,
+   "texto": "Cuatro formas de entrenar la resistencia."
+  },
+  {
+   "seg": 0,
+   "desde": 3.544,
+   "hasta": 5.608,
+   "texto": "Una salió mejor."
+  },
+  {
+   "seg": 1,
+   "desde": 5.858,
+   "hasta": 14.042,
+   "texto": "En nueve semanas, el grupo polarizado mejoró su consumo máximo de oxígeno casi un doce por ciento, más que los demás."
+  },
+  {
+   "seg": 2,
+   "desde": 14.292,
+   "hasta": 18.66,
+   "texto": "Polarizado es mucho suave, algo muy duro y poco en medio."
+  },
+  {
+   "seg": 3,
+   "desde": 18.91,
+   "hasta": 21.094,
+   "texto": "Polariza tu semana."
+  },
+  {
+   "seg": 4,
+   "desde": 21.344,
+   "hasta": 25.376,
+   "texto": "Mucho suave, algo duro y evita el medio fuerte."
+  },
+  {
+   "seg": 5,
+   "desde": 25.626,
+   "hasta": 27.498,
+   "texto": "Guárdalo."
+  }
+ ],
+ "control": {
+  "frases_ok": 7,
+  "frases": 7,
+  "desfase_medio_ms": 0,
+  "detalle": [
+   {
+    "frase": 0,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 6,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 1,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 3,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 2,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 21,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 3,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 11,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 4,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 3,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 5,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 9,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 6,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 1,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   }
+  ]
+ },
+ "palabras": [
+  {
+   "w": "Cuatro",
+   "desde": 0.1,
+   "hasta": 0.5,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "formas",
+   "desde": 0.512,
+   "hasta": 0.887,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "de",
+   "desde": 0.9,
+   "hasta": 0.975,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "entrenar",
+   "desde": 0.988,
+   "hasta": 1.388,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "la",
+   "desde": 1.4,
+   "hasta": 1.475,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "resistencia.",
+   "desde": 1.488,
+   "hasta": 2.688,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "Una",
+   "desde": 3.644,
+   "hasta": 3.906,
+   "seg": 0,
+   "frase": 1
+  },
+  {
+   "w": "salió",
+   "desde": 3.919,
+   "hasta": 4.194,
+   "seg": 0,
+   "frase": 1
+  },
+  {
+   "w": "mejor.",
+   "desde": 4.206,
+   "hasta": 5.406,
+   "seg": 0,
+   "frase": 1
+  },
+  {
+   "w": "En",
+   "desde": 5.958,
+   "hasta": 6.195,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "nueve",
+   "desde": 6.208,
+   "hasta": 6.445,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "semanas,",
+   "desde": 6.458,
+   "hasta": 6.997,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "el",
+   "desde": 7.234,
+   "hasta": 7.34,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "grupo",
+   "desde": 7.353,
+   "hasta": 7.642,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "polarizado",
+   "desde": 7.655,
+   "hasta": 8.208,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "mejoró",
+   "desde": 8.221,
+   "hasta": 8.603,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "su",
+   "desde": 8.616,
+   "hasta": 8.761,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "consumo",
+   "desde": 8.774,
+   "hasta": 9.208,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "máximo",
+   "desde": 9.221,
+   "hasta": 9.642,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "de",
+   "desde": 9.655,
+   "hasta": 9.734,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "oxígeno",
+   "desde": 9.747,
+   "hasta": 10.274,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "casi",
+   "desde": 10.287,
+   "hasta": 10.616,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "un",
+   "desde": 10.629,
+   "hasta": 10.747,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "doce",
+   "desde": 10.761,
+   "hasta": 11.024,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "por",
+   "desde": 11.037,
+   "hasta": 11.195,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "ciento,",
+   "desde": 11.208,
+   "hasta": 11.642,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "más",
+   "desde": 11.936,
+   "hasta": 12.265,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "que",
+   "desde": 12.278,
+   "hasta": 12.383,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "los",
+   "desde": 12.396,
+   "hasta": 12.541,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "demás.",
+   "desde": 12.554,
+   "hasta": 13.754,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "Polarizado",
+   "desde": 14.392,
+   "hasta": 15.049,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "es",
+   "desde": 15.062,
+   "hasta": 15.178,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "mucho",
+   "desde": 15.191,
+   "hasta": 15.474,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "suave,",
+   "desde": 15.487,
+   "hasta": 15.913,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "algo",
+   "desde": 16.145,
+   "hasta": 16.351,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "muy",
+   "desde": 16.364,
+   "hasta": 16.544,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "duro",
+   "desde": 16.557,
+   "hasta": 16.789,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "y",
+   "desde": 16.802,
+   "hasta": 16.866,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "poco",
+   "desde": 16.879,
+   "hasta": 17.137,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "en",
+   "desde": 17.15,
+   "hasta": 17.227,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "medio.",
+   "desde": 17.24,
+   "hasta": 18.44,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "Polariza",
+   "desde": 19.01,
+   "hasta": 19.546,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "tu",
+   "desde": 19.558,
+   "hasta": 19.66,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "semana.",
+   "desde": 19.673,
+   "hasta": 20.873,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "Mucho",
+   "desde": 21.445,
+   "hasta": 21.862,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "suave,",
+   "desde": 21.875,
+   "hasta": 22.291,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "algo",
+   "desde": 22.552,
+   "hasta": 22.786,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "duro",
+   "desde": 22.799,
+   "hasta": 23.073,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "y",
+   "desde": 23.086,
+   "hasta": 23.151,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "evita",
+   "desde": 23.164,
+   "hasta": 23.463,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "el",
+   "desde": 23.476,
+   "hasta": 23.554,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "medio",
+   "desde": 23.567,
+   "hasta": 23.867,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "fuerte.",
+   "desde": 23.88,
+   "hasta": 25.08,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "Guárdalo.",
+   "desde": 25.726,
+   "hasta": 26.926,
+   "seg": 5,
+   "frase": 6
+  }
+ ]
+}

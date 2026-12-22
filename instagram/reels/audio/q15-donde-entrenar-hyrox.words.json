@@ -1,0 +1,561 @@
+{
+ "hash": "0f2db6c15f70dc41",
+ "voz": "edge-es-ES-AlvaroNeural",
+ "duracion": 26.688,
+ "segmentos": [
+  {
+   "tipo": "gancho",
+   "i": 0,
+   "desde": 0.0,
+   "voz_desde": 0.0,
+   "voz_hasta": 3.552,
+   "hasta": 3.802,
+   "transcripcion": "Dónde entrenas el trineo si tu gimnasio no tiene"
+  },
+  {
+   "tipo": "texto",
+   "i": 1,
+   "desde": 3.802,
+   "voz_desde": 3.802,
+   "voz_hasta": 7.474,
+   "hasta": 7.724,
+   "transcripcion": "No todos tienen trineo Ski Erg y remo"
+  },
+  {
+   "tipo": "texto",
+   "i": 2,
+   "desde": 7.724,
+   "voz_desde": 7.724,
+   "voz_hasta": 12.38,
+   "hasta": 12.63,
+   "transcripcion": "Tenemos un directorio de centros por ciudad con dirección y web"
+  },
+  {
+   "tipo": "texto",
+   "i": 3,
+   "desde": 12.63,
+   "voz_desde": 12.63,
+   "voz_hasta": 16.518,
+   "hasta": 16.768,
+   "transcripcion": "Y en cada ciudad las carreras que tienes cerca"
+  },
+  {
+   "tipo": "conclusion",
+   "desde": 16.768,
+   "voz_desde": 16.768,
+   "voz_hasta": 18.904,
+   "hasta": 19.154,
+   "transcripcion": "Encuentra tu box"
+  },
+  {
+   "tipo": "aplicacion",
+   "desde": 19.154,
+   "voz_desde": 19.154,
+   "voz_hasta": 23.066,
+   "hasta": 23.316,
+   "transcripcion": "Busca tu ciudad y llama para preguntar por el trineo"
+  },
+  {
+   "tipo": "cierre",
+   "desde": 23.316,
+   "voz_desde": 23.316,
+   "voz_hasta": 25.188,
+   "hasta": 26.688,
+   "transcripcion": "Está en la web"
+  }
+ ],
+ "frases": [
+  {
+   "seg": 0,
+   "desde": 0.0,
+   "hasta": 3.552,
+   "texto": "¿Dónde entrenas el trineo si tu gimnasio no tiene?"
+  },
+  {
+   "seg": 1,
+   "desde": 3.802,
+   "hasta": 7.474,
+   "texto": "No todos tienen trineo, SkiErg y remo."
+  },
+  {
+   "seg": 2,
+   "desde": 7.724,
+   "hasta": 12.38,
+   "texto": "Tenemos un directorio de centros por ciudad, con dirección y web."
+  },
+  {
+   "seg": 3,
+   "desde": 12.63,
+   "hasta": 16.518,
+   "texto": "Y en cada ciudad, las carreras que tienes cerca."
+  },
+  {
+   "seg": 4,
+   "desde": 16.768,
+   "hasta": 18.904,
+   "texto": "Encuentra tu box."
+  },
+  {
+   "seg": 5,
+   "desde": 19.154,
+   "hasta": 23.066,
+   "texto": "Busca tu ciudad y llama para preguntar por el trineo."
+  },
+  {
+   "seg": 6,
+   "desde": 23.316,
+   "hasta": 25.188,
+   "texto": "Está en la web."
+  }
+ ],
+ "control": {
+  "frases_ok": 7,
+  "frases": 7,
+  "desfase_medio_ms": 0,
+  "detalle": [
+   {
+    "frase": 0,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 9,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 1,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 6,
+    "ok": true,
+    "coincidencia": 0.7142857142857143,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 2,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 11,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 3,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 9,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 4,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 3,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 5,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 1,
+    "emparejadas": 10,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 6,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 4,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   }
+  ]
+ },
+ "palabras": [
+  {
+   "w": "¿Dónde",
+   "desde": 0.1,
+   "hasta": 0.438,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "entrenas",
+   "desde": 0.45,
+   "hasta": 0.875,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "el",
+   "desde": 0.887,
+   "hasta": 0.987,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "trineo",
+   "desde": 1.0,
+   "hasta": 1.363,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "si",
+   "desde": 1.375,
+   "hasta": 1.5,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "tu",
+   "desde": 1.512,
+   "hasta": 1.625,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "gimnasio",
+   "desde": 1.637,
+   "hasta": 2.125,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "no",
+   "desde": 2.138,
+   "hasta": 2.263,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "tiene?",
+   "desde": 2.275,
+   "hasta": 3.475,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "No",
+   "desde": 3.903,
+   "hasta": 4.173,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "todos",
+   "desde": 4.186,
+   "hasta": 4.483,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "tienen",
+   "desde": 4.496,
+   "hasta": 4.805,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "trineo,",
+   "desde": 4.818,
+   "hasta": 5.282,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "SkiErg",
+   "desde": 5.514,
+   "hasta": 6.003,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "y",
+   "desde": 6.016,
+   "hasta": 6.076,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "remo.",
+   "desde": 6.081,
+   "hasta": 7.281,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "Tenemos",
+   "desde": 7.824,
+   "hasta": 8.327,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "un",
+   "desde": 8.339,
+   "hasta": 8.443,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "directorio",
+   "desde": 8.455,
+   "hasta": 8.945,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "de",
+   "desde": 8.958,
+   "hasta": 9.061,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "centros",
+   "desde": 9.074,
+   "hasta": 9.486,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "por",
+   "desde": 9.499,
+   "hasta": 9.654,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "ciudad,",
+   "desde": 9.667,
+   "hasta": 10.066,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "con",
+   "desde": 10.35,
+   "hasta": 10.53,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "dirección",
+   "desde": 10.543,
+   "hasta": 11.033,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "y",
+   "desde": 11.046,
+   "hasta": 11.106,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "web.",
+   "desde": 11.11,
+   "hasta": 12.31,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "Y",
+   "desde": 12.731,
+   "hasta": 12.898,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "en",
+   "desde": 12.911,
+   "hasta": 13.04,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "cada",
+   "desde": 13.053,
+   "hasta": 13.285,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "ciudad,",
+   "desde": 13.298,
+   "hasta": 13.697,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "las",
+   "desde": 13.955,
+   "hasta": 14.135,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "carreras",
+   "desde": 14.148,
+   "hasta": 14.586,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "que",
+   "desde": 14.599,
+   "hasta": 14.715,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "tienes",
+   "desde": 14.728,
+   "hasta": 15.063,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "cerca.",
+   "desde": 15.076,
+   "hasta": 16.276,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "Encuentra",
+   "desde": 16.868,
+   "hasta": 17.442,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "tu",
+   "desde": 17.455,
+   "hasta": 17.57,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "box.",
+   "desde": 17.582,
+   "hasta": 18.782,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "Busca",
+   "desde": 19.254,
+   "hasta": 19.749,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "tu",
+   "desde": 19.762,
+   "hasta": 19.879,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "ciudad",
+   "desde": 19.892,
+   "hasta": 20.257,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "y",
+   "desde": 20.27,
+   "hasta": 20.33,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "llama",
+   "desde": 20.33,
+   "hasta": 20.608,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "para",
+   "desde": 20.621,
+   "hasta": 20.803,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "preguntar",
+   "desde": 20.817,
+   "hasta": 21.311,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "por",
+   "desde": 21.324,
+   "hasta": 21.481,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "el",
+   "desde": 21.494,
+   "hasta": 21.585,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "trineo.",
+   "desde": 21.598,
+   "hasta": 22.798,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "Está",
+   "desde": 23.442,
+   "hasta": 23.757,
+   "seg": 6,
+   "frase": 6
+  },
+  {
+   "w": "en",
+   "desde": 23.77,
+   "hasta": 23.846,
+   "seg": 6,
+   "frase": 6
+  },
+  {
+   "w": "la",
+   "desde": 23.858,
+   "hasta": 23.947,
+   "seg": 6,
+   "frase": 6
+  },
+  {
+   "w": "web.",
+   "desde": 23.959,
+   "hasta": 25.159,
+   "seg": 6,
+   "frase": 6
+  }
+ ]
+}

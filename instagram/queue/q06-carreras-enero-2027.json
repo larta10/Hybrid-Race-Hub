@@ -1,0 +1,102 @@
+{
+  "id": "q06-carreras-enero-2027",
+  "version": 2,
+  "fecha": "2026-12-27",
+  "hora": "19:00",
+  "tipo": "calendario",
+  "pilar": "comunidad",
+  "duracion_objetivo": 25,
+  "gancho": "Carreras híbridas en *enero*",
+  "escenas": [
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [],
+      "foto": {
+        "plano": "sendero-competicion-cerrado"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "2 ene · HURBAX Avilés",
+        "9 ene · ATHX by HYPRO, Móstoles"
+      ],
+      "foto": {
+        "plano": "salida-carrera-pabellon-abierto"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "16 ene · Heart Fit, Sevilla",
+        "23 ene · KGM Hybrid Race, Elda"
+      ],
+      "foto": {
+        "plano": "saco-hombros-pabellon-medio"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "23 ene · HZ Series, Zamudio"
+      ],
+      "foto": {
+        "plano": "saco-hombros-pabellon-cerrado"
+      }
+    }
+  ],
+  "conclusion": [
+    "Enero también",
+    "se *compite*"
+  ],
+  "aplicacion": [
+    "Mira cuál te pilla cerca",
+    "Comprueba la fecha de cierre",
+    "Prepárala con el plan gratis"
+  ],
+  "narracion": {
+    "escenas": [
+      "¿Quieres competir en enero? Apunta.",
+      "El dos, Avilés. El nueve, Móstoles.",
+      "El dieciséis, Sevilla. El veintitrés, Elda.",
+      "Y ese mismo día, Zamudio."
+    ],
+    "conclusion": "Enero también se compite.",
+    "aplicacion": "Mira cuándo cierra cada inscripción.",
+    "cierre": "Todo, en la web."
+  },
+  "foto_final": {
+    "plano": "salida-carrera-pabellon-cerrado"
+  },
+  "tarjeta_final": {
+    "titulo": "Toda la info",
+    "lineas": [
+      "hybridracehub.com/calendario/2027/enero",
+      "(enlace en la bio)"
+    ]
+  },
+  "musica": "auto",
+  "portada_segundo": 0.8,
+  "caption": "Carreras híbridas en enero de 2027:\n\n2 ene · HURBAX Christmas Night, Avilés\n9 ene · ATHX by HYPRO, Móstoles\n16 ene · Heart Fit Challenge Hybrid Race, Sevilla\n23 ene · KGM Hybrid Race, Elda\n23 ene · HZ Series Hera CrossFit, Zamudio\n\nFechas sacadas de la web de cada organizador. Confírmalas allí antes de pagar.\n\n¿Te apuntas a alguna?\n\nEl calendario de enero, con precios e inscripción: hybridracehub.com/calendario/2027/enero (enlace en la bio).",
+  "hashtags": [
+    "#carrerashibridas",
+    "#calendariohibrido",
+    "#hyrox",
+    "#competicionfitness"
+  ],
+  "url_destino": "/calendario/2027/enero",
+  "referencias": [],
+  "qa_ok": false
+}

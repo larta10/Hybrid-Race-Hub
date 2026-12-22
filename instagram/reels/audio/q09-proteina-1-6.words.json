@@ -1,0 +1,580 @@
+{
+ "hash": "c44a9b68d49dd372",
+ "voz": "edge-es-ES-AlvaroNeural",
+ "duracion": 29.07,
+ "segmentos": [
+  {
+   "tipo": "gancho",
+   "i": 0,
+   "desde": 0.0,
+   "voz_desde": 0.0,
+   "voz_hasta": 3.84,
+   "hasta": 4.09,
+   "transcripcion": "Cuánta proteína necesitas de verdad si entrenas fuerza"
+  },
+  {
+   "tipo": "grafica",
+   "i": 1,
+   "desde": 4.09,
+   "voz_desde": 4.09,
+   "voz_hasta": 12.514,
+   "hasta": 12.764,
+   "transcripcion": "En un metaanálisis de cuarenta y nueve ensayos por encima de uno coma seis gramos por kilo al día el músculo dejaba de crecer más"
+  },
+  {
+   "tipo": "texto",
+   "i": 2,
+   "desde": 12.764,
+   "voz_desde": 12.764,
+   "voz_hasta": 16.94,
+   "hasta": 17.19,
+   "transcripcion": "Para setenta kilos unos ciento diez gramos al día"
+  },
+  {
+   "tipo": "conclusion",
+   "desde": 17.19,
+   "voz_desde": 17.19,
+   "voz_hasta": 21.91,
+   "hasta": 22.16,
+   "transcripcion": "Llega a la cifra No hace falta más"
+  },
+  {
+   "tipo": "aplicacion",
+   "desde": 22.16,
+   "voz_desde": 22.16,
+   "voz_hasta": 25.448,
+   "hasta": 25.698,
+   "transcripcion": "Repártela en tres o cuatro comidas"
+  },
+  {
+   "tipo": "cierre",
+   "desde": 25.698,
+   "voz_desde": 25.698,
+   "voz_hasta": 27.57,
+   "hasta": 29.07,
+   "transcripcion": "Guárdalo"
+  }
+ ],
+ "frases": [
+  {
+   "seg": 0,
+   "desde": 0.0,
+   "hasta": 3.84,
+   "texto": "¿Cuánta proteína necesitas de verdad si entrenas fuerza?"
+  },
+  {
+   "seg": 1,
+   "desde": 4.09,
+   "hasta": 12.514,
+   "texto": "En un metaanálisis de cuarenta y nueve ensayos, por encima de uno coma seis gramos por kilo al día el músculo dejaba de crecer más."
+  },
+  {
+   "seg": 2,
+   "desde": 12.764,
+   "hasta": 16.94,
+   "texto": "Para setenta kilos, unos ciento diez gramos al día."
+  },
+  {
+   "seg": 3,
+   "desde": 17.19,
+   "hasta": 19.326,
+   "texto": "Llega a la cifra."
+  },
+  {
+   "seg": 3,
+   "desde": 19.606,
+   "hasta": 21.91,
+   "texto": "No hace falta más."
+  },
+  {
+   "seg": 4,
+   "desde": 22.16,
+   "hasta": 25.448,
+   "texto": "Repártela en tres o cuatro comidas."
+  },
+  {
+   "seg": 5,
+   "desde": 25.698,
+   "hasta": 27.57,
+   "texto": "Guárdalo."
+  }
+ ],
+ "control": {
+  "frases_ok": 7,
+  "frases": 7,
+  "desfase_medio_ms": 0,
+  "detalle": [
+   {
+    "frase": 0,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 8,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 1,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 25,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 2,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 9,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 3,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 2,
+    "emparejadas": 4,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 4,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 4,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 5,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 6,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 6,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 1,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   }
+  ]
+ },
+ "palabras": [
+  {
+   "w": "¿Cuánta",
+   "desde": 0.1,
+   "hasta": 0.45,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "proteína",
+   "desde": 0.463,
+   "hasta": 0.9,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "necesitas",
+   "desde": 0.912,
+   "hasta": 1.462,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "de",
+   "desde": 1.475,
+   "hasta": 1.55,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "verdad",
+   "desde": 1.562,
+   "hasta": 1.875,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "si",
+   "desde": 1.887,
+   "hasta": 2.013,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "entrenas",
+   "desde": 2.025,
+   "hasta": 2.438,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "fuerza?",
+   "desde": 2.45,
+   "hasta": 3.65,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "En",
+   "desde": 4.191,
+   "hasta": 4.428,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "un",
+   "desde": 4.441,
+   "hasta": 4.533,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "metaanálisis",
+   "desde": 4.547,
+   "hasta": 5.257,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "de",
+   "desde": 5.27,
+   "hasta": 5.362,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "cuarenta",
+   "desde": 5.376,
+   "hasta": 5.718,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "y",
+   "desde": 5.731,
+   "hasta": 5.791,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "nueve",
+   "desde": 5.791,
+   "hasta": 6.047,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "ensayos,",
+   "desde": 6.06,
+   "hasta": 6.665,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "por",
+   "desde": 6.969,
+   "hasta": 7.206,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "encima",
+   "desde": 7.219,
+   "hasta": 7.574,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "de",
+   "desde": 7.587,
+   "hasta": 7.706,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "uno",
+   "desde": 7.719,
+   "hasta": 7.929,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "coma",
+   "desde": 7.943,
+   "hasta": 8.193,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "seis",
+   "desde": 8.206,
+   "hasta": 8.469,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "gramos",
+   "desde": 8.482,
+   "hasta": 8.877,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "por",
+   "desde": 8.89,
+   "hasta": 9.087,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "kilo",
+   "desde": 9.101,
+   "hasta": 9.39,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "al",
+   "desde": 9.403,
+   "hasta": 9.508,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "día",
+   "desde": 9.522,
+   "hasta": 9.719,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "el",
+   "desde": 9.732,
+   "hasta": 9.811,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "músculo",
+   "desde": 9.824,
+   "hasta": 10.245,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "dejaba",
+   "desde": 10.258,
+   "hasta": 10.64,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "de",
+   "desde": 10.653,
+   "hasta": 10.745,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "crecer",
+   "desde": 10.758,
+   "hasta": 11.101,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "más.",
+   "desde": 11.114,
+   "hasta": 12.314,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "Para",
+   "desde": 12.864,
+   "hasta": 13.135,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "setenta",
+   "desde": 13.147,
+   "hasta": 13.586,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "kilos,",
+   "desde": 13.599,
+   "hasta": 14.011,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "unos",
+   "desde": 14.23,
+   "hasta": 14.462,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "ciento",
+   "desde": 14.475,
+   "hasta": 14.797,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "diez",
+   "desde": 14.81,
+   "hasta": 15.068,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "gramos",
+   "desde": 15.08,
+   "hasta": 15.454,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "al",
+   "desde": 15.467,
+   "hasta": 15.57,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "día.",
+   "desde": 15.583,
+   "hasta": 16.783,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "Llega",
+   "desde": 17.29,
+   "hasta": 17.673,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "a",
+   "desde": 17.686,
+   "hasta": 17.746,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "la",
+   "desde": 17.746,
+   "hasta": 17.864,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "cifra.",
+   "desde": 17.877,
+   "hasta": 19.077,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "No",
+   "desde": 19.706,
+   "hasta": 19.974,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "hace",
+   "desde": 19.987,
+   "hasta": 20.204,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "falta",
+   "desde": 20.217,
+   "hasta": 20.523,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "más.",
+   "desde": 20.536,
+   "hasta": 21.736,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "Repártela",
+   "desde": 22.26,
+   "hasta": 22.976,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "en",
+   "desde": 22.989,
+   "hasta": 23.145,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "tres",
+   "desde": 23.158,
+   "hasta": 23.419,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "o",
+   "desde": 23.432,
+   "hasta": 23.497,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "cuatro",
+   "desde": 23.51,
+   "hasta": 23.822,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "comidas.",
+   "desde": 23.836,
+   "hasta": 25.036,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "Guárdalo.",
+   "desde": 25.798,
+   "hasta": 26.998,
+   "seg": 5,
+   "frase": 6
+  }
+ ]
+}

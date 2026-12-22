@@ -38,7 +38,7 @@ export function validarReelCola(r) {
   req(/^q\d{2}-[a-z0-9-]+$/.test(r.id || ""), "id inválido");
   req(/^\d{4}-\d{2}-\d{2}$/.test(r.fecha || ""), "fecha inválida");
   req(["ciencia", "tecnica", "calendario"].includes(r.tipo), "tipo inválido");
-  req(Array.isArray(r.escenas) && r.escenas.length >= 4 && r.escenas.length <= 7, "entre 4 y 7 escenas");
+  req(Array.isArray(r.escenas) && r.escenas.length >= (r.version === 2 ? 3 : 4) && r.escenas.length <= 7, r.version === 2 ? "entre 3 y 7 escenas" : "entre 4 y 7 escenas");
   req(r.narracion && r.narracion.escenas?.length === r.escenas?.length, "una frase de narración por escena");
   req(Array.isArray(r.conclusion) && r.conclusion.length === 2, "conclusión: 2 líneas");
   req(Array.isArray(r.aplicacion) && r.aplicacion.length === 3, "aplicación: 3 puntos");
@@ -49,7 +49,35 @@ export function validarReelCola(r) {
     req(r.escenas.some((x) => x.grafica?.fuente || x.fuente), "ciencia sin fuente corta en pantalla");
   }
   const palabras = [...(r.narracion?.escenas || []), r.narracion?.conclusion, r.narracion?.aplicacion, r.narracion?.cierre].join(" ").split(/\s+/).filter(Boolean).length;
-  // ~2,6 palabras por segundo con edge-tts al -3 %: 30-45 s son unas 75-120 palabras (más pausas y tarjetas)
-  req(palabras >= 60 && palabras <= 125, `narración de ${palabras} palabras (objetivo 30-45 s)`);
+  if (r.version !== 2) {
+    // Versión 1 (solo q01, ya programado): reglas de entonces
+    req(palabras >= 60 && palabras <= 125, `narración de ${palabras} palabras (objetivo 30-45 s)`);
+    return e;
+  }
+  // v2: 20-30 s. Con edge-tts Álvaro y sus pausas salen unas 1,9 palabras por segundo: 40-60 palabras
+  req(palabras >= (r.tipo === "calendario" ? 30 : 40) && palabras <= 60, `narración de ${palabras} palabras (objetivo 20-30 s)`);
+  const planos = bibliotecaIds();
+  (r.escenas || []).forEach((x, i) => {
+    const n = `escena ${i + 1}`;
+    // Solo fotografía y vídeo real: nada de ilustraciones, monigotes ni poses dibujadas
+    req(!x.ilustracion && !x.tecnica?.pose, `${n}: ilustración o monigote (prohibido: solo fotografía y vídeo real)`);
+    req(x.foto?.plano || x.sin_imagen || x.clip?.id, `${n}: sin plano real ni sin_imagen`);
+    if (x.foto?.plano) req(planos.has(x.foto.plano), `${n}: plano desconocido ${x.foto.plano}`);
+    if (x.tecnica) req(x.foto?.plano && Array.isArray(x.tecnica.puntos) && x.tecnica.puntos.length >= 2, `${n}: la técnica va sobre un plano real con al menos 2 puntos`);
+  });
+  if (r.foto_final?.plano) req(planos.has(r.foto_final.plano), `plano final desconocido ${r.foto_final.plano}`);
+  req(!r.ilustracion_final, "ilustración final (prohibido)");
   return e;
+}
+
+/** Planos de un reel v2 (escenas y final) */
+export const planosDe = (r) => [...(r.escenas || []).map((x) => x.foto?.plano), r.foto_final?.plano].filter(Boolean);
+
+let _bib = null;
+function bibliotecaIds() {
+  if (!_bib) {
+    const f = path.join(ROOT, "instagram/clips/biblioteca.json");
+    _bib = new Set(existsSync(f) ? JSON.parse(readFileSync(f, "utf8")).planos.map((p) => p.id) : []);
+  }
+  return _bib;
 }

@@ -20,7 +20,7 @@ export function snapper(bpm, offset = 0) {
 export function buildTimeline(reel, music = {}, narr = null) {
   // Con narración, cada escena dura lo que tarda la voz en decir su parte (cortes al final de frase)
   if (narr?.segmentos?.length) {
-    return narr.segmentos.map((s) => ({
+    const segs = narr.segmentos.map((s) => ({
       tipo: s.tipo,
       desde: Math.round(s.desde * FPS),
       hasta: Math.round(s.hasta * FPS),
@@ -28,6 +28,15 @@ export function buildTimeline(reel, music = {}, narr = null) {
       ...(s.tipo === "conclusion" ? { lineas: reel.conclusion } : {}),
       ...(s.tipo === "aplicacion" ? { puntos: reel.aplicacion } : {}),
     }));
+    // Frases en pantalla repartidas a partes iguales en la escena (Reel.jsx solo las enseña con voz en calendario)
+    for (const s of segs) {
+      const textos = s.escena?.texto || [];
+      if (!textos.length || s.tipo === "gancho") continue;
+      const len = s.hasta - s.desde;
+      s.items = textos.map((texto, k) => ({ texto, desde: s.desde + Math.round((len * k) / textos.length) }));
+      s.items.forEach((it, k) => (it.hasta = k + 1 < s.items.length ? s.items[k + 1].desde : s.hasta));
+    }
+    return segs;
   }
   const snap = snapper(music.bpm, music.offset);
   const segs = [];

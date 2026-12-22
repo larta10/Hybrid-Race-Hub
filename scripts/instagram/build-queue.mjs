@@ -4,7 +4,7 @@
 // la referencia corta va en pantalla (grafica.fuente / escena.fuente) y la completa en el caption.
 //
 //   node scripts/instagram/build-queue.mjs            -> escribe los JSON (no pisa "qa_ok" ni "publicado" si ya existen)
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, readdirSync, unlinkSync, writeFileSync } from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -672,7 +672,7 @@ G.push({
     escenas: [
       "¿Calentar sirve de algo o es perder el tiempo?",
       "Muchos llegan, se ponen el dorsal y salen en frío.",
-      "Una revisión de treinta y dos estudios vio que calentar mejoró el rendimiento en el setenta y nueve por ciento de los criterios medidos.",
+      "En una revisión de treinta y dos estudios, calentar mejoró el rendimiento en casi ocho de cada diez medidas.",
       "Un trote suave, algo de movilidad y unos cambios de ritmo.",
     ],
     conclusion: "Diez minutos que cuentan.",
@@ -728,7 +728,7 @@ G.push({
     escenas: [
       "¿Correr te quita músculo? Vamos a los datos.",
       "Es el miedo de siempre al mezclar fuerza y carrera.",
-      "Un metaanálisis de cuarenta y tres estudios no encontró diferencias en fuerza máxima ni en masa muscular. Solo la fuerza explosiva mejoró algo menos.",
+      "Un metaanálisis de cuarenta y tres estudios no vio diferencias en fuerza máxima ni en músculo. Solo la explosiva mejoró algo menos.",
       "Sobre todo al hacer las dos cosas en la misma sesión.",
     ],
     conclusion: "Fuerza y carrera sí suman.",
@@ -880,6 +880,142 @@ G.push({
   hashtags: ["#deka", "#dekafit", "#carrerashibridas", "#entrenamientohibrido"],
 });
 
+// ---------- v2 (22-12-2026): guiones de 20-30 s y solo fotografía real de competición ----------
+// Cada escena usa un plano de instagram/clips/biblioteca.json (video/scripts/biblioteca.mjs) o se queda en texto y
+// gráfica sobre fondo neutro. Nada de dibujo ni de personas generadas. Una estación que la voz nombra solo lleva la
+// foto de ESA estación; si no hay foto real de ella con nota ≥ 8, la escena va sin imagen.
+const BIB = JSON.parse(readFileSync(path.join(ROOT, "instagram/clips/biblioteca.json"), "utf8")).planos;
+const deFoto = (...fotos) => BIB.filter((p) => fotos.includes(p.foto)).map((p) => p.id);
+const POOL = {
+  "sled-push": deFoto("trineo-frontal-pabellon"),
+  "burpee-broad-jump": deFoto("burpees-pabellon"),
+  "sandbag-lunges": deFoto("zancadas-saco-estocolmo", "zancadas-saco-competicion", "saco-hombros-pabellon"),
+  remo: deFoto("remo-campeonato", "remo-pabellon-hyrox"),
+  carrera: deFoto("salida-carrera-pabellon", "pareja-carrera-pabellon", "sendero-competicion"),
+  pareja: deFoto("pareja-carrera-pabellon"),
+  fuerza: deFoto("trineo-frontal-pabellon", "saco-hombros-pabellon", "zancadas-saco-estocolmo", "zancadas-saco-competicion"),
+  aire: deFoto("sendero-competicion", "ocr-barro-arrastre", "ocr-barro-salida"),
+  ocr: deFoto("ocr-barro-arrastre", "ocr-barro-salida", "sendero-competicion"),
+  generico: BIB.filter((p) => !p.foto.startsWith("ocr-")).map((p) => p.id),
+};
+// Clave antigua de escena → grupo de planos. null = sin foto real (SkiErg, wall balls, farmers carry, sled pull,
+// comida, café y sueño no tienen fotografía de competición con nota ≥ 8)
+const GRUPO = {
+  "sled-push": "sled-push", "burpee-broad-jump": "burpee-broad-jump", "sandbag-lunges": "sandbag-lunges", remo: "remo",
+  "carrera-pabellon": "carrera", salida: "carrera", "rodaje-calle": "carrera", calentamiento: "carrera", descanso: "carrera",
+  parejas: "pareja", "ocr-barro": "ocr", sentadilla: "fuerza", "box-gym": "generico", "pabellon-publico": "generico", "calendario-mesa": "generico",
+  skierg: null, "wall-ball": null, "farmers-carry": null, "sled-pull": null, nutricion: null, cafe: null, sueno: null,
+};
+
+// Ajustes por guion. quitar: índices de escena que salen. grupos: grupo de planos por escena (si la voz no nombra la
+// estación de la clave antigua). tecnica: { escena, plano, puntos, angulo, etiqueta } sobre foto congelada.
+// requiere_metraje: estación sin foto real; va al final de la cola y necesita vídeo propio (ver informe).
+const V2 = {
+  "hyrox-donde-se-va-el-tiempo": { quitar: [1], gancho: "En HYROX el tiempo se va *corriendo*", conclusionLineas: ["El motor", "*pesa* mucho"], n: ["En HYROX, el tiempo se va sobre todo corriendo.", "Once atletas: unos cincuenta y un minutos corriendo y treinta y tres en estaciones.", "Y quienes tenían más motor tendían a acabar antes. Es una asociación, no prueba causa."], c: "El motor pesa mucho.", a: "Corre tres días por semana y no dejes el fondo.", z: "Guárdalo." },
+  "sled-push-postura": { requiere_metraje: true, n: ["El trineo no se empuja con los brazos.", "Brazos largos y el cuerpo bajo, como si fueras a placar.", "Tronco inclinado y pasos cortos y rápidos.", "Y no pares a mitad de carril."], c: "Empuja con las piernas.", a: "Brazos largos, cuerpo bajo y pasos cortos sin parar.", z: "Pruébalo.",
+    tecnica: { escena: 2, plano: "trineo-frontal-pabellon-abierto", puntos: [[0.42, 0.29], [0.6, 0.33], [0.74, 0.47]], etiqueta: "Cuerpo bajo, cabeza abajo" } },
+  "hyrox-espana-2027": { n: ["HYROX en España en dos mil veintisiete.", "Bilbao, en febrero. Madrid, en marzo. Y Málaga, en abril.", "Barcelona y Valencia, aún sin fecha.", "Y Bilbao ya tiene lista de espera."], c: "Tres sedes con fecha.", a: "Si empiezas de cero, cuenta doce semanas.", z: "Todo, en la web." },
+  "regla-80-20": { quitar: [1], n: ["Si cada sesión te deja muerto, probablemente vas demasiado fuerte.", "En atletas de resistencia de élite se repite un patrón: ocho de cada diez sesiones, suaves.", "Suave de verdad: que puedas hablar mientras corres."], c: "Suave lo suave, duro lo duro.", a: "Cuatro de cada cinco sesiones, suaves.", z: "Guárdalo." },
+  "wall-balls-respiracion": { requiere_metraje: true, n: ["Cien wall balls al final de una HYROX. Así se hacen sin morir.", "Balón pegado al pecho, codos debajo.", "Sentadilla completa: el balón sale con las piernas, no con los brazos.", "Y parte en series cortas desde el principio."], c: "Piernas y ritmo.", a: "Bloques de diez a quince, pausas cortas y suelta el aire al lanzar.", z: "Pruébalo." },
+  "fuerza-economia-carrera": { quitar: [1], n: ["Hacer fuerza no te hace más lento.", "En una revisión de veinticuatro estudios con corredores, añadir fuerza mejoró la economía de carrera entre un dos y un ocho por ciento.", "Con dos o tres sesiones por semana."], c: "Fuerza y carrera suman.", a: "Dos o tres días de fuerza, lejos de tus series.", z: "Guárdalo." },
+  "carreras-enero-2027": { n: ["¿Quieres competir en enero? Apunta.", "El dos, Avilés. El nueve, Móstoles.", "El dieciséis, Sevilla. El veintitrés, Elda.", "Y ese mismo día, Zamudio."], c: "Enero también se compite.", a: "Mira cuándo cierra cada inscripción.", z: "Todo, en la web." },
+  "tapering-dos-semanas": { quitar: [1], n: ["Las dos últimas semanas antes de tu carrera cuentan mucho.", "En un metaanálisis de veintisiete estudios, lo que mejor funcionó fue bajar el volumen casi a la mitad durante unas dos semanas.", "Sin quitar intensidad ni días de entrenamiento."], c: "Llega fresco.", a: "Dos semanas, mitad de volumen, algo de intensidad.", z: "Guárdalo." },
+  "remo-1000-metros": { n: ["En el remo, casi todos tiran con los brazos. Y se paga después.", "El orden: piernas, cuerpo y brazos.", "Empuja con las piernas y, casi estiradas, abre el cuerpo y tira.", "La vuelta, al revés y más lenta."], c: "La potencia sale de las piernas.", a: "Respeta el orden y mantén un ritmo constante.", z: "Pruébalo.",
+    tecnica: { escena: 2, plano: "remo-campeonato-cerrado", puntos: [[0.47, 0.36], [0.52, 0.62], [0.12, 0.6]], angulo: "auto", etiqueta: "Piernas estiradas, cuerpo atrás" } },
+  "proteina-1-6": { quitar: [1], grupos: { 0: "fuerza" }, n: ["¿Cuánta proteína necesitas de verdad si entrenas fuerza?", "En un metaanálisis de cuarenta y nueve ensayos, por encima de uno coma seis gramos por kilo al día el músculo dejaba de crecer más.", "Para setenta kilos, unos ciento diez gramos al día."], c: "Llega a la cifra. No hace falta más.", a: "Repártela en tres o cuatro comidas.", z: "Guárdalo." },
+  "plan-gratis": { n: ["¿Tienes carrera y no sabes cómo prepararla?", "Pon la fecha de tu prueba.", "Te damos cada sesión hasta el día de la prueba.", "Para individual o parejas. Y sin registrarte."], c: "Una fecha, un plan.", a: "Elige tu carrera, tu nivel y tus días, y descárgalo.", z: "Está en la web. Es gratis." },
+  "skierg-cadera": { requiere_metraje: true, n: ["El SkiErg es la primera estación de HYROX. Y no es de brazos.", "Empiezas arriba, con los brazos largos.", "El tirón sale de doblar la cadera y dejar caer el peso del cuerpo.", "Rodillas algo flexionadas, sin hacer sentadilla."], c: "Cae con el cuerpo.", a: "Brazos largos, cadera al tirar y un ritmo que puedas sostener.", z: "Pruébalo." },
+  "cafeina-dosis": { quitar: [1], grupos: { 0: "carrera", 3: "carrera" }, n: ["Café antes de competir. ¿Cuánto?", "La Sociedad Internacional de Nutrición Deportiva habla de tres a seis miligramos por kilo, una hora antes.", "Y pruébalo antes en un entreno, nunca por primera vez el día de la carrera."], c: "Funciona, con cabeza.", a: "Para setenta kilos, de doscientos a cuatrocientos miligramos.", z: "Guárdalo." },
+  "burpee-broad-jump": { requiere_metraje: true, n: ["Ochenta metros de burpees con salto. El truco no es saltar lejos.", "Saltos medianos, que puedas repetir de principio a fin.", "Cae y baja al suelo en el mismo gesto, sin quedarte de pie.", "Ritmo de metrónomo: respira en cada subida."], c: "Ritmo, no distancia.", a: "Saltos medianos y sin pausas.", z: "Pruébalo.",
+    tecnica: { escena: 2, plano: "burpees-pabellon-medio", puntos: [[0.57, 0.77], [0.47, 0.47], [0.2, 0.6]], etiqueta: "Del salto, directo al suelo" } },
+  "carreras-febrero-2027": { grupos: { 3: "generico" }, n: ["Febrero viene cargado.", "HYROX en Bilbao y Hyatlón en Sevilla.", "ATHX en Valencia y Hybrid League en Pinto.", "Y el veintisiete, DEKA y ACRON10."], c: "Un mes para elegir.", a: "Cuenta las semanas que te quedan.", z: "Todo, en la web." },
+  "dormir-mas-rendir-mas": { quitar: [1], grupos: { 0: "carrera" }, gancho: "Dormir más, ¿correr *más* rápido?", n: ["Dormir más podría hacerte más rápido.", "En un estudio sin grupo control, once jugadores durmieron casi dos horas más cada noche y su sprint bajó siete décimas.", "Lo más práctico: horario fijo y el móvil fuera de la cama."], c: "Dormir también es entrenar.", a: "Siete u ocho horas, a la misma hora.", z: "Guárdalo." },
+  "farmers-carry-agarre": { requiere_metraje: true, n: ["El farmers carry casi nunca se pierde por las piernas. Se pierde por el agarre.", "Hombros abajo y atrás, pecho arriba.", "Tronco recto y pasos cortos y rápidos, casi corriendo.", "Si tienes que soltar, suelta las dos a la vez."], c: "Camina rápido, agarra fuerte.", a: "Entrena el agarre dos días por semana.", z: "Pruébalo." },
+  "lesiones-fuerza-estiramientos": { quitar: [1], gancho: "Estirar no *parece* protegerte", n: ["Estirar no parece proteger de lesiones. La fuerza, sí.", "Un metaanálisis de veinticinco ensayos con más de veintiséis mil personas no vio efecto de los estiramientos.", "Con entrenamiento de fuerza, las lesiones bajaron a menos de un tercio."], c: "La fuerza protege.", a: "Dos días de fuerza por semana.", z: "Guárdalo." },
+  "donde-entrenar-hyrox": { n: ["¿Dónde entrenas el trineo si tu gimnasio no tiene?", "No todos tienen trineo, SkiErg y remo.", "Tenemos un directorio de centros por ciudad, con dirección y web.", "Y en cada ciudad, las carreras que tienes cerca."], c: "Encuentra tu box.", a: "Busca tu ciudad y llama para preguntar por el trineo.", z: "Está en la web." },
+  "carbohidratos-en-carrera": { grupos: { 0: "carrera" }, n: ["¿Hacen falta geles en una HYROX?", "Para la mayoría, dura entre una hora y hora y media.", "En esfuerzos de una hora basta con poca cantidad. Los sesenta gramos por hora son para dos o tres horas.", "Lo importante es llegar con el depósito lleno."], c: "Come antes, no durante.", a: "Come hidratos antes y prueba todo en un entreno.", z: "Guárdalo." },
+  "sandbag-lunges": { n: ["Las zancadas con saco castigan tus piernas justo antes de las wall balls.", "Saco alto y pegado a los hombros.", "Baja hasta que la rodilla de atrás casi toque el suelo.", "Pasos medianos y ritmo constante. Parar y arrancar cuesta más."], c: "Paso a paso, sin parar.", a: "Saco alto, rodilla al suelo y ritmo constante.", z: "Pruébalo.",
+    tecnica: { escena: 2, plano: "zancadas-saco-competicion-medio", puntos: [[0.42, 0.62], [0.33, 0.78], [0.2, 0.8]], etiqueta: "Rodilla casi al suelo" } },
+  "calentar-sirve": { quitar: [1], n: ["¿Calentar sirve de algo o es perder el tiempo?", "Una revisión de treinta y dos estudios vio que calentar mejoró el rendimiento en el setenta y nueve por ciento de los criterios medidos.", "Trote suave, algo de movilidad y unos cambios de ritmo."], c: "Diez minutos que cuentan.", a: "Acaba unos minutos antes de tu salida.", z: "Guárdalo." },
+  "hyatlon-2027": { grupos: { 1: "generico" }, n: ["El Hyatlón vuelve en dos mil veintisiete.", "Es la carrera híbrida de la Federación Española de Triatlón.", "Seis sedes: Sevilla, Badajoz, Logroño, Tenerife, Madrid y Zaragoza.", "Con seis u ocho estaciones, en individual, dobles y relevos."], c: "Seis sedes, dos formatos.", a: "La primera cita es Sevilla, en febrero.", z: "Todo, en la web." },
+  "interferencia-fuerza-carrera": { quitar: [1], n: ["¿Correr te quita músculo? Vamos a los datos.", "Un metaanálisis de cuarenta y tres estudios no encontró diferencias en fuerza máxima ni en masa muscular. Solo la fuerza explosiva mejoró algo menos.", "Y sobre todo al hacer las dos cosas en la misma sesión."], c: "Fuerza y carrera sí suman.", a: "Sepáralas al menos tres horas.", z: "Guárdalo." },
+  "sled-pull-cuerda": { requiere_metraje: true, n: ["En el arrastre de trineo, deja de tirar solo con los brazos.", "Cadera baja y atrás.", "Brazos largos y echa el cuerpo atrás, mano sobre mano.", "Y la cuerda, siempre a un lado para no pisarla."], c: "Tira con el cuerpo.", a: "Cadera baja, brazos largos y cuerda a un lado.", z: "Pruébalo." },
+  "hurbax-2027": { grupos: { 0: "aire", 1: "aire", 2: "aire", 3: "aire" }, final: "aire", n: ["HURBAX vuelve a la calle en dos mil veintisiete.", "Es una carrera híbrida al aire libre, por el centro de la ciudad.", "Santander en marzo. Salamanca y Pontevedra en abril.", "Después, Valladolid en mayo y Oviedo en junio."], c: "La híbrida, en la calle.", a: "Inscripciones abiertas desde el siete de enero.", z: "Todo, en la web." },
+  "entrenamiento-polarizado": { quitar: [1], gancho: "Cuatro formas de entrenar: una *salió* mejor", n: ["Cuatro formas de entrenar la resistencia. Una salió mejor.", "En nueve semanas, el grupo polarizado mejoró su consumo máximo de oxígeno casi un doce por ciento, más que los demás.", "Polarizado es mucho suave, algo muy duro y poco en medio."], c: "Polariza tu semana.", a: "Mucho suave, algo duro y evita el medio fuerte.", z: "Guárdalo." },
+  "transiciones-roxzone": { n: ["Hay minutos que regalas en HYROX sin darte cuenta.", "Los que pasas parado respirando entre una estación y la carrera.", "Sal trotando, aunque sea despacio, y acelera cuando recuperes.", "Entrénalo: series de carrera justo después de cada estación."], c: "La transición también cuenta.", a: "Sal trotando de cada estación y acelera al recuperar.", z: "Pruébalo." },
+  "deka-2027": { n: ["Si una HYROX te parece mucho, prueba un DEKA.", "Diez zonas de trabajo con quinientos metros de carrera entre una y otra.", "En dos mil veintisiete hay once sedes en España, de Torremolinos a Tenerife.", "Barcelona, Valencia, Madrid, Sevilla, Vigo y más."], c: "Corto e intenso.", a: "La primera, el veintisiete de febrero.", z: "Todo, en la web." },
+};
+
+// q01 ya está programado para hoy con su versión: no se regenera
+const CONGELADOS = new Set(["athx-by-hypro-mostoles"]);
+
+/** Aplica el ajuste v2 a un guion: escenas, narración, técnica y grupos de planos (sin elegir aún el plano) */
+function aplicarV2(g) {
+  const v = V2[g.slug];
+  if (!v) return g;
+  const quitar = new Set(v.quitar || []);
+  const escenas = [];
+  g.escenas.forEach((e, i) => {
+    if (quitar.has(i)) return;
+    const { ilustracion, tecnica, ...resto } = e;
+    const clave = ilustracion?.clave;
+    const grupo = v.grupos?.[i] ?? GRUPO[clave] ?? null;
+    escenas.push({ ...resto, _grupo: (v.sinImagen || []).includes(i) ? null : grupo, _tecnica: v.tecnica?.escena === i ? v.tecnica : null });
+  });
+  const finalGrupo = v.final ?? GRUPO[g.final] ?? "generico";
+  return {
+    ...g, escenas, _finalGrupo: finalGrupo, gancho: v.gancho ?? g.gancho, conclusion: v.conclusionLineas ?? g.conclusion,
+    requiere_metraje: Boolean(v.requiere_metraje),
+    narracion: { escenas: v.n, conclusion: v.c, aplicacion: v.a, cierre: v.z },
+  };
+}
+
+/** Elige los planos de toda la cola: nada repetido dentro del reel ni entre días seguidos; reparte el uso */
+function asignarPlanos(reels) {
+  const usos = new Map();
+  let ayer = new Set();
+  for (const [k, r] of reels.entries()) {
+    const hoy = new Set();
+    // Los planos de técnica de mañana están fijados: hoy no se usan
+    const manana = new Set((reels[k + 1]?.escenas || []).filter((e) => e._tecnica).map((e) => e._tecnica.plano));
+    let previo = null;
+    const elegir = (grupo, siguienteTecnica = null) => {
+      const pool = POOL[grupo] || [];
+      let libres = pool.filter((id) => !hoy.has(id) && !ayer.has(id) && !manana.has(id));
+      // Si no queda ninguno nuevo, se repite uno del propio reel (nunca el de la escena anterior), o el plano de la
+      // técnica justo antes de su congelado (el movimiento y luego la pausa sobre el mismo plano)
+      if (!libres.length) libres = pool.filter((id) => !ayer.has(id) && !manana.has(id) && id !== previo && (hoy.has(id) || id === siguienteTecnica));
+      if (!libres.length) return null;
+      libres.sort((a, b) => (usos.get(a) || 0) - (usos.get(b) || 0) || pool.indexOf(a) - pool.indexOf(b));
+      const id = libres[0];
+      hoy.add(id);
+      usos.set(id, (usos.get(id) || 0) + 1);
+      return id;
+    };
+    // La técnica primero: su plano está fijado
+    for (const e of r.escenas) if (e._tecnica) { hoy.add(e._tecnica.plano); usos.set(e._tecnica.plano, (usos.get(e._tecnica.plano) || 0) + 1); }
+    r.escenas.forEach((e, k) => {
+      if (e._tecnica) {
+        const { plano, escena, ...t } = e._tecnica;
+        e.foto = { plano };
+        e.tecnica = t;
+      } else {
+        // Si se agota un grupo que no es una estación concreta, vale cualquier plano genérico de competición
+        const id = e._grupo ? elegir(e._grupo, r.escenas[k + 1]?._tecnica?.plano || null) || (["carrera", "fuerza", "pareja", "aire"].includes(e._grupo) ? elegir("generico") : null) : null;
+        if (id) e.foto = { plano: id };
+        else e.sin_imagen = true;
+      }
+      previo = e.foto?.plano || null;
+      delete e._grupo;
+      delete e._tecnica;
+    });
+    const fin = elegir(r._finalGrupo) || elegir("generico");
+    r.foto_final = fin ? { plano: fin } : null;
+    delete r._finalGrupo;
+    ayer = hoy;
+  }
+}
+
 // ---------- Orden de publicación: ATHX primero y luego ciencia / técnica / calendario intercalados ----------
 // (el orden de G ya está intercalado: 12 ciencia, 9 técnica, 9 calendario)
 const cuenta = G.reduce((m, g) => ((m[g.tipo] = (m[g.tipo] || 0) + 1), m), {});
@@ -889,23 +1025,32 @@ if (G.length !== 30 || cuenta.ciencia !== 12 || cuenta.tecnica !== 9 || cuenta.c
 }
 
 mkdirSync(DIR, { recursive: true });
-G.forEach((g, i) => {
+// Orden v2: las estaciones sin foto real (requiere_metraje) pasan al final para dar tiempo a grabar vídeo propio
+const V = G.map((g) => (CONGELADOS.has(g.slug) ? { ...g, _congelado: true } : aplicarV2(g)));
+const orden = [...V.filter((g) => !g.requiere_metraje), ...V.filter((g) => g.requiere_metraje)];
+asignarPlanos(orden.filter((g) => !g._congelado));
+const vivos = new Set();
+orden.forEach((g, i) => {
   const id = `q${String(i + 1).padStart(2, "0")}-${g.slug}`;
   const file = path.join(DIR, `${id}.json`);
+  vivos.add(`${id}.json`);
+  if (g._congelado) return; // q01: se publica hoy con la versión ya programada
   const previo = existsSync(file) ? JSON.parse(readFileSync(file, "utf8")) : {};
   const reel = {
     id,
+    version: 2,
     fecha: addDays(INICIO, i),
     hora: "19:00",
     tipo: g.tipo,
     pilar: g.pilar,
-    duracion_objetivo: g.escenas.reduce((a, e) => a + e.duracion, 0) + 12,
+    duracion_objetivo: 25,
     gancho: g.gancho,
     escenas: g.escenas,
     conclusion: g.conclusion,
     aplicacion: g.aplicacion,
     narracion: g.narracion,
-    ilustracion_final: { clave: g.final },
+    foto_final: g.foto_final,
+    ...(g.requiere_metraje ? { requiere_metraje: true } : {}),
     // Tarjeta final con la ruta concreta de la web (además del caption)
     tarjeta_final: { titulo: g.tipo === "calendario" ? "Toda la info" : "Guárdalo", lineas: [`${SITE}${g.ruta}`, "(enlace en la bio)"] },
     musica: "auto",
@@ -914,9 +1059,11 @@ G.forEach((g, i) => {
     hashtags: g.hashtags,
     url_destino: g.ruta,
     referencias: (g.refs || []).map((r) => REF[r].larga),
-    qa_ok: previo.qa_ok ?? false,
+    qa_ok: false,
     ...(previo.publicado ? { publicado: previo.publicado } : {}),
   };
   writeFileSync(file, JSON.stringify(reel, null, 2) + "\n");
 });
+// Los JSON con un número que ya no les corresponde (cambió el orden) se renombran: se quitan los viejos
+for (const f of readdirSync(DIR)) if (/^q\d{2}-.*\.json$/.test(f) && !vivos.has(f)) unlinkSync(path.join(DIR, f));
 console.log(`${G.length} Reels en instagram/queue (${cuenta.ciencia} ciencia, ${cuenta.tecnica} técnica, ${cuenta.calendario} calendario), del ${INICIO} al ${addDays(INICIO, G.length - 1)}`);

@@ -1,0 +1,119 @@
+{
+  "id": "q25-sled-push-postura",
+  "version": 2,
+  "fecha": "2027-01-15",
+  "hora": "19:00",
+  "tipo": "tecnica",
+  "pilar": "estaciones",
+  "duracion_objetivo": 25,
+  "gancho": "El trineo no se *empuja* con los brazos",
+  "escenas": [
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [],
+      "foto": {
+        "plano": "trineo-frontal-pabellon-cerrado"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "Brazos largos, cuerpo bajo"
+      ],
+      "foto": {
+        "plano": "trineo-frontal-pabellon-abierto"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "Tronco a unos 45°",
+        "Pasos cortos y rápidos"
+      ],
+      "foto": {
+        "plano": "trineo-frontal-pabellon-abierto"
+      },
+      "tecnica": {
+        "puntos": [
+          [
+            0.42,
+            0.29
+          ],
+          [
+            0.6,
+            0.33
+          ],
+          [
+            0.74,
+            0.47
+          ]
+        ],
+        "etiqueta": "Cuerpo bajo, cabeza abajo"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "No pares a mitad de carril"
+      ],
+      "foto": {
+        "plano": "trineo-frontal-pabellon-cerrado"
+      }
+    }
+  ],
+  "conclusion": [
+    "Empuja con las *piernas*,",
+    "no con los brazos"
+  ],
+  "aplicacion": [
+    "Brazos casi estirados",
+    "Tronco inclinado unos 45 grados",
+    "Pasos cortos sin pararte"
+  ],
+  "narracion": {
+    "escenas": [
+      "El trineo no se empuja con los brazos.",
+      "Brazos largos y el cuerpo bajo, como si fueras a placar.",
+      "Tronco inclinado y pasos cortos y rápidos.",
+      "Y no pares a mitad de carril."
+    ],
+    "conclusion": "Empuja con las piernas.",
+    "aplicacion": "Brazos largos, cuerpo bajo y pasos cortos sin parar.",
+    "cierre": "Pruébalo."
+  },
+  "foto_final": {
+    "plano": "trineo-frontal-pabellon-abierto"
+  },
+  "requiere_metraje": true,
+  "tarjeta_final": {
+    "titulo": "Guárdalo",
+    "lineas": [
+      "hybridracehub.com/blog/que-es-hyrox",
+      "(enlace en la bio)"
+    ]
+  },
+  "musica": "auto",
+  "portada_segundo": 0.8,
+  "caption": "El sled push se gana con las piernas. Brazos largos (casi estirados), tronco inclinado unos 45 grados y pasos cortos y rápidos apoyando la parte delantera del pie.\n\nEl error típico: brazos doblados y cuerpo erguido. Empujas con hombros y tríceps, que se cansan antes, y llegas al primer kilómetro siguiente con los brazos cargados.\n\nY no pares a mitad de carril: volver a arrancar el trineo cuesta más que seguir despacio.\n\n¿Te cuesta más el push o el pull?\n\nLas 8 estaciones de HYROX, con pesos por categoría: hybridracehub.com/blog/que-es-hyrox (enlace en la bio).",
+  "hashtags": [
+    "#hyrox",
+    "#sledpush",
+    "#tecnicahyrox",
+    "#entrenamientohibrido"
+  ],
+  "url_destino": "/blog/que-es-hyrox",
+  "referencias": [],
+  "qa_ok": false
+}

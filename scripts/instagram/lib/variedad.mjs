@@ -2,12 +2,12 @@
 // JS puro y sin dependencias: lo importan la raíz (validate) y video/scripts (fetch-clips).
 export const VENTANA = 30; // ningún clip se repite en los 30 reels siguientes de la cola
 export const MIN_CLIPS = 5; // clips distintos por reel (escenas + fondo final)
-export const MIN_VISUAL = 0.8; // escenas con vídeo real o monigote de técnica
+export const MIN_VISUAL = 0.8; // escenas con vídeo o foto real
 
 export const claveClip = (c) => (c && !c.sin_clip && c.fuente && c.id ? `${c.fuente}-${c.id}` : null);
 /** En cola: ni publicado ni descartado (los que salieron como carrusel no se publicarán como reel) */
 export const enCola = (r) => !r.publicado && !r.descartado;
-export const conVisual = (e) => Boolean(claveClip(e.clip) || e.tecnica);
+export const conVisual = (e) => Boolean(claveClip(e.clip) || e.foto?.plano);
 export const soloTexto = (e) => !conVisual(e) && !e.grafica;
 
 /** Claves de todos los clips del reel (escenas y fondo final), con repeticiones */
@@ -18,7 +18,7 @@ export function variedadReel(r) {
   const e = [];
   const esc = r.escenas || [];
   const vis = esc.filter(conVisual).length;
-  if (vis / Math.max(1, esc.length) < MIN_VISUAL) e.push(`variedad: ${vis} de ${esc.length} escenas con vídeo real o monigote (mínimo ${Math.round(MIN_VISUAL * 100)} %)`);
+  if (vis / Math.max(1, esc.length) < MIN_VISUAL) e.push(`variedad: ${vis} de ${esc.length} escenas con vídeo o foto real (mínimo ${Math.round(MIN_VISUAL * 100)} %)`);
   esc.forEach((s, i) => i > 0 && soloTexto(s) && soloTexto(esc[i - 1]) && e.push(`variedad: escenas ${i} y ${i + 1} seguidas de solo texto`));
   const ks = clipsDe(r);
   const rep = [...new Set(ks.filter((k, i) => ks.indexOf(k) !== i))];

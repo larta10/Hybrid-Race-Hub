@@ -1,8 +1,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, Sequence, staticFile, interpolate, useCurrentFrame } from "remotion";
 import { Fondo, Planos } from "./components/Fondo.jsx";
-import { Monigote } from "./components/Monigote.jsx";
-import { Ilustracion } from "./components/Ilustracion.jsx";
+import { FotoReal } from "./components/FotoReal.jsx";
 import { Gancho, TextoCinetico, FuenteChip, Marca } from "./components/Texto.jsx";
 import { GraficaAnimada } from "./components/GraficaAnimada.jsx";
 import { SenalarMusculo } from "./components/SenalarMusculo.jsx";
@@ -62,17 +61,15 @@ function srcsEscena(i, e, assets) {
 function Escena({ s, assets, reel, conVoz }) {
   const dur = s.hasta - s.desde;
   const e = s.escena;
-  const ilus = assets?.ilustraciones?.[String(s.i)];
-  const src = assets?.clips?.[String(s.i)] || ilus;
+  const foto = assets?.fotos?.[String(s.i)];
+  const src = assets?.clips?.[String(s.i)] || foto;
   // Los anillos solo se dibujan sobre el clip para el que se colocaron a mano
   const clave = e.clip?.fuente && e.clip?.id ? `${e.clip.fuente}-${e.clip.id}` : null;
   const musculos = (e.musculo || []).filter((m) => src && m.clip && m.clip === clave && typeof m.x === "number");
   return (
     <AbsoluteFill>
-      {e.tecnica ? (
-        <Monigote tecnica={e.tecnica} />
-      ) : ilus && !assets?.clips?.[String(s.i)] ? (
-        <Ilustracion src={ilus} duracion={dur} semilla={s.i} oscuro={s.tipo === "grafica" ? 0.55 : s.tipo === "gancho" ? 0.25 : 0.35} entrada={s.i ? 5 : 0} />
+      {foto && !assets?.clips?.[String(s.i)] ? (
+        <FotoReal src={foto} duracion={dur} semilla={s.i} oscuro={s.tipo === "grafica" ? 0.55 : s.tipo === "gancho" ? 0.2 : 0.3} entrada={s.i ? 5 : 0} tecnica={e.tecnica || null} />
       ) : (
         <Planos srcs={srcsEscena(s.i, e, assets)} duracion={dur} semilla={s.i} oscuro={s.tipo === "grafica" ? 0.5 : s.tipo === "gancho" ? 0.3 : 0.4} desenfoque={s.tipo === "grafica" ? 6 : 0} sinCortes={musculos.length > 0} />
       )}
@@ -80,14 +77,15 @@ function Escena({ s, assets, reel, conVoz }) {
       {s.tipo === "gancho" && <Gancho texto={reel.gancho} duracion={dur} />}
       {s.tipo === "grafica" && <GraficaAnimada grafica={e.grafica} duracion={dur} />}
       {/* Con voz, los textos que repetirían la narración se quitan: quedan datos, gráficas y fuentes */}
-      {!conVoz &&
+      {/* En calendario, las fechas y sedes son datos: se ven arriba aunque haya voz */}
+      {(!conVoz || reel.tipo === "calendario") &&
         (s.items || []).map((it, k) => (
           <Sequence key={k} from={it.desde - s.desde} durationInFrames={it.hasta - it.desde} layout="none">
-            <TextoCinetico texto={it.texto} duracion={it.hasta - it.desde} posicion={e.texto_posicion} />
+            <TextoCinetico texto={it.texto} duracion={it.hasta - it.desde} posicion={conVoz ? "arriba" : e.texto_posicion} />
           </Sequence>
         ))}
       {/* Con voz y sin metraje, la frase clave queda arriba como titular para que la escena no quede vacía */}
-      {conVoz && !src && !e.grafica && !e.tecnica && s.tipo !== "gancho" && (e.texto || []).length > 0 && (
+      {conVoz && !src && !e.grafica && s.tipo !== "gancho" && (e.texto || []).length > 0 && (
         <TextoCinetico texto={e.texto[0]} duracion={dur} posicion="arriba" />
       )}
       {e.fuente && !e.grafica && <FuenteChip texto={e.fuente} top={SAFE.top + 48} />}
@@ -103,9 +101,9 @@ function alturaSubtitulos(segs, reel, assets) {
     if (!s) return 0.65;
     if (s.tipo === "gancho") return null; // el texto grande del gancho ya ocupa la pantalla: sin subtítulos
     if (s.tipo === "grafica") return 0.77; // debajo de la tarjeta
-    if (s.escena?.tecnica) return 0.79; // debajo del monigote
+    if (s.escena?.tecnica) return 0.79; // debajo de la línea de técnica
     if (s.tipo === "aplicacion") return 0.77; // debajo de las tarjetas de "qué hacer"
-    if (s.tipo === "conclusion") return 0.77; // debajo del bloque de conclusión
+    if (s.tipo === "conclusion") return null; // la tarjeta de conclusión ya dice lo mismo que la voz
     const ms = (s.escena?.musculo || []).filter((m) => typeof m.x === "number" && assets?.clips?.[String(s.i)]);
     if (ms.length) {
       const ys = ms.flatMap((m) => [m.y, ...(m.keyframes || []).map((k) => k.y)]);
@@ -150,8 +148,8 @@ export function Reel({ reel, assets }) {
             <Escena s={s} assets={assets} reel={reel} conVoz={Boolean(narr)} />
           ) : (
             <AbsoluteFill>
-              {!assets?.clips?.final && assets?.ilustraciones?.final
-                ? <Ilustracion src={assets.ilustraciones.final} duracion={s.hasta - s.desde} semilla={k} oscuro={0.62} entrada={5} />
+              {!assets?.clips?.final && assets?.fotos?.final
+                ? <FotoReal src={assets.fotos.final} duracion={s.hasta - s.desde} semilla={k} oscuro={0.62} entrada={5} />
                 : <Fondo src={assets?.clips?.final} clipSeg={assets?.clipSeg?.final} duracion={s.hasta - s.desde} semilla={k} oscuro={0.5} desenfoque={8} />}
               {s.tipo === "conclusion" && <Conclusion lineas={reel.conclusion} duracion={s.hasta - s.desde} />}
               {s.tipo === "aplicacion" && <Aplicacion puntos={reel.aplicacion} titulo={reel.aplicacion_titulo} duracion={s.hasta - s.desde} />}

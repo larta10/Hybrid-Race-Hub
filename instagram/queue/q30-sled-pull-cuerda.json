@@ -1,0 +1,94 @@
+{
+  "id": "q30-sled-pull-cuerda",
+  "version": 2,
+  "fecha": "2027-01-20",
+  "hora": "19:00",
+  "tipo": "tecnica",
+  "pilar": "estaciones",
+  "duracion_objetivo": 25,
+  "gancho": "Sled pull: deja de tirar con *brazos*",
+  "escenas": [
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [],
+      "sin_imagen": true
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "Siéntate y tira con la cadera"
+      ],
+      "sin_imagen": true
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "Brazos largos,",
+        "la fuerza sale de atrás"
+      ],
+      "sin_imagen": true
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "Recoge la cuerda a tu lado"
+      ],
+      "sin_imagen": true
+    }
+  ],
+  "conclusion": [
+    "Tira con el",
+    "*cuerpo*"
+  ],
+  "aplicacion": [
+    "Cadera baja y atrás",
+    "Brazos largos, mano sobre mano",
+    "Recoge la cuerda a un lado"
+  ],
+  "narracion": {
+    "escenas": [
+      "En el arrastre de trineo, deja de tirar solo con los brazos.",
+      "Cadera baja y atrás.",
+      "Brazos largos y echa el cuerpo atrás, mano sobre mano.",
+      "Y la cuerda, siempre a un lado para no pisarla."
+    ],
+    "conclusion": "Tira con el cuerpo.",
+    "aplicacion": "Cadera baja, brazos largos y cuerda a un lado.",
+    "cierre": "Pruébalo."
+  },
+  "foto_final": {
+    "plano": "zancadas-saco-estocolmo-cerrado"
+  },
+  "requiere_metraje": true,
+  "tarjeta_final": {
+    "titulo": "Guárdalo",
+    "lineas": [
+      "hybridracehub.com/blog/que-es-hyrox",
+      "(enlace en la bio)"
+    ]
+  },
+  "musica": "auto",
+  "portada_segundo": 0.8,
+  "caption": "El sled pull de HYROX (50 m) se hace tirando de una cuerda. Si solo usas los brazos, se apagan en la mitad.\n\nCadera baja y atrás, brazos largos y la fuerza sale de echar el peso del cuerpo hacia atrás, mano sobre mano. Retrocede con pasos cortos y deja la cuerda a un lado para no pisarla ni enredarte.\n\n¿Push o pull: cuál te cuesta más?\n\nLas 8 estaciones de HYROX, explicadas: hybridracehub.com/blog/que-es-hyrox (enlace en la bio).",
+  "hashtags": [
+    "#sledpull",
+    "#hyrox",
+    "#tecnicahyrox",
+    "#entrenamientohibrido"
+  ],
+  "url_destino": "/blog/que-es-hyrox",
+  "referencias": [],
+  "qa_ok": false
+}

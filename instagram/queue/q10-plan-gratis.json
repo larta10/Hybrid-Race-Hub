@@ -1,0 +1,102 @@
+{
+  "id": "q10-plan-gratis",
+  "version": 2,
+  "fecha": "2026-12-31",
+  "hora": "19:00",
+  "tipo": "calendario",
+  "pilar": "comunidad",
+  "duracion_objetivo": 25,
+  "gancho": "Tu plan HYROX, *gratis*",
+  "escenas": [
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [],
+      "foto": {
+        "plano": "bici-aire-competicion-cerrado"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "Pon la fecha de tu carrera"
+      ],
+      "foto": {
+        "plano": "trineo-frontal-pabellon-cerrado"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "Semana a semana",
+        "hasta el día de la prueba"
+      ],
+      "foto": {
+        "plano": "sendero-competicion-cerrado"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "Individual o Doubles",
+        "Sin registro"
+      ],
+      "foto": {
+        "plano": "pareja-carrera-pabellon-medio"
+      }
+    }
+  ],
+  "conclusion": [
+    "Una fecha,",
+    "un *plan*"
+  ],
+  "aplicacion": [
+    "Elige tu carrera",
+    "Pon tu nivel y tus días",
+    "Descárgalo en PDF o Excel"
+  ],
+  "narracion": {
+    "escenas": [
+      "¿Tienes carrera y no sabes cómo prepararla?",
+      "Pon la fecha de tu prueba.",
+      "Te damos cada sesión hasta el día de la prueba.",
+      "Para individual o parejas. Y sin registrarte."
+    ],
+    "conclusion": "Una fecha, un plan.",
+    "aplicacion": "Elige tu carrera, tu nivel y tus días, y descárgalo.",
+    "cierre": "Está en la web. Es gratis."
+  },
+  "foto_final": {
+    "plano": "burpees-pabellon-medio"
+  },
+  "tarjeta_final": {
+    "titulo": "Toda la info",
+    "lineas": [
+      "hybridracehub.com/plan-entrenamiento-hyrox",
+      "(enlace en la bio)"
+    ]
+  },
+  "musica": "auto",
+  "portada_segundo": 0.8,
+  "caption": "Hemos hecho un plan de entrenamiento HYROX gratis que se adapta a tu fecha: eliges la carrera (o pones la fecha), tu nivel y los días que puedes entrenar, y te da las semanas que faltan sesión a sesión, con carrera, estaciones, fuerza y la descarga de las dos últimas semanas.\n\nSirve para Individual y Doubles, y se descarga en PDF o Excel. Sin registro.\n\n¿Para qué carrera lo usarías?\n\nHazte el tuyo en hybridracehub.com/plan-entrenamiento-hyrox (enlace en la bio).",
+  "hashtags": [
+    "#hyrox",
+    "#planentrenamiento",
+    "#entrenamientohibrido",
+    "#hyroxespaña"
+  ],
+  "url_destino": "/plan-entrenamiento-hyrox",
+  "referencias": [],
+  "qa_ok": false
+}

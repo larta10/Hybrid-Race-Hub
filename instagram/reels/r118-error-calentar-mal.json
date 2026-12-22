@@ -211,17 +211,7 @@
         "−30 min: trote suave",
         "−20 min: movilidad dinámica",
         "−8 min: dos o tres aceleraciones"
-      ],
-      "tecnica": {
-        "pose": "carrera",
-        "comparar": false,
-        "marcas": [
-          {
-            "tipo": "texto",
-            "texto": "Aceleraciones cortas"
-          }
-        ]
-      }
+      ]
     },
     {
       "duracion": 3,

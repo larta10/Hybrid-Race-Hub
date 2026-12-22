@@ -1,0 +1,112 @@
+{
+  "id": "q14-lesiones-fuerza-estiramientos",
+  "version": 2,
+  "fecha": "2027-01-04",
+  "hora": "19:00",
+  "tipo": "ciencia",
+  "pilar": "entrenamiento",
+  "duracion_objetivo": 25,
+  "gancho": "Estirar no *parece* protegerte",
+  "escenas": [
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [],
+      "foto": {
+        "plano": "sendero-competicion-medio"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [],
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "Lesiones frente a no hacer nada",
+        "subtitulo": "25 ensayos, 26.610 participantes. Más bajo, mejor",
+        "etiqueta": "estudio",
+        "fuente": "Lauersen et al., 2014, Br J Sports Med",
+        "max": 100,
+        "sufijo": " %",
+        "barras": [
+          {
+            "etiqueta": "Estiramientos",
+            "valor": 96
+          },
+          {
+            "etiqueta": "Propiocepción",
+            "valor": 55
+          },
+          {
+            "etiqueta": "Fuerza",
+            "valor": 32,
+            "destacar": true
+          }
+        ]
+      },
+      "foto": {
+        "plano": "saco-hombros-pabellon-cerrado"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "Fuerza: lesiones a menos de un tercio"
+      ],
+      "fuente": "Lauersen et al., 2014, Br J Sports Med",
+      "foto": {
+        "plano": "trineo-frontal-pabellon-abierto"
+      }
+    }
+  ],
+  "conclusion": [
+    "Fuerza",
+    "*protege*"
+  ],
+  "aplicacion": [
+    "Dos días de fuerza por semana",
+    "Equilibrio y apoyos a una pierna",
+    "Estira si te gusta, no por miedo"
+  ],
+  "narracion": {
+    "escenas": [
+      "Estirar no parece proteger de lesiones. La fuerza, sí.",
+      "Un metaanálisis de veinticinco ensayos con más de veintiséis mil personas no vio efecto de los estiramientos.",
+      "Con entrenamiento de fuerza, las lesiones bajaron a menos de un tercio."
+    ],
+    "conclusion": "La fuerza protege.",
+    "aplicacion": "Dos días de fuerza por semana.",
+    "cierre": "Guárdalo."
+  },
+  "foto_final": {
+    "plano": "trineo-frontal-pabellon-cerrado"
+  },
+  "tarjeta_final": {
+    "titulo": "Guárdalo",
+    "lineas": [
+      "hybridracehub.com/plan-entrenamiento-hyrox",
+      "(enlace en la bio)"
+    ]
+  },
+  "musica": "auto",
+  "portada_segundo": 0.8,
+  "caption": "Un metaanálisis de 2014 reunió 25 ensayos aleatorizados con 26.610 participantes y 3.464 lesiones.\n\nLos estiramientos no redujeron las lesiones (riesgo relativo 0,96). El trabajo de propiocepción sí (0,55) y el de fuerza fue el que más (0,32): las lesiones bajaron a menos de un tercio.\n\nLimitaciones: hay pocos estudios de fuerza y son de deportes variados, no de carreras híbridas.\n\n¿Cuántos días de fuerza haces?\n\nPlan de entrenamiento gratis con días de fuerza incluidos: hybridracehub.com/plan-entrenamiento-hyrox (enlace en la bio).\n\nFuente:\nLauersen JB, Bertelsen DM, Andersen LB. (2014). The effectiveness of exercise interventions to prevent sports injuries: a systematic review and meta-analysis of randomised controlled trials. Br J Sports Med, 48(11):871-877. PMID 24100287",
+  "hashtags": [
+    "#prevenciondelesiones",
+    "#entrenamientodefuerza",
+    "#hyrox",
+    "#running"
+  ],
+  "url_destino": "/plan-entrenamiento-hyrox",
+  "referencias": [
+    "Lauersen JB, Bertelsen DM, Andersen LB. (2014). The effectiveness of exercise interventions to prevent sports injuries: a systematic review and meta-analysis of randomised controlled trials. Br J Sports Med, 48(11):871-877. PMID 24100287"
+  ],
+  "qa_ok": false
+}

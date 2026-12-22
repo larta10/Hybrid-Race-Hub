@@ -157,17 +157,7 @@
       "texto": [
         "Con saltos y sprints cortos",
         "No hace falta ser halterófilo"
-      ],
-      "tecnica": {
-        "pose": "carrera",
-        "comparar": false,
-        "marcas": [
-          {
-            "tipo": "angulo",
-            "articulacion": "tronco"
-          }
-        ]
-      }
+      ]
     }
   ],
   "conclusion": [

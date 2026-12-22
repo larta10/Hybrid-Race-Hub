@@ -190,6 +190,13 @@ Reglas que hay que mantener:
 - Novedades del motor usadas por estos guiones: `aplicacion_titulo`, `tarjeta_final {titulo, lineas}` y `pronunciacion` propia del guion (no cambia la huella de los demás reels).
 - x01-colab-buscarpareja (Buscar Pareja Híbrida): publicado el 10/11/2026, https://www.instagram.com/reel/DfklcKpjfEz/ · invitación de colaboración a @buscarparejahibrida pendiente de aceptar.
 
+## Reels v2: solo fotografía y vídeo real (22 de diciembre de 2026)
+
+Desde q02, la cola usa fotografía real de competición con movimiento de cámara (`instagram/clips/biblioteca.json`),
+congelado con línea fina para la técnica, 20-30 s y control de calidad visual (nota ≥ 8, `scripts/instagram/qa-visual.mjs`).
+Se retiraron el monigote, las poses y el generador de ilustraciones: lo que sigue sobre el monigote es histórico.
+Reglas en `instagram/style-guide.md`; informe en `scripts/informes/instagram-v2-2026-12-22.md`.
+
 ## Reels con aspecto profesional (10 de noviembre de 2026)
 
 Detalle técnico en `video/README.md` (variedad, monigote, ritmo y sonido) e `instagram/reels/VOCES.md` (casting).

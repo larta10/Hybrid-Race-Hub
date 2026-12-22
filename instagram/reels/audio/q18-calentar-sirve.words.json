@@ -1,0 +1,550 @@
+{
+ "hash": "560385d3653c2bdd",
+ "voz": "edge-es-ES-AlvaroNeural",
+ "duracion": 26.414,
+ "segmentos": [
+  {
+   "tipo": "gancho",
+   "i": 0,
+   "desde": 0.0,
+   "voz_desde": 0.0,
+   "voz_hasta": 3.336,
+   "hasta": 3.586,
+   "transcripcion": "Calentar sirve de algo o es perder el tiempo"
+  },
+  {
+   "tipo": "grafica",
+   "i": 1,
+   "desde": 3.586,
+   "voz_desde": 3.586,
+   "voz_hasta": 11.962,
+   "hasta": 12.212,
+   "transcripcion": "Una revisión de treinta y dos estudios vio que calentar mejoró el rendimiento en el setenta y nueve por ciento de los criterios medidos"
+  },
+  {
+   "tipo": "texto",
+   "i": 2,
+   "desde": 12.212,
+   "voz_desde": 12.212,
+   "voz_hasta": 16.388,
+   "hasta": 16.638,
+   "transcripcion": "Trote suave algo de movilidad y unos cambios de ritmo"
+  },
+  {
+   "tipo": "conclusion",
+   "desde": 16.638,
+   "voz_desde": 16.638,
+   "voz_hasta": 19.182,
+   "hasta": 19.432,
+   "transcripcion": "Diez minutos que cuentan"
+  },
+  {
+   "tipo": "aplicacion",
+   "desde": 19.432,
+   "voz_desde": 19.432,
+   "voz_hasta": 22.792,
+   "hasta": 23.042,
+   "transcripcion": "Acaba unos minutos antes de tu salida"
+  },
+  {
+   "tipo": "cierre",
+   "desde": 23.042,
+   "voz_desde": 23.042,
+   "voz_hasta": 24.914,
+   "hasta": 26.414,
+   "transcripcion": "Guárdalo"
+  }
+ ],
+ "frases": [
+  {
+   "seg": 0,
+   "desde": 0.0,
+   "hasta": 3.336,
+   "texto": "¿Calentar sirve de algo o es perder el tiempo?"
+  },
+  {
+   "seg": 1,
+   "desde": 3.586,
+   "hasta": 11.962,
+   "texto": "Una revisión de treinta y dos estudios vio que calentar mejoró el rendimiento en el setenta y nueve por ciento de los criterios medidos."
+  },
+  {
+   "seg": 2,
+   "desde": 12.212,
+   "hasta": 16.388,
+   "texto": "Trote suave, algo de movilidad y unos cambios de ritmo."
+  },
+  {
+   "seg": 3,
+   "desde": 16.638,
+   "hasta": 19.182,
+   "texto": "Diez minutos que cuentan."
+  },
+  {
+   "seg": 4,
+   "desde": 19.432,
+   "hasta": 22.792,
+   "texto": "Acaba unos minutos antes de tu salida."
+  },
+  {
+   "seg": 5,
+   "desde": 23.042,
+   "hasta": 24.914,
+   "texto": "Guárdalo."
+  }
+ ],
+ "control": {
+  "frases_ok": 6,
+  "frases": 6,
+  "desfase_medio_ms": 0,
+  "detalle": [
+   {
+    "frase": 0,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 9,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 1,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 1,
+    "emparejadas": 24,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 2,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 10,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 3,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 4,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 4,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 7,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 5,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 1,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   }
+  ]
+ },
+ "palabras": [
+  {
+   "w": "¿Calentar",
+   "desde": 0.1,
+   "hasta": 0.637,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "sirve",
+   "desde": 0.65,
+   "hasta": 0.925,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "de",
+   "desde": 0.938,
+   "hasta": 1.062,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "algo",
+   "desde": 1.075,
+   "hasta": 1.35,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "o",
+   "desde": 1.363,
+   "hasta": 1.45,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "es",
+   "desde": 1.462,
+   "hasta": 1.575,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "perder",
+   "desde": 1.587,
+   "hasta": 1.862,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "el",
+   "desde": 1.875,
+   "hasta": 1.962,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "tiempo?",
+   "desde": 1.975,
+   "hasta": 3.175,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "Una",
+   "desde": 3.687,
+   "hasta": 3.964,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "revisión",
+   "desde": 3.977,
+   "hasta": 4.45,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "de",
+   "desde": 4.464,
+   "hasta": 4.582,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "treinta",
+   "desde": 4.595,
+   "hasta": 4.898,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "y",
+   "desde": 4.911,
+   "hasta": 4.971,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "dos",
+   "desde": 4.971,
+   "hasta": 5.161,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "estudios",
+   "desde": 5.174,
+   "hasta": 5.727,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "vio",
+   "desde": 5.74,
+   "hasta": 5.924,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "que",
+   "desde": 5.937,
+   "hasta": 6.043,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "calentar",
+   "desde": 6.056,
+   "hasta": 6.503,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "mejoró",
+   "desde": 6.516,
+   "hasta": 6.924,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "el",
+   "desde": 6.937,
+   "hasta": 7.043,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "rendimiento",
+   "desde": 7.056,
+   "hasta": 7.608,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "en",
+   "desde": 7.622,
+   "hasta": 7.7,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "el",
+   "desde": 7.714,
+   "hasta": 7.819,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "setenta",
+   "desde": 7.832,
+   "hasta": 8.214,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "y",
+   "desde": 8.227,
+   "hasta": 8.287,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "nueve",
+   "desde": 8.287,
+   "hasta": 8.543,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "por",
+   "desde": 8.556,
+   "hasta": 8.74,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "ciento",
+   "desde": 8.753,
+   "hasta": 9.082,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "de",
+   "desde": 9.095,
+   "hasta": 9.411,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "los",
+   "desde": 9.585,
+   "hasta": 9.874,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "criterios",
+   "desde": 9.887,
+   "hasta": 10.361,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "medidos.",
+   "desde": 10.374,
+   "hasta": 11.574,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "Trote",
+   "desde": 12.312,
+   "hasta": 12.686,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "suave,",
+   "desde": 12.699,
+   "hasta": 13.098,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "algo",
+   "desde": 13.33,
+   "hasta": 13.549,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "de",
+   "desde": 13.562,
+   "hasta": 13.639,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "movilidad",
+   "desde": 13.652,
+   "hasta": 14.193,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "y",
+   "desde": 14.206,
+   "hasta": 14.266,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "unos",
+   "desde": 14.271,
+   "hasta": 14.503,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "cambios",
+   "desde": 14.516,
+   "hasta": 14.864,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "de",
+   "desde": 14.876,
+   "hasta": 14.954,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "ritmo.",
+   "desde": 14.967,
+   "hasta": 16.167,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "Diez",
+   "desde": 16.738,
+   "hasta": 17.133,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "minutos",
+   "desde": 17.146,
+   "hasta": 17.567,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "que",
+   "desde": 17.58,
+   "hasta": 17.682,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "cuentan.",
+   "desde": 17.695,
+   "hasta": 18.895,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "Acaba",
+   "desde": 19.533,
+   "hasta": 19.963,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "unos",
+   "desde": 19.976,
+   "hasta": 20.223,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "minutos",
+   "desde": 20.236,
+   "hasta": 20.679,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "antes",
+   "desde": 20.692,
+   "hasta": 21.017,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "de",
+   "desde": 21.03,
+   "hasta": 21.122,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "tu",
+   "desde": 21.135,
+   "hasta": 21.239,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "salida.",
+   "desde": 21.252,
+   "hasta": 22.452,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "Guárdalo.",
+   "desde": 23.142,
+   "hasta": 24.342,
+   "seg": 5,
+   "frase": 5
+  }
+ ]
+}

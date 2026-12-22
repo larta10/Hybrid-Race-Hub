@@ -110,27 +110,13 @@ jobs:
           ids=$(grep -l '"narracion"' instagram/reels/r[0-9]*.json instagram/queue/q[0-9]*.json 2>/dev/null | xargs -n1 basename | sed 's/\.json$//')
           [ -n "$ids" ] && python video/scripts/narrar.py $ids
 
-      # Ilustraciones de escena (instagram/style-guide.md). Están en caché en el repo; solo genera las que falten.
-      - name: Ilustraciones que falten
-        continue-on-error: true
-        timeout-minutes: 30
-        env:
-          HF_TOKEN: ${{ secrets.HF_TOKEN }}
-          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
-          POLLINATIONS_TOKEN: ${{ secrets.POLLINATIONS_TOKEN }}
-        run: node video/scripts/ilustraciones.mjs --biblioteca
-
-      # Las ilustraciones nuevas se guardan en el repo (caché permanente: no se regeneran nunca)
-      - name: Guardar ilustraciones nuevas
-        continue-on-error: true
-        run: |
-          git add instagram/assets/ilustraciones
-          if ! git diff --cached --quiet; then
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git commit -m "chore(instagram): ilustraciones nuevas de la biblioteca"
-            git push
-          fi
+      # Planos de fotografía real (instagram/clips/biblioteca.json): el render los baja de nuestro bucket de Supabase.
+      # Nada de ilustraciones ni personas generadas (instagram/style-guide.md).
+      - name: Caché de planos reales
+        uses: actions/cache@v4
+        with:
+          path: video/cache/biblioteca
+          key: biblioteca-${{ hashFiles('instagram/clips/biblioteca.json') }}
 
       # Solo en pruebas: comprueba que la voz configurada genera audio en Linux (por si un día hay que regenerar)
       - name: Prueba de la voz

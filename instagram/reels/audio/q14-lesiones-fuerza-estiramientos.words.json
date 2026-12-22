@@ -1,0 +1,517 @@
+{
+ "hash": "1322bf5c2e85e550",
+ "voz": "edge-es-ES-AlvaroNeural",
+ "duracion": 27.76,
+ "segmentos": [
+  {
+   "tipo": "gancho",
+   "i": 0,
+   "desde": 0.0,
+   "voz_desde": 0.0,
+   "voz_hasta": 5.776,
+   "hasta": 6.026,
+   "transcripcion": "Estirar no parece proteger de lesiones La fuerza sí"
+  },
+  {
+   "tipo": "grafica",
+   "i": 1,
+   "desde": 6.026,
+   "voz_desde": 6.026,
+   "voz_hasta": 12.962,
+   "hasta": 13.212,
+   "transcripcion": "Un metaanálisis de veinticinco ensayos con más de veintiséis mil personas no vio efecto de los estiramientos"
+  },
+  {
+   "tipo": "texto",
+   "i": 2,
+   "desde": 13.212,
+   "voz_desde": 13.212,
+   "voz_hasta": 18.156,
+   "hasta": 18.406,
+   "transcripcion": "Con entrenamiento de fuerza las lesiones bajaron a menos de un tercio"
+  },
+  {
+   "tipo": "conclusion",
+   "desde": 18.406,
+   "voz_desde": 18.406,
+   "voz_hasta": 20.638,
+   "hasta": 20.888,
+   "transcripcion": "La fuerza protege"
+  },
+  {
+   "tipo": "aplicacion",
+   "desde": 20.888,
+   "voz_desde": 20.888,
+   "voz_hasta": 23.696,
+   "hasta": 24.388,
+   "transcripcion": "Dos días de fuerza por semana"
+  },
+  {
+   "tipo": "cierre",
+   "desde": 24.388,
+   "voz_desde": 24.388,
+   "voz_hasta": 26.26,
+   "hasta": 27.76,
+   "transcripcion": "Guárdalo"
+  }
+ ],
+ "frases": [
+  {
+   "seg": 0,
+   "desde": 0.0,
+   "hasta": 3.264,
+   "texto": "Estirar no parece proteger de lesiones."
+  },
+  {
+   "seg": 0,
+   "desde": 3.544,
+   "hasta": 5.776,
+   "texto": "La fuerza, sí."
+  },
+  {
+   "seg": 1,
+   "desde": 6.026,
+   "hasta": 12.962,
+   "texto": "Un metaanálisis de veinticinco ensayos con más de veintiséis mil personas no vio efecto de los estiramientos."
+  },
+  {
+   "seg": 2,
+   "desde": 13.212,
+   "hasta": 18.156,
+   "texto": "Con entrenamiento de fuerza, las lesiones bajaron a menos de un tercio."
+  },
+  {
+   "seg": 3,
+   "desde": 18.406,
+   "hasta": 20.638,
+   "texto": "La fuerza protege."
+  },
+  {
+   "seg": 4,
+   "desde": 20.888,
+   "hasta": 23.696,
+   "texto": "Dos días de fuerza por semana."
+  },
+  {
+   "seg": 5,
+   "desde": 24.388,
+   "hasta": 26.26,
+   "texto": "Guárdalo."
+  }
+ ],
+ "control": {
+  "frases_ok": 7,
+  "frases": 7,
+  "desfase_medio_ms": 0,
+  "detalle": [
+   {
+    "frase": 0,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 6,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 1,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 3,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 2,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 17,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 3,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 1,
+    "emparejadas": 12,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 4,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 3,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 5,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 6,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 6,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 1,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   }
+  ]
+ },
+ "palabras": [
+  {
+   "w": "Estirar",
+   "desde": 0.1,
+   "hasta": 0.612,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "no",
+   "desde": 0.625,
+   "hasta": 0.75,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "parece",
+   "desde": 0.762,
+   "hasta": 1.112,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "proteger",
+   "desde": 1.125,
+   "hasta": 1.562,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "de",
+   "desde": 1.575,
+   "hasta": 1.65,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "lesiones.",
+   "desde": 1.663,
+   "hasta": 2.862,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "La",
+   "desde": 3.644,
+   "hasta": 3.869,
+   "seg": 0,
+   "frase": 1
+  },
+  {
+   "w": "fuerza,",
+   "desde": 3.881,
+   "hasta": 4.319,
+   "seg": 0,
+   "frase": 1
+  },
+  {
+   "w": "sí.",
+   "desde": 4.556,
+   "hasta": 5.756,
+   "seg": 0,
+   "frase": 1
+  },
+  {
+   "w": "Un",
+   "desde": 6.127,
+   "hasta": 6.364,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "metaanálisis",
+   "desde": 6.377,
+   "hasta": 7.114,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "de",
+   "desde": 7.127,
+   "hasta": 7.206,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "veinticinco",
+   "desde": 7.219,
+   "hasta": 7.825,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "ensayos",
+   "desde": 7.838,
+   "hasta": 8.325,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "con",
+   "desde": 8.338,
+   "hasta": 8.509,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "más",
+   "desde": 8.522,
+   "hasta": 8.706,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "de",
+   "desde": 8.719,
+   "hasta": 8.798,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "veintiséis",
+   "desde": 8.812,
+   "hasta": 9.338,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "mil",
+   "desde": 9.351,
+   "hasta": 9.562,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "personas",
+   "desde": 9.575,
+   "hasta": 10.114,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "no",
+   "desde": 10.127,
+   "hasta": 10.272,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "vio",
+   "desde": 10.285,
+   "hasta": 10.456,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "efecto",
+   "desde": 10.469,
+   "hasta": 10.838,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "de",
+   "desde": 10.851,
+   "hasta": 10.93,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "los",
+   "desde": 10.943,
+   "hasta": 11.101,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "estiramientos.",
+   "desde": 11.114,
+   "hasta": 12.314,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "Con",
+   "desde": 13.312,
+   "hasta": 13.557,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "entrenamiento",
+   "desde": 13.57,
+   "hasta": 14.175,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "de",
+   "desde": 14.188,
+   "hasta": 14.317,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "fuerza,",
+   "desde": 14.33,
+   "hasta": 14.742,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "las",
+   "desde": 15.0,
+   "hasta": 15.142,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "lesiones",
+   "desde": 15.155,
+   "hasta": 15.606,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "bajaron",
+   "desde": 15.619,
+   "hasta": 16.044,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "a",
+   "desde": 16.057,
+   "hasta": 16.117,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "menos",
+   "desde": 16.117,
+   "hasta": 16.418,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "de",
+   "desde": 16.431,
+   "hasta": 16.508,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "un",
+   "desde": 16.521,
+   "hasta": 16.65,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "tercio.",
+   "desde": 16.663,
+   "hasta": 17.863,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "La",
+   "desde": 18.506,
+   "hasta": 18.749,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "fuerza",
+   "desde": 18.762,
+   "hasta": 19.106,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "protege.",
+   "desde": 19.119,
+   "hasta": 20.319,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "Dos",
+   "desde": 20.989,
+   "hasta": 21.302,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "días",
+   "desde": 21.315,
+   "hasta": 21.549,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "de",
+   "desde": 21.562,
+   "hasta": 21.666,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "fuerza",
+   "desde": 21.679,
+   "hasta": 22.005,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "por",
+   "desde": 22.018,
+   "hasta": 22.174,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "semana.",
+   "desde": 22.187,
+   "hasta": 23.387,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "Guárdalo.",
+   "desde": 24.488,
+   "hasta": 25.688,
+   "seg": 5,
+   "frase": 6
+  }
+ ]
+}

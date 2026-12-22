@@ -1,0 +1,591 @@
+{
+ "hash": "ec4aca9cc9bd25a3",
+ "voz": "edge-es-ES-AlvaroNeural",
+ "duracion": 29.848,
+ "segmentos": [
+  {
+   "tipo": "gancho",
+   "i": 0,
+   "desde": 0.0,
+   "voz_desde": 0.0,
+   "voz_hasta": 6.064,
+   "hasta": 6.314,
+   "transcripcion": "El Ski Erg es la primera estación de Jáirocs Y no es de brazos"
+  },
+  {
+   "tipo": "texto",
+   "i": 1,
+   "desde": 6.314,
+   "voz_desde": 6.314,
+   "voz_hasta": 9.818,
+   "hasta": 10.068,
+   "transcripcion": "Empiezas arriba con los brazos largos"
+  },
+  {
+   "tipo": "texto",
+   "i": 2,
+   "desde": 10.068,
+   "voz_desde": 10.068,
+   "voz_hasta": 14.676,
+   "hasta": 14.926,
+   "transcripcion": "El tirón sale de doblar la cadera y dejar caer el peso del cuerpo"
+  },
+  {
+   "tipo": "texto",
+   "i": 3,
+   "desde": 14.926,
+   "voz_desde": 14.926,
+   "voz_hasta": 18.886,
+   "hasta": 19.136,
+   "transcripcion": "Rodillas algo flexionadas sin hacer sentadilla"
+  },
+  {
+   "tipo": "conclusion",
+   "desde": 19.136,
+   "voz_desde": 19.136,
+   "voz_hasta": 21.272,
+   "hasta": 21.522,
+   "transcripcion": "Cae con el cuerpo"
+  },
+  {
+   "tipo": "aplicacion",
+   "desde": 21.522,
+   "voz_desde": 21.522,
+   "voz_hasta": 26.226,
+   "hasta": 26.476,
+   "transcripcion": "Brazos largos cadera al tirar y un ritmo que puedas sostener"
+  },
+  {
+   "tipo": "cierre",
+   "desde": 26.476,
+   "voz_desde": 26.476,
+   "voz_hasta": 28.348,
+   "hasta": 29.848,
+   "transcripcion": "Pruébalo"
+  }
+ ],
+ "frases": [
+  {
+   "seg": 0,
+   "desde": 0.0,
+   "hasta": 3.576,
+   "texto": "El SkiErg es la primera estación de HYROX."
+  },
+  {
+   "seg": 0,
+   "desde": 3.856,
+   "hasta": 6.064,
+   "texto": "Y no es de brazos."
+  },
+  {
+   "seg": 1,
+   "desde": 6.314,
+   "hasta": 9.818,
+   "texto": "Empiezas arriba, con los brazos largos."
+  },
+  {
+   "seg": 2,
+   "desde": 10.068,
+   "hasta": 14.676,
+   "texto": "El tirón sale de doblar la cadera y dejar caer el peso del cuerpo."
+  },
+  {
+   "seg": 3,
+   "desde": 14.926,
+   "hasta": 18.886,
+   "texto": "Rodillas algo flexionadas, sin hacer sentadilla."
+  },
+  {
+   "seg": 4,
+   "desde": 19.136,
+   "hasta": 21.272,
+   "texto": "Cae con el cuerpo."
+  },
+  {
+   "seg": 5,
+   "desde": 21.522,
+   "hasta": 26.226,
+   "texto": "Brazos largos, cadera al tirar y un ritmo que puedas sostener."
+  },
+  {
+   "seg": 6,
+   "desde": 26.476,
+   "hasta": 28.348,
+   "texto": "Pruébalo."
+  }
+ ],
+ "control": {
+  "frases_ok": 8,
+  "frases": 8,
+  "desfase_medio_ms": 0,
+  "detalle": [
+   {
+    "frase": 0,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 6,
+    "ok": true,
+    "coincidencia": 0.625,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 1,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 5,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 2,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 6,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 3,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 14,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 4,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 6,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 5,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 4,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 6,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 11,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 7,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 1,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   }
+  ]
+ },
+ "palabras": [
+  {
+   "w": "El",
+   "desde": 0.1,
+   "hasta": 0.312,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "SkiErg",
+   "desde": 0.325,
+   "hasta": 0.863,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "es",
+   "desde": 0.875,
+   "hasta": 0.975,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "la",
+   "desde": 0.988,
+   "hasta": 1.075,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "primera",
+   "desde": 1.087,
+   "hasta": 1.425,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "estación",
+   "desde": 1.438,
+   "hasta": 1.837,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "de",
+   "desde": 1.85,
+   "hasta": 1.938,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "HYROX.",
+   "desde": 1.95,
+   "hasta": 3.15,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "Y",
+   "desde": 3.956,
+   "hasta": 4.131,
+   "seg": 0,
+   "frase": 1
+  },
+  {
+   "w": "no",
+   "desde": 4.143,
+   "hasta": 4.343,
+   "seg": 0,
+   "frase": 1
+  },
+  {
+   "w": "es",
+   "desde": 4.356,
+   "hasta": 4.456,
+   "seg": 0,
+   "frase": 1
+  },
+  {
+   "w": "de",
+   "desde": 4.468,
+   "hasta": 4.543,
+   "seg": 0,
+   "frase": 1
+  },
+  {
+   "w": "brazos.",
+   "desde": 4.556,
+   "hasta": 5.756,
+   "seg": 0,
+   "frase": 1
+  },
+  {
+   "w": "Empiezas",
+   "desde": 6.414,
+   "hasta": 7.033,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "arriba,",
+   "desde": 7.045,
+   "hasta": 7.458,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "con",
+   "desde": 7.638,
+   "hasta": 7.78,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "los",
+   "desde": 7.793,
+   "hasta": 7.935,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "brazos",
+   "desde": 7.947,
+   "hasta": 8.308,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "largos.",
+   "desde": 8.321,
+   "hasta": 9.521,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "El",
+   "desde": 10.169,
+   "hasta": 10.414,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "tirón",
+   "desde": 10.426,
+   "hasta": 10.736,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "sale",
+   "desde": 10.749,
+   "hasta": 10.993,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "de",
+   "desde": 11.006,
+   "hasta": 11.109,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "doblar",
+   "desde": 11.122,
+   "hasta": 11.457,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "la",
+   "desde": 11.47,
+   "hasta": 11.561,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "cadera",
+   "desde": 11.573,
+   "hasta": 11.986,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "y",
+   "desde": 11.999,
+   "hasta": 12.059,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "dejar",
+   "desde": 12.063,
+   "hasta": 12.398,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "caer",
+   "desde": 12.411,
+   "hasta": 12.669,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "el",
+   "desde": 12.682,
+   "hasta": 12.798,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "peso",
+   "desde": 12.811,
+   "hasta": 13.055,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "del",
+   "desde": 13.068,
+   "hasta": 13.21,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "cuerpo.",
+   "desde": 13.223,
+   "hasta": 14.423,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "Rodillas",
+   "desde": 15.027,
+   "hasta": 15.645,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "algo",
+   "desde": 15.658,
+   "hasta": 15.851,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "flexionadas,",
+   "desde": 15.864,
+   "hasta": 16.586,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "sin",
+   "desde": 16.728,
+   "hasta": 16.947,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "hacer",
+   "desde": 16.96,
+   "hasta": 17.23,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "sentadilla.",
+   "desde": 17.243,
+   "hasta": 18.443,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "Cae",
+   "desde": 19.236,
+   "hasta": 19.53,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "con",
+   "desde": 19.543,
+   "hasta": 19.708,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "el",
+   "desde": 19.721,
+   "hasta": 19.81,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "cuerpo.",
+   "desde": 19.823,
+   "hasta": 21.023,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "Brazos",
+   "desde": 21.622,
+   "hasta": 22.13,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "largos,",
+   "desde": 22.143,
+   "hasta": 22.638,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "cadera",
+   "desde": 22.859,
+   "hasta": 23.211,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "al",
+   "desde": 23.224,
+   "hasta": 23.328,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "tirar",
+   "desde": 23.341,
+   "hasta": 23.679,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "y",
+   "desde": 23.692,
+   "hasta": 23.752,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "un",
+   "desde": 23.757,
+   "hasta": 23.875,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "ritmo",
+   "desde": 23.888,
+   "hasta": 24.213,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "que",
+   "desde": 24.226,
+   "hasta": 24.369,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "puedas",
+   "desde": 24.382,
+   "hasta": 24.682,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "sostener.",
+   "desde": 24.695,
+   "hasta": 25.895,
+   "seg": 5,
+   "frase": 6
+  },
+  {
+   "w": "Pruébalo.",
+   "desde": 26.576,
+   "hasta": 27.776,
+   "seg": 6,
+   "frase": 7
+  }
+ ]
+}

@@ -48,11 +48,15 @@ for (const r of reels) {
 for (const a of avisos) console.log(`  aviso ${a}`);
 
 // Cola diaria (instagram/queue)
-const { loadQueue, validarReelCola } = await import("./lib/cola.mjs");
+const { loadQueue, validarReelCola, planosDe } = await import("./lib/cola.mjs");
 const cola = loadQueue();
 const fechas = new Set();
-for (const r of cola) {
+for (const [k, r] of cola.entries()) {
   const errs = validarReelCola(r);
+  // Ningún plano se repite en días seguidos
+  const ayer = new Set(k ? planosDe(cola[k - 1]) : []);
+  const rep = planosDe(r).filter((p) => ayer.has(p));
+  if (rep.length) errs.push(`${r.id}: repite del día anterior ${[...new Set(rep)].join(", ")}`);
   if (fechas.has(r.fecha)) errs.push(`${r.id}: fecha repetida (${r.fecha})`);
   fechas.add(r.fecha);
   if (errs.length) {

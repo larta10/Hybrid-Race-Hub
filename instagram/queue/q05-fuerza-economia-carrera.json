@@ -1,0 +1,97 @@
+{
+  "id": "q05-fuerza-economia-carrera",
+  "version": 2,
+  "fecha": "2026-12-26",
+  "hora": "19:00",
+  "tipo": "ciencia",
+  "pilar": "entrenamiento",
+  "duracion_objetivo": 25,
+  "gancho": "La fuerza te hace correr *mejor*",
+  "escenas": [
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [],
+      "foto": {
+        "plano": "zancadas-saco-estocolmo-medio"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [],
+      "grafica": {
+        "tipo": "contador",
+        "titulo": "Mejora de la economía de carrera",
+        "subtitulo": "Revisión de 24 estudios con corredores de medio fondo y fondo",
+        "etiqueta": "estudio",
+        "fuente": "Blagrove et al., 2018, Sports Med",
+        "texto_cifra": "2-8 %",
+        "texto": "Gastas menos energía para ir al mismo ritmo."
+      },
+      "foto": {
+        "plano": "zancadas-saco-estocolmo-cerrado"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "Dos o tres sesiones por semana"
+      ],
+      "fuente": "Blagrove et al., 2018, Sports Med",
+      "foto": {
+        "plano": "zancadas-saco-competicion-medio"
+      }
+    }
+  ],
+  "conclusion": [
+    "Fuerza y carrera",
+    "*suman*"
+  ],
+  "aplicacion": [
+    "Dos o tres días de fuerza",
+    "Pesado, explosivo y saltos",
+    "Lejos de tus series clave"
+  ],
+  "narracion": {
+    "escenas": [
+      "Hacer fuerza no te hace más lento.",
+      "En una revisión de veinticuatro estudios con corredores, añadir fuerza mejoró la economía de carrera entre un dos y un ocho por ciento.",
+      "Con dos o tres sesiones por semana."
+    ],
+    "conclusion": "Fuerza y carrera suman.",
+    "aplicacion": "Dos o tres días de fuerza, lejos de tus series.",
+    "cierre": "Guárdalo."
+  },
+  "foto_final": {
+    "plano": "zancadas-saco-competicion-cerrado"
+  },
+  "tarjeta_final": {
+    "titulo": "Guárdalo",
+    "lineas": [
+      "hybridracehub.com/plan-entrenamiento-hyrox",
+      "(enlace en la bio)"
+    ]
+  },
+  "musica": "auto",
+  "portada_segundo": 0.8,
+  "caption": "Hacer fuerza no te quita velocidad. Una revisión sistemática de 2018 reunió 24 estudios con corredores de medio fondo y fondo que añadieron fuerza a su entrenamiento durante al menos 4 semanas.\n\nLa economía de carrera (la energía que gastas a un ritmo dado) mejoró entre un 2 y un 8 % frente a quienes solo corrían, y el tiempo en pruebas de 1,5 a 10 km también tendió a mejorar. El peso y la composición corporal no empeoraron.\n\nLimitaciones: no en todos los estudios mejoró y ninguno es en pruebas híbridas.\n\n¿Cuántos días de fuerza metes?\n\nPlan gratis que reparte carrera, fuerza y estaciones: hybridracehub.com/plan-entrenamiento-hyrox (enlace en la bio).\n\nFuente:\nBlagrove RC, Howatson G, Hayes PR. (2018). Effects of strength training on the physiological determinants of middle- and long-distance running performance. Sports Medicine, 48(5):1117-1149. PMID 29249083",
+  "hashtags": [
+    "#entrenamientodefuerza",
+    "#running",
+    "#hyrox",
+    "#entrenamientohibrido"
+  ],
+  "url_destino": "/plan-entrenamiento-hyrox",
+  "referencias": [
+    "Blagrove RC, Howatson G, Hayes PR. (2018). Effects of strength training on the physiological determinants of middle- and long-distance running performance. Sports Medicine, 48(5):1117-1149. PMID 29249083"
+  ],
+  "qa_ok": false
+}

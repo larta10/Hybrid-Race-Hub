@@ -1,0 +1,529 @@
+{
+ "hash": "9bd29728329c32c4",
+ "voz": "edge-es-ES-AlvaroNeural",
+ "duracion": 26.342,
+ "segmentos": [
+  {
+   "tipo": "gancho",
+   "i": 0,
+   "desde": 0.0,
+   "voz_desde": 0.0,
+   "voz_hasta": 3.144,
+   "hasta": 3.394,
+   "transcripcion": "Dormir más podría hacerte más rápido"
+  },
+  {
+   "tipo": "grafica",
+   "i": 1,
+   "desde": 3.394,
+   "voz_desde": 3.394,
+   "voz_hasta": 11.338,
+   "hasta": 11.588,
+   "transcripcion": "En un estudio sin grupo control once jugadores durmieron casi dos horas más cada noche y su sprint bajó siete décimas"
+  },
+  {
+   "tipo": "texto",
+   "i": 2,
+   "desde": 11.588,
+   "voz_desde": 11.588,
+   "voz_hasta": 16.076,
+   "hasta": 16.326,
+   "transcripcion": "Lo más práctico horario fijo y el móvil fuera de la cama"
+  },
+  {
+   "tipo": "conclusion",
+   "desde": 16.326,
+   "voz_desde": 16.326,
+   "voz_hasta": 18.966,
+   "hasta": 19.216,
+   "transcripcion": "Dormir también es entrenar"
+  },
+  {
+   "tipo": "aplicacion",
+   "desde": 19.216,
+   "voz_desde": 19.216,
+   "voz_hasta": 22.72,
+   "hasta": 22.97,
+   "transcripcion": "Siete u ocho horas a la misma hora"
+  },
+  {
+   "tipo": "cierre",
+   "desde": 22.97,
+   "voz_desde": 22.97,
+   "voz_hasta": 24.842,
+   "hasta": 26.342,
+   "transcripcion": "Guárdalo"
+  }
+ ],
+ "frases": [
+  {
+   "seg": 0,
+   "desde": 0.0,
+   "hasta": 3.144,
+   "texto": "Dormir más podría hacerte más rápido."
+  },
+  {
+   "seg": 1,
+   "desde": 3.394,
+   "hasta": 11.338,
+   "texto": "En un estudio sin grupo control, once jugadores durmieron casi dos horas más cada noche y su sprint bajó siete décimas."
+  },
+  {
+   "seg": 2,
+   "desde": 11.588,
+   "hasta": 16.076,
+   "texto": "Lo más práctico: horario fijo y el móvil fuera de la cama."
+  },
+  {
+   "seg": 3,
+   "desde": 16.326,
+   "hasta": 18.966,
+   "texto": "Dormir también es entrenar."
+  },
+  {
+   "seg": 4,
+   "desde": 19.216,
+   "hasta": 22.72,
+   "texto": "Siete u ocho horas, a la misma hora."
+  },
+  {
+   "seg": 5,
+   "desde": 22.97,
+   "hasta": 24.842,
+   "texto": "Guárdalo."
+  }
+ ],
+ "control": {
+  "frases_ok": 6,
+  "frases": 6,
+  "desfase_medio_ms": 0,
+  "detalle": [
+   {
+    "frase": 0,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 6,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 1,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 21,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 2,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 12,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 3,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 4,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 4,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 3,
+    "emparejadas": 8,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 5,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 1,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   }
+  ]
+ },
+ "palabras": [
+  {
+   "w": "Dormir",
+   "desde": 0.1,
+   "hasta": 0.55,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "más",
+   "desde": 0.562,
+   "hasta": 0.762,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "podría",
+   "desde": 0.775,
+   "hasta": 1.113,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "hacerte",
+   "desde": 1.125,
+   "hasta": 1.475,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "más",
+   "desde": 1.488,
+   "hasta": 1.675,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "rápido.",
+   "desde": 1.688,
+   "hasta": 2.888,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "En",
+   "desde": 3.494,
+   "hasta": 3.744,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "un",
+   "desde": 3.757,
+   "hasta": 3.849,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "estudio",
+   "desde": 3.862,
+   "hasta": 4.27,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "sin",
+   "desde": 4.283,
+   "hasta": 4.481,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "grupo",
+   "desde": 4.494,
+   "hasta": 4.757,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "control,",
+   "desde": 4.77,
+   "hasta": 5.283,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "once",
+   "desde": 5.564,
+   "hasta": 5.932,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "jugadores",
+   "desde": 5.945,
+   "hasta": 6.472,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "durmieron",
+   "desde": 6.485,
+   "hasta": 6.906,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "casi",
+   "desde": 6.919,
+   "hasta": 7.208,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "dos",
+   "desde": 7.222,
+   "hasta": 7.458,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "horas",
+   "desde": 7.472,
+   "hasta": 7.722,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "más",
+   "desde": 7.735,
+   "hasta": 7.945,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "cada",
+   "desde": 7.958,
+   "hasta": 8.143,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "noche",
+   "desde": 8.156,
+   "hasta": 8.511,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "y",
+   "desde": 8.524,
+   "hasta": 8.603,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "su",
+   "desde": 8.616,
+   "hasta": 8.735,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "sprint",
+   "desde": 8.748,
+   "hasta": 9.103,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "bajó",
+   "desde": 9.116,
+   "hasta": 9.432,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "siete",
+   "desde": 9.445,
+   "hasta": 9.722,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "décimas.",
+   "desde": 9.735,
+   "hasta": 10.935,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "Lo",
+   "desde": 11.688,
+   "hasta": 11.959,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "más",
+   "desde": 11.972,
+   "hasta": 12.178,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "práctico:",
+   "desde": 12.191,
+   "hasta": 12.732,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "horario",
+   "desde": 12.951,
+   "hasta": 13.286,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "fijo",
+   "desde": 13.299,
+   "hasta": 13.647,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "y",
+   "desde": 13.66,
+   "hasta": 13.72,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "el",
+   "desde": 13.724,
+   "hasta": 13.827,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "móvil",
+   "desde": 13.84,
+   "hasta": 14.175,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "fuera",
+   "desde": 14.188,
+   "hasta": 14.433,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "de",
+   "desde": 14.446,
+   "hasta": 14.523,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "la",
+   "desde": 14.536,
+   "hasta": 14.626,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "cama.",
+   "desde": 14.639,
+   "hasta": 15.839,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "Dormir",
+   "desde": 16.427,
+   "hasta": 16.924,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "también",
+   "desde": 16.937,
+   "hasta": 17.294,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "es",
+   "desde": 17.307,
+   "hasta": 17.434,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "entrenar.",
+   "desde": 17.447,
+   "hasta": 18.647,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "Siete",
+   "desde": 19.316,
+   "hasta": 19.798,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "u",
+   "desde": 19.811,
+   "hasta": 19.915,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "ocho",
+   "desde": 19.928,
+   "hasta": 20.214,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "horas,",
+   "desde": 20.227,
+   "hasta": 20.592,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "a",
+   "desde": 20.879,
+   "hasta": 20.939,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "la",
+   "desde": 20.939,
+   "hasta": 21.022,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "misma",
+   "desde": 21.035,
+   "hasta": 21.36,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "hora.",
+   "desde": 21.373,
+   "hasta": 22.573,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "Guárdalo.",
+   "desde": 23.07,
+   "hasta": 24.27,
+   "seg": 5,
+   "frase": 5
+  }
+ ]
+}

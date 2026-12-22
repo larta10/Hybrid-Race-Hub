@@ -1,0 +1,494 @@
+{
+ "hash": "25ec927b430e8dce",
+ "voz": "edge-es-ES-AlvaroNeural",
+ "duracion": 26.654,
+ "segmentos": [
+  {
+   "tipo": "gancho",
+   "i": 0,
+   "desde": 0.0,
+   "voz_desde": 0.0,
+   "voz_hasta": 4.728,
+   "hasta": 4.978,
+   "transcripcion": "Si cada sesión te deja muerto probablemente vas demasiado fuerte"
+  },
+  {
+   "tipo": "grafica",
+   "i": 1,
+   "desde": 4.978,
+   "voz_desde": 4.978,
+   "voz_hasta": 11.434,
+   "hasta": 11.684,
+   "transcripcion": "En atletas de resistencia de élite se repite un patrón ocho de cada diez sesiones suaves"
+  },
+  {
+   "tipo": "texto",
+   "i": 2,
+   "desde": 11.684,
+   "voz_desde": 11.684,
+   "voz_hasta": 15.692,
+   "hasta": 15.942,
+   "transcripcion": "Suave de verdad que puedas hablar mientras corres"
+  },
+  {
+   "tipo": "conclusion",
+   "desde": 15.942,
+   "voz_desde": 15.942,
+   "voz_hasta": 19.038,
+   "hasta": 19.288,
+   "transcripcion": "Suave lo suave duro lo duro"
+  },
+  {
+   "tipo": "aplicacion",
+   "desde": 19.288,
+   "voz_desde": 19.288,
+   "voz_hasta": 23.032,
+   "hasta": 23.282,
+   "transcripcion": "Cuatro de cada cinco sesiones suaves"
+  },
+  {
+   "tipo": "cierre",
+   "desde": 23.282,
+   "voz_desde": 23.282,
+   "voz_hasta": 25.154,
+   "hasta": 26.654,
+   "transcripcion": "Guárdalo"
+  }
+ ],
+ "frases": [
+  {
+   "seg": 0,
+   "desde": 0.0,
+   "hasta": 4.728,
+   "texto": "Si cada sesión te deja muerto, probablemente vas demasiado fuerte."
+  },
+  {
+   "seg": 1,
+   "desde": 4.978,
+   "hasta": 11.434,
+   "texto": "En atletas de resistencia de élite se repite un patrón: ocho de cada diez sesiones, suaves."
+  },
+  {
+   "seg": 2,
+   "desde": 11.684,
+   "hasta": 15.692,
+   "texto": "Suave de verdad: que puedas hablar mientras corres."
+  },
+  {
+   "seg": 3,
+   "desde": 15.942,
+   "hasta": 19.038,
+   "texto": "Suave lo suave, duro lo duro."
+  },
+  {
+   "seg": 4,
+   "desde": 19.288,
+   "hasta": 23.032,
+   "texto": "Cuatro de cada cinco sesiones, suaves."
+  },
+  {
+   "seg": 5,
+   "desde": 23.282,
+   "hasta": 25.154,
+   "texto": "Guárdalo."
+  }
+ ],
+ "control": {
+  "frases_ok": 6,
+  "frases": 6,
+  "desfase_medio_ms": 0,
+  "detalle": [
+   {
+    "frase": 0,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 10,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 1,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 16,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 2,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 8,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 3,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 6,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 4,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 6,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 5,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 1,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   }
+  ]
+ },
+ "palabras": [
+  {
+   "w": "Si",
+   "desde": 0.1,
+   "hasta": 0.35,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "cada",
+   "desde": 0.362,
+   "hasta": 0.588,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "sesión",
+   "desde": 0.6,
+   "hasta": 0.962,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "te",
+   "desde": 0.975,
+   "hasta": 1.05,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "deja",
+   "desde": 1.062,
+   "hasta": 1.288,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "muerto,",
+   "desde": 1.3,
+   "hasta": 1.738,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "probablemente",
+   "desde": 1.95,
+   "hasta": 2.638,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "vas",
+   "desde": 2.65,
+   "hasta": 2.825,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "demasiado",
+   "desde": 2.837,
+   "hasta": 3.312,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "fuerte.",
+   "desde": 3.325,
+   "hasta": 4.525,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "En",
+   "desde": 5.079,
+   "hasta": 5.303,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "atletas",
+   "desde": 5.316,
+   "hasta": 5.737,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "de",
+   "desde": 5.75,
+   "hasta": 5.829,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "resistencia",
+   "desde": 5.842,
+   "hasta": 6.487,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "de",
+   "desde": 6.5,
+   "hasta": 6.579,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "élite",
+   "desde": 6.592,
+   "hasta": 6.921,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "se",
+   "desde": 6.935,
+   "hasta": 7.079,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "repite",
+   "desde": 7.092,
+   "hasta": 7.461,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "un",
+   "desde": 7.474,
+   "hasta": 7.579,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "patrón:",
+   "desde": 7.592,
+   "hasta": 7.987,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "ocho",
+   "desde": 8.237,
+   "hasta": 8.435,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "de",
+   "desde": 8.448,
+   "hasta": 8.553,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "cada",
+   "desde": 8.566,
+   "hasta": 8.79,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "diez",
+   "desde": 8.803,
+   "hasta": 9.027,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "sesiones,",
+   "desde": 9.04,
+   "hasta": 9.632,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "suaves.",
+   "desde": 9.816,
+   "hasta": 11.016,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "Suave",
+   "desde": 11.785,
+   "hasta": 12.249,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "de",
+   "desde": 12.262,
+   "hasta": 12.352,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "verdad:",
+   "desde": 12.365,
+   "hasta": 12.764,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "que",
+   "desde": 13.009,
+   "hasta": 13.138,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "puedas",
+   "desde": 13.151,
+   "hasta": 13.486,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "hablar",
+   "desde": 13.499,
+   "hasta": 13.795,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "mientras",
+   "desde": 13.808,
+   "hasta": 14.169,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "corres.",
+   "desde": 14.182,
+   "hasta": 15.382,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "Suave",
+   "desde": 16.043,
+   "hasta": 16.502,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "lo",
+   "desde": 16.514,
+   "hasta": 16.629,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "suave,",
+   "desde": 16.642,
+   "hasta": 17.05,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "duro",
+   "desde": 17.369,
+   "hasta": 17.56,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "lo",
+   "desde": 17.573,
+   "hasta": 17.675,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "duro.",
+   "desde": 17.688,
+   "hasta": 18.888,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "Cuatro",
+   "desde": 19.388,
+   "hasta": 19.805,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "de",
+   "desde": 19.818,
+   "hasta": 19.909,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "cada",
+   "desde": 19.922,
+   "hasta": 20.195,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "cinco",
+   "desde": 20.208,
+   "hasta": 20.547,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "sesiones,",
+   "desde": 20.56,
+   "hasta": 21.172,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "suaves.",
+   "desde": 21.367,
+   "hasta": 22.567,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "Guárdalo.",
+   "desde": 23.382,
+   "hasta": 24.582,
+   "seg": 5,
+   "frase": 5
+  }
+ ]
+}

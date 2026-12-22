@@ -1,0 +1,529 @@
+{
+ "hash": "28c49efad64b882a",
+ "voz": "edge-es-ES-AlvaroNeural",
+ "duracion": 25.958,
+ "segmentos": [
+  {
+   "tipo": "gancho",
+   "i": 0,
+   "desde": 0.0,
+   "voz_desde": 0.0,
+   "voz_hasta": 2.904,
+   "hasta": 3.154,
+   "transcripcion": "Hacer fuerza no te hace más lento"
+  },
+  {
+   "tipo": "grafica",
+   "i": 1,
+   "desde": 3.154,
+   "voz_desde": 3.154,
+   "voz_hasta": 11.818,
+   "hasta": 12.068,
+   "transcripcion": "En una revisión de veinticuatro estudios con corredores añadir fuerza mejoró la economía de carrera entre un dos y un ocho por ciento"
+  },
+  {
+   "tipo": "texto",
+   "i": 2,
+   "desde": 12.068,
+   "voz_desde": 12.068,
+   "voz_hasta": 15.188,
+   "hasta": 15.438,
+   "transcripcion": "Con dos o tres sesiones por semana"
+  },
+  {
+   "tipo": "conclusion",
+   "desde": 15.438,
+   "voz_desde": 15.438,
+   "voz_hasta": 18.006,
+   "hasta": 18.256,
+   "transcripcion": "Fuerza y carrera suman"
+  },
+  {
+   "tipo": "aplicacion",
+   "desde": 18.256,
+   "voz_desde": 18.256,
+   "voz_hasta": 22.336,
+   "hasta": 22.586,
+   "transcripcion": "Dos o tres días de fuerza lejos de tus series"
+  },
+  {
+   "tipo": "cierre",
+   "desde": 22.586,
+   "voz_desde": 22.586,
+   "voz_hasta": 24.458,
+   "hasta": 25.958,
+   "transcripcion": "Guárdalo"
+  }
+ ],
+ "frases": [
+  {
+   "seg": 0,
+   "desde": 0.0,
+   "hasta": 2.904,
+   "texto": "Hacer fuerza no te hace más lento."
+  },
+  {
+   "seg": 1,
+   "desde": 3.154,
+   "hasta": 11.818,
+   "texto": "En una revisión de veinticuatro estudios con corredores, añadir fuerza mejoró la economía de carrera entre un dos y un ocho por ciento."
+  },
+  {
+   "seg": 2,
+   "desde": 12.068,
+   "hasta": 15.188,
+   "texto": "Con dos o tres sesiones por semana."
+  },
+  {
+   "seg": 3,
+   "desde": 15.438,
+   "hasta": 18.006,
+   "texto": "Fuerza y carrera suman."
+  },
+  {
+   "seg": 4,
+   "desde": 18.256,
+   "hasta": 22.336,
+   "texto": "Dos o tres días de fuerza, lejos de tus series."
+  },
+  {
+   "seg": 5,
+   "desde": 22.586,
+   "hasta": 24.458,
+   "texto": "Guárdalo."
+  }
+ ],
+ "control": {
+  "frases_ok": 6,
+  "frases": 6,
+  "desfase_medio_ms": 0,
+  "detalle": [
+   {
+    "frase": 0,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 7,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 1,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 23,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 2,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 7,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 3,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 2,
+    "emparejadas": 4,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 4,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 10,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 5,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 1,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   }
+  ]
+ },
+ "palabras": [
+  {
+   "w": "Hacer",
+   "desde": 0.1,
+   "hasta": 0.475,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "fuerza",
+   "desde": 0.487,
+   "hasta": 0.837,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "no",
+   "desde": 0.85,
+   "hasta": 0.988,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "te",
+   "desde": 1.0,
+   "hasta": 1.1,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "hace",
+   "desde": 1.113,
+   "hasta": 1.3,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "más",
+   "desde": 1.312,
+   "hasta": 1.5,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "lento.",
+   "desde": 1.512,
+   "hasta": 2.712,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "En",
+   "desde": 3.255,
+   "hasta": 3.492,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "una",
+   "desde": 3.505,
+   "hasta": 3.663,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "revisión",
+   "desde": 3.676,
+   "hasta": 4.163,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "de",
+   "desde": 4.176,
+   "hasta": 4.268,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "veinticuatro",
+   "desde": 4.282,
+   "hasta": 4.913,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "estudios",
+   "desde": 4.926,
+   "hasta": 5.4,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "con",
+   "desde": 5.413,
+   "hasta": 5.584,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "corredores,",
+   "desde": 5.597,
+   "hasta": 6.242,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "añadir",
+   "desde": 6.534,
+   "hasta": 7.074,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "fuerza",
+   "desde": 7.087,
+   "hasta": 7.455,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "mejoró",
+   "desde": 7.468,
+   "hasta": 7.876,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "la",
+   "desde": 7.89,
+   "hasta": 7.995,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "economía",
+   "desde": 8.008,
+   "hasta": 8.495,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "de",
+   "desde": 8.508,
+   "hasta": 8.6,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "carrera",
+   "desde": 8.613,
+   "hasta": 9.021,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "entre",
+   "desde": 9.034,
+   "hasta": 9.311,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "un",
+   "desde": 9.324,
+   "hasta": 9.442,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "dos",
+   "desde": 9.455,
+   "hasta": 9.679,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "y",
+   "desde": 9.692,
+   "hasta": 9.752,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "un",
+   "desde": 9.758,
+   "hasta": 9.876,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "ocho",
+   "desde": 9.89,
+   "hasta": 10.113,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "por",
+   "desde": 10.126,
+   "hasta": 10.297,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "ciento.",
+   "desde": 10.311,
+   "hasta": 11.511,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "Con",
+   "desde": 12.168,
+   "hasta": 12.451,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "dos",
+   "desde": 12.464,
+   "hasta": 12.683,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "o",
+   "desde": 12.696,
+   "hasta": 12.761,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "tres",
+   "desde": 12.774,
+   "hasta": 13.006,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "sesiones",
+   "desde": 13.018,
+   "hasta": 13.521,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "por",
+   "desde": 13.534,
+   "hasta": 13.702,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "semana.",
+   "desde": 13.714,
+   "hasta": 14.914,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "Fuerza",
+   "desde": 15.538,
+   "hasta": 16.061,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "y",
+   "desde": 16.074,
+   "hasta": 16.134,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "carrera",
+   "desde": 16.134,
+   "hasta": 16.52,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "suman.",
+   "desde": 16.533,
+   "hasta": 17.733,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "Dos",
+   "desde": 18.357,
+   "hasta": 18.709,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "o",
+   "desde": 18.722,
+   "hasta": 18.787,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "tres",
+   "desde": 18.8,
+   "hasta": 19.034,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "días",
+   "desde": 19.047,
+   "hasta": 19.308,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "de",
+   "desde": 19.321,
+   "hasta": 19.425,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "fuerza,",
+   "desde": 19.438,
+   "hasta": 19.867,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "lejos",
+   "desde": 20.193,
+   "hasta": 20.506,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "de",
+   "desde": 20.518,
+   "hasta": 20.597,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "tus",
+   "desde": 20.61,
+   "hasta": 20.779,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "series.",
+   "desde": 20.792,
+   "hasta": 21.992,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "Guárdalo.",
+   "desde": 22.686,
+   "hasta": 23.886,
+   "seg": 5,
+   "frase": 5
+  }
+ ]
+}

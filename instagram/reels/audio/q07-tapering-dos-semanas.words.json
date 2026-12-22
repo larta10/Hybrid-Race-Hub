@@ -1,0 +1,515 @@
+{
+ "hash": "3d60b60fa4ccbd84",
+ "voz": "edge-es-ES-AlvaroNeural",
+ "duracion": 27.134,
+ "segmentos": [
+  {
+   "tipo": "gancho",
+   "i": 0,
+   "desde": 0.0,
+   "voz_desde": 0.0,
+   "voz_hasta": 4.224,
+   "hasta": 4.474,
+   "transcripcion": "Las dos últimas semanas antes de tu carrera cuentan mucho"
+  },
+  {
+   "tipo": "grafica",
+   "i": 1,
+   "desde": 4.474,
+   "voz_desde": 4.474,
+   "voz_hasta": 12.754,
+   "hasta": 13.004,
+   "transcripcion": "En un metaanálisis de veintisiete estudios lo que mejor funcionó fue bajar el volumen casi a la mitad durante unas dos semanas"
+  },
+  {
+   "tipo": "texto",
+   "i": 2,
+   "desde": 13.004,
+   "voz_desde": 13.004,
+   "voz_hasta": 16.676,
+   "hasta": 16.926,
+   "transcripcion": "Sin quitar intensidad ni días de entrenamiento"
+  },
+  {
+   "tipo": "conclusion",
+   "desde": 16.926,
+   "voz_desde": 16.926,
+   "voz_hasta": 18.918,
+   "hasta": 19.168,
+   "transcripcion": "Llega fresco"
+  },
+  {
+   "tipo": "aplicacion",
+   "desde": 19.168,
+   "voz_desde": 19.168,
+   "voz_hasta": 23.512,
+   "hasta": 23.762,
+   "transcripcion": "Dos semanas mitad de volumen algo de intensidad"
+  },
+  {
+   "tipo": "cierre",
+   "desde": 23.762,
+   "voz_desde": 23.762,
+   "voz_hasta": 25.634,
+   "hasta": 27.134,
+   "transcripcion": "Guárdalo"
+  }
+ ],
+ "frases": [
+  {
+   "seg": 0,
+   "desde": 0.0,
+   "hasta": 4.224,
+   "texto": "Las dos últimas semanas antes de tu carrera cuentan mucho."
+  },
+  {
+   "seg": 1,
+   "desde": 4.474,
+   "hasta": 12.754,
+   "texto": "En un metaanálisis de veintisiete estudios, lo que mejor funcionó fue bajar el volumen casi a la mitad durante unas dos semanas."
+  },
+  {
+   "seg": 2,
+   "desde": 13.004,
+   "hasta": 16.676,
+   "texto": "Sin quitar intensidad ni días de entrenamiento."
+  },
+  {
+   "seg": 3,
+   "desde": 16.926,
+   "hasta": 18.918,
+   "texto": "Llega fresco."
+  },
+  {
+   "seg": 4,
+   "desde": 19.168,
+   "hasta": 23.512,
+   "texto": "Dos semanas, mitad de volumen, algo de intensidad."
+  },
+  {
+   "seg": 5,
+   "desde": 23.762,
+   "hasta": 25.634,
+   "texto": "Guárdalo."
+  }
+ ],
+ "control": {
+  "frases_ok": 6,
+  "frases": 6,
+  "desfase_medio_ms": 0,
+  "detalle": [
+   {
+    "frase": 0,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 10,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 1,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 1,
+    "emparejadas": 22,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 2,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 7,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 3,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 2,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 4,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 8,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 5,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 1,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   }
+  ]
+ },
+ "palabras": [
+  {
+   "w": "Las",
+   "desde": 0.1,
+   "hasta": 0.425,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "dos",
+   "desde": 0.438,
+   "hasta": 0.613,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "últimas",
+   "desde": 0.625,
+   "hasta": 0.963,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "semanas",
+   "desde": 0.975,
+   "hasta": 1.425,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "antes",
+   "desde": 1.438,
+   "hasta": 1.75,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "de",
+   "desde": 1.762,
+   "hasta": 1.85,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "tu",
+   "desde": 1.863,
+   "hasta": 1.95,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "carrera",
+   "desde": 1.962,
+   "hasta": 2.4,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "cuentan",
+   "desde": 2.413,
+   "hasta": 2.8,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "mucho.",
+   "desde": 2.812,
+   "hasta": 4.013,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "En",
+   "desde": 4.575,
+   "hasta": 4.812,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "un",
+   "desde": 4.825,
+   "hasta": 4.917,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "metaanálisis",
+   "desde": 4.931,
+   "hasta": 5.628,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "de",
+   "desde": 5.641,
+   "hasta": 5.72,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "veintisiete",
+   "desde": 5.733,
+   "hasta": 6.286,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "estudios,",
+   "desde": 6.299,
+   "hasta": 6.891,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "lo",
+   "desde": 7.237,
+   "hasta": 7.408,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "que",
+   "desde": 7.421,
+   "hasta": 7.527,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "mejor",
+   "desde": 7.54,
+   "hasta": 7.856,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "funcionó",
+   "desde": 7.869,
+   "hasta": 8.382,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "fue",
+   "desde": 8.395,
+   "hasta": 8.566,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "bajar",
+   "desde": 8.579,
+   "hasta": 8.921,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "el",
+   "desde": 8.935,
+   "hasta": 9.013,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "volumen",
+   "desde": 9.027,
+   "hasta": 9.487,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "casi",
+   "desde": 9.5,
+   "hasta": 9.816,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "a",
+   "desde": 9.829,
+   "hasta": 9.889,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "la",
+   "desde": 9.889,
+   "hasta": 9.961,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "mitad",
+   "desde": 9.974,
+   "hasta": 10.303,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "durante",
+   "desde": 10.316,
+   "hasta": 10.685,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "unas",
+   "desde": 10.698,
+   "hasta": 10.987,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "dos",
+   "desde": 11.0,
+   "hasta": 11.158,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "semanas.",
+   "desde": 11.171,
+   "hasta": 12.371,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "Sin",
+   "desde": 13.105,
+   "hasta": 13.427,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "quitar",
+   "desde": 13.44,
+   "hasta": 13.749,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "intensidad",
+   "desde": 13.762,
+   "hasta": 14.381,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "ni",
+   "desde": 14.393,
+   "hasta": 14.522,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "días",
+   "desde": 14.535,
+   "hasta": 14.793,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "de",
+   "desde": 14.806,
+   "hasta": 14.883,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "entrenamiento.",
+   "desde": 14.896,
+   "hasta": 16.096,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "Llega",
+   "desde": 17.026,
+   "hasta": 17.409,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "fresco.",
+   "desde": 17.422,
+   "hasta": 18.622,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "Dos",
+   "desde": 19.269,
+   "hasta": 19.595,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "semanas,",
+   "desde": 19.608,
+   "hasta": 20.141,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "mitad",
+   "desde": 20.402,
+   "hasta": 20.688,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "de",
+   "desde": 20.701,
+   "hasta": 20.779,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "volumen,",
+   "desde": 20.793,
+   "hasta": 21.274,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "algo",
+   "desde": 21.613,
+   "hasta": 21.821,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "de",
+   "desde": 21.834,
+   "hasta": 21.912,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "intensidad.",
+   "desde": 21.925,
+   "hasta": 23.125,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "Guárdalo.",
+   "desde": 23.862,
+   "hasta": 25.062,
+   "seg": 5,
+   "frase": 5
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+  "id": "q24-deka-2027",
+  "version": 2,
+  "fecha": "2027-01-14",
+  "hora": "19:00",
+  "tipo": "calendario",
+  "pilar": "comunidad",
+  "duracion_objetivo": 25,
+  "gancho": "DEKA: más *corto* que HYROX",
+  "escenas": [
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [],
+      "foto": {
+        "plano": "remo-pabellon-hyrox-cerrado"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "10 zonas de trabajo",
+        "500 m de carrera entre cada una"
+      ],
+      "foto": {
+        "plano": "remo-campeonato-medio"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "Torremolinos · Toledo · Barcelona",
+        "Valencia · Ibiza · Sevilla"
+      ],
+      "foto": {
+        "plano": "bici-aire-competicion-medio"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "Vigo · Madrid · Guadalajara",
+        "Alicante · Tenerife"
+      ],
+      "foto": {
+        "plano": "sendero-competicion-cerrado"
+      }
+    }
+  ],
+  "conclusion": [
+    "Corto,",
+    "*intenso*"
+  ],
+  "aplicacion": [
+    "Buena primera prueba",
+    "Hay equipos y relevos",
+    "Primera cita: 27 de febrero"
+  ],
+  "narracion": {
+    "escenas": [
+      "Si una HYROX te parece mucho, prueba un DEKA.",
+      "Diez zonas de trabajo con quinientos metros de carrera entre una y otra.",
+      "En dos mil veintisiete hay once sedes en España, de Torremolinos a Tenerife.",
+      "Barcelona, Valencia, Madrid, Sevilla, Vigo y más."
+    ],
+    "conclusion": "Corto e intenso.",
+    "aplicacion": "La primera, el veintisiete de febrero.",
+    "cierre": "Todo, en la web."
+  },
+  "foto_final": {
+    "plano": "bici-aire-competicion-cerrado"
+  },
+  "tarjeta_final": {
+    "titulo": "Toda la info",
+    "lineas": [
+      "hybridracehub.com/calendario/deka",
+      "(enlace en la bio)"
+    ]
+  },
+  "musica": "auto",
+  "portada_segundo": 0.8,
+  "caption": "DEKA es el formato de estaciones de Spartan: en DEKA FIT haces 10 zonas de trabajo con 500 m de carrera entre una y otra. Es más corto que una HYROX y una buena primera prueba.\n\nDEKA en España en 2027: Torremolinos (27-28 feb), Toledo (6-7 mar), Barcelona (20-21 mar y 25-26 sep), Valencia (3-4 abr), Ibiza (17-18 abr), Sevilla (22-23 may), Vigo (26-27 jun), Madrid (10-11 jul), Guadalajara (23-24 oct), Alicante (30-31 oct) y Tenerife (20-21 nov).\n\n¿Has probado un DEKA?\n\nTodas las fechas de DEKA, con precio e inscripción: hybridracehub.com/calendario/deka (enlace en la bio).",
+  "hashtags": [
+    "#deka",
+    "#dekafit",
+    "#carrerashibridas",
+    "#entrenamientohibrido"
+  ],
+  "url_destino": "/calendario/deka",
+  "referencias": [],
+  "qa_ok": false
+}

@@ -1,0 +1,456 @@
+{
+ "hash": "8dbe3e4a6ab3ab11",
+ "voz": "edge-es-ES-AlvaroNeural",
+ "duracion": 23.794,
+ "segmentos": [
+  {
+   "tipo": "gancho",
+   "i": 0,
+   "desde": 0.0,
+   "voz_desde": 0.0,
+   "voz_hasta": 2.352,
+   "hasta": 2.602,
+   "transcripcion": "Febrero viene cargado"
+  },
+  {
+   "tipo": "texto",
+   "i": 1,
+   "desde": 2.602,
+   "voz_desde": 2.602,
+   "voz_hasta": 5.986,
+   "hasta": 6.236,
+   "transcripcion": "Jáirocs en Bilbao y Iatlón en Sevilla"
+  },
+  {
+   "tipo": "texto",
+   "i": 2,
+   "desde": 6.236,
+   "voz_desde": 6.236,
+   "voz_hasta": 10.124,
+   "hasta": 10.374,
+   "transcripcion": "a te hache equis en Valencia y Jáibrid Lig en Pinto"
+  },
+  {
+   "tipo": "texto",
+   "i": 3,
+   "desde": 10.374,
+   "voz_desde": 10.374,
+   "voz_hasta": 13.902,
+   "hasta": 14.152,
+   "transcripcion": "Y el veintisiete Deca y Ácron diez"
+  },
+  {
+   "tipo": "conclusion",
+   "desde": 14.152,
+   "voz_desde": 14.152,
+   "voz_hasta": 16.36,
+   "hasta": 16.61,
+   "transcripcion": "Un mes para elegir"
+  },
+  {
+   "tipo": "aplicacion",
+   "desde": 16.61,
+   "voz_desde": 16.61,
+   "voz_hasta": 19.346,
+   "hasta": 20.11,
+   "transcripcion": "Cuenta las semanas que te quedan"
+  },
+  {
+   "tipo": "cierre",
+   "desde": 20.11,
+   "voz_desde": 20.11,
+   "voz_hasta": 22.294,
+   "hasta": 23.794,
+   "transcripcion": "Todo en la web"
+  }
+ ],
+ "frases": [
+  {
+   "seg": 0,
+   "desde": 0.0,
+   "hasta": 2.352,
+   "texto": "Febrero viene cargado."
+  },
+  {
+   "seg": 1,
+   "desde": 2.602,
+   "hasta": 5.986,
+   "texto": "HYROX en Bilbao y Hyatlón en Sevilla."
+  },
+  {
+   "seg": 2,
+   "desde": 6.236,
+   "hasta": 10.124,
+   "texto": "ATHX en Valencia y Hybrid League en Pinto."
+  },
+  {
+   "seg": 3,
+   "desde": 10.374,
+   "hasta": 13.902,
+   "texto": "Y el veintisiete, DEKA y ACRON10."
+  },
+  {
+   "seg": 4,
+   "desde": 14.152,
+   "hasta": 16.36,
+   "texto": "Un mes para elegir."
+  },
+  {
+   "seg": 5,
+   "desde": 16.61,
+   "hasta": 19.346,
+   "texto": "Cuenta las semanas que te quedan."
+  },
+  {
+   "seg": 6,
+   "desde": 20.11,
+   "hasta": 22.294,
+   "texto": "Todo, en la web."
+  }
+ ],
+ "control": {
+  "frases_ok": 7,
+  "frases": 7,
+  "desfase_medio_ms": 0,
+  "detalle": [
+   {
+    "frase": 0,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 3,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 1,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 5,
+    "ok": true,
+    "coincidencia": 0.7142857142857143,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 2,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 5,
+    "ok": true,
+    "coincidencia": 0.25,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 3,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 4,
+    "ok": true,
+    "coincidencia": 0.5,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 4,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 4,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 5,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 6,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 6,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 4,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   }
+  ]
+ },
+ "palabras": [
+  {
+   "w": "Febrero",
+   "desde": 0.1,
+   "hasta": 0.612,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "viene",
+   "desde": 0.625,
+   "hasta": 0.887,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "cargado.",
+   "desde": 0.9,
+   "hasta": 2.1,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "HYROX",
+   "desde": 2.702,
+   "hasta": 3.398,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "en",
+   "desde": 3.411,
+   "hasta": 3.501,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "Bilbao",
+   "desde": 3.514,
+   "hasta": 3.913,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "y",
+   "desde": 3.926,
+   "hasta": 3.986,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "Hyatlón",
+   "desde": 3.986,
+   "hasta": 4.326,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "en",
+   "desde": 4.339,
+   "hasta": 4.455,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "Sevilla.",
+   "desde": 4.467,
+   "hasta": 5.667,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "ATHX",
+   "desde": 6.336,
+   "hasta": 7.277,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "en",
+   "desde": 7.29,
+   "hasta": 7.38,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "Valencia",
+   "desde": 7.393,
+   "hasta": 7.844,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "y",
+   "desde": 7.857,
+   "hasta": 7.917,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "Hybrid",
+   "desde": 7.917,
+   "hasta": 8.211,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "League",
+   "desde": 8.211,
+   "hasta": 8.514,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "en",
+   "desde": 8.527,
+   "hasta": 8.656,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "Pinto.",
+   "desde": 8.668,
+   "hasta": 9.868,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "Y",
+   "desde": 10.475,
+   "hasta": 10.629,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "el",
+   "desde": 10.642,
+   "hasta": 10.758,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "veintisiete,",
+   "desde": 10.771,
+   "hasta": 11.493,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "DEKA",
+   "desde": 11.828,
+   "hasta": 12.098,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "y",
+   "desde": 12.111,
+   "hasta": 12.202,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "ACRON10.",
+   "desde": 12.214,
+   "hasta": 13.414,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "Un",
+   "desde": 14.252,
+   "hasta": 14.482,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "mes",
+   "desde": 14.495,
+   "hasta": 14.699,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "para",
+   "desde": 14.712,
+   "hasta": 14.89,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "elegir.",
+   "desde": 14.903,
+   "hasta": 16.103,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "Cuenta",
+   "desde": 16.71,
+   "hasta": 17.101,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "las",
+   "desde": 17.114,
+   "hasta": 17.257,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "semanas",
+   "desde": 17.27,
+   "hasta": 17.687,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "que",
+   "desde": 17.7,
+   "hasta": 17.791,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "te",
+   "desde": 17.804,
+   "hasta": 17.895,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "quedan.",
+   "desde": 17.908,
+   "hasta": 19.108,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "Todo,",
+   "desde": 20.21,
+   "hasta": 20.577,
+   "seg": 6,
+   "frase": 6
+  },
+  {
+   "w": "en",
+   "desde": 20.867,
+   "hasta": 20.981,
+   "seg": 6,
+   "frase": 6
+  },
+  {
+   "w": "la",
+   "desde": 20.993,
+   "hasta": 21.082,
+   "seg": 6,
+   "frase": 6
+  },
+  {
+   "w": "web.",
+   "desde": 21.094,
+   "hasta": 22.294,
+   "seg": 6,
+   "frase": 6
+  }
+ ]
+}

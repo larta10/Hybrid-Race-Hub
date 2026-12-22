@@ -1,0 +1,95 @@
+{
+  "id": "q11-cafeina-dosis",
+  "version": 2,
+  "fecha": "2027-01-01",
+  "hora": "19:00",
+  "tipo": "ciencia",
+  "pilar": "nutricion",
+  "duracion_objetivo": 25,
+  "gancho": "Café antes de *competir*: cuánto",
+  "escenas": [
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [],
+      "foto": {
+        "plano": "salida-carrera-pabellon-abierto"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [],
+      "grafica": {
+        "tipo": "contador",
+        "titulo": "La dosis que funciona",
+        "subtitulo": "Postura de la Sociedad Internacional de Nutrición Deportiva",
+        "etiqueta": "estudio",
+        "fuente": "Guest et al., 2021, J Int Soc Sports Nutr",
+        "texto_cifra": "3-6 mg/kg",
+        "texto": "Unos 60 minutos antes del ejercicio. Dosis muy altas solo suman efectos secundarios."
+      },
+      "sin_imagen": true
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "Pruébalo en un entreno,",
+        "nunca el día de la carrera"
+      ],
+      "foto": {
+        "plano": "salida-carrera-pabellon-cerrado"
+      }
+    }
+  ],
+  "conclusion": [
+    "Funciona,",
+    "con *cabeza*"
+  ],
+  "aplicacion": [
+    "Entre tres y seis mg por kilo",
+    "Una hora antes",
+    "Pruébalo antes en un entreno"
+  ],
+  "narracion": {
+    "escenas": [
+      "Café antes de competir. ¿Cuánto?",
+      "La Sociedad Internacional de Nutrición Deportiva habla de tres a seis miligramos por kilo, una hora antes.",
+      "Y pruébalo antes en un entreno, nunca por primera vez el día de la carrera."
+    ],
+    "conclusion": "Funciona, con cabeza.",
+    "aplicacion": "Para setenta kilos, de doscientos a cuatrocientos miligramos.",
+    "cierre": "Guárdalo."
+  },
+  "foto_final": {
+    "plano": "burpees-pabellon-cerrado"
+  },
+  "tarjeta_final": {
+    "titulo": "Guárdalo",
+    "lineas": [
+      "hybridracehub.com/plan-entrenamiento-hyrox",
+      "(enlace en la bio)"
+    ]
+  },
+  "musica": "auto",
+  "portada_segundo": 0.8,
+  "caption": "La cafeína es de los pocos suplementos con evidencia sólida. La postura de 2021 de la International Society of Sports Nutrition: mejora el rendimiento de resistencia y otros tipos de ejercicio con dosis de 3-6 mg por kilo de peso, tomadas unos 60 minutos antes. Dosis muy altas (9 mg/kg) traen más efectos secundarios y no más beneficio.\n\nPara 70 kg: 210-420 mg en total.\n\nLa respuesta cambia de una persona a otra: pruébalo en un entreno, nunca el día de la carrera.\n\n¿Tomas cafeína antes de competir?\n\nPlan de entrenamiento gratis hasta tu fecha: hybridracehub.com/plan-entrenamiento-hyrox (enlace en la bio).\n\nFuente:\nGuest NS, et al. (2021). International Society of Sports Nutrition position stand: caffeine and exercise performance. J Int Soc Sports Nutr, 18(1):1. PMID 33388079",
+  "hashtags": [
+    "#cafeina",
+    "#nutriciondeportiva",
+    "#hyrox",
+    "#running"
+  ],
+  "url_destino": "/plan-entrenamiento-hyrox",
+  "referencias": [
+    "Guest NS, et al. (2021). International Society of Sports Nutrition position stand: caffeine and exercise performance. J Int Soc Sports Nutr, 18(1):1. PMID 33388079"
+  ],
+  "qa_ok": false
+}

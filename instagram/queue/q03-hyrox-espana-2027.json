@@ -1,0 +1,104 @@
+{
+  "id": "q03-hyrox-espana-2027",
+  "version": 2,
+  "fecha": "2026-12-24",
+  "hora": "19:00",
+  "tipo": "calendario",
+  "pilar": "comunidad",
+  "duracion_objetivo": 25,
+  "gancho": "HYROX en España en *2027*",
+  "escenas": [
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [],
+      "foto": {
+        "plano": "trineo-frontal-pabellon-abierto"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "Bilbao · 5-7 febrero",
+        "Madrid · 17-21 marzo",
+        "Málaga · 15-18 abril"
+      ],
+      "foto": {
+        "plano": "sendero-competicion-cerrado"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "¿Barcelona y Valencia?",
+        "Aún sin fecha"
+      ],
+      "foto": {
+        "plano": "trineo-frontal-pabellon-cerrado"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "Bilbao ya tiene lista de espera"
+      ],
+      "foto": {
+        "plano": "burpees-pabellon-medio"
+      }
+    }
+  ],
+  "conclusion": [
+    "Tres sedes",
+    "con *fecha*"
+  ],
+  "aplicacion": [
+    "Elige sede según tus semanas",
+    "Doce semanas si empiezas de cero",
+    "Compra solo en la web oficial"
+  ],
+  "narracion": {
+    "escenas": [
+      "HYROX en España en dos mil veintisiete.",
+      "Bilbao, en febrero. Madrid, en marzo. Y Málaga, en abril.",
+      "Barcelona y Valencia, aún sin fecha.",
+      "Y Bilbao ya tiene lista de espera."
+    ],
+    "conclusion": "Tres sedes con fecha.",
+    "aplicacion": "Si empiezas de cero, cuenta doce semanas.",
+    "cierre": "Todo, en la web."
+  },
+  "foto_final": {
+    "plano": "burpees-pabellon-cerrado"
+  },
+  "tarjeta_final": {
+    "titulo": "Toda la info",
+    "lineas": [
+      "hybridracehub.com/blog/calendario-hyrox-espana-2027",
+      "(enlace en la bio)"
+    ]
+  },
+  "musica": "auto",
+  "portada_segundo": 0.8,
+  "caption": "HYROX en España en 2027, según la web oficial:\n\nBilbao (BEC, Barakaldo): 5-7 de febrero.\nMadrid (IFEMA): 17-21 de marzo.\nMálaga (FYCMA): 15-18 de abril.\n\nBarcelona y Valencia aún no han publicado fecha para 2027. En cuanto salgan, las añadimos.\n\nSi empiezas de cero, cuenta unas 12 semanas de preparación.\n\n¿Cuál es la tuya?\n\nFechas, recintos, categorías y alternativas con el mismo formato: hybridracehub.com/blog/calendario-hyrox-espana-2027 (enlace en la bio).",
+  "hashtags": [
+    "#hyrox",
+    "#hyroxespaña",
+    "#hyroxmadrid",
+    "#hyroxbilbao",
+    "#hyroxmalaga"
+  ],
+  "url_destino": "/blog/calendario-hyrox-espana-2027",
+  "referencias": [],
+  "qa_ok": false
+}

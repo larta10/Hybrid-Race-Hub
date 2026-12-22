@@ -1,0 +1,582 @@
+{
+ "hash": "bee957304f4a0b3a",
+ "voz": "edge-es-ES-AlvaroNeural",
+ "duracion": 30.312,
+ "segmentos": [
+  {
+   "tipo": "gancho",
+   "i": 0,
+   "desde": 0.0,
+   "voz_desde": 0.0,
+   "voz_hasta": 4.88,
+   "hasta": 5.13,
+   "transcripcion": "Correr te quita músculo Vamos a los datos"
+  },
+  {
+   "tipo": "grafica",
+   "i": 1,
+   "desde": 5.13,
+   "voz_desde": 5.13,
+   "voz_hasta": 15.97,
+   "hasta": 16.22,
+   "transcripcion": "Un metaanálisis de cuarenta y tres estudios no encontró diferencias en fuerza máxima ni en masa muscular Solo la fuerza explosiva mejoró algo menos"
+  },
+  {
+   "tipo": "texto",
+   "i": 2,
+   "desde": 16.22,
+   "voz_desde": 16.22,
+   "voz_hasta": 20.228,
+   "hasta": 20.478,
+   "transcripcion": "Y sobre todo al hacer las dos cosas en la misma sesión"
+  },
+  {
+   "tipo": "conclusion",
+   "desde": 20.478,
+   "voz_desde": 20.478,
+   "voz_hasta": 23.19,
+   "hasta": 23.44,
+   "transcripcion": "Fuerza y carrera sí suman"
+  },
+  {
+   "tipo": "aplicacion",
+   "desde": 23.44,
+   "voz_desde": 23.44,
+   "voz_hasta": 26.488,
+   "hasta": 26.94,
+   "transcripcion": "Sepáralas al menos tres horas"
+  },
+  {
+   "tipo": "cierre",
+   "desde": 26.94,
+   "voz_desde": 26.94,
+   "voz_hasta": 28.812,
+   "hasta": 30.312,
+   "transcripcion": "Guárdalo"
+  }
+ ],
+ "frases": [
+  {
+   "seg": 0,
+   "desde": 0.0,
+   "hasta": 2.328,
+   "texto": "¿Correr te quita músculo?"
+  },
+  {
+   "seg": 0,
+   "desde": 2.648,
+   "hasta": 4.88,
+   "texto": "Vamos a los datos."
+  },
+  {
+   "seg": 1,
+   "desde": 5.13,
+   "hasta": 11.922,
+   "texto": "Un metaanálisis de cuarenta y tres estudios no encontró diferencias en fuerza máxima ni en masa muscular."
+  },
+  {
+   "seg": 1,
+   "desde": 12.202,
+   "hasta": 15.97,
+   "texto": "Solo la fuerza explosiva mejoró algo menos."
+  },
+  {
+   "seg": 2,
+   "desde": 16.22,
+   "hasta": 20.228,
+   "texto": "Y sobre todo al hacer las dos cosas en la misma sesión."
+  },
+  {
+   "seg": 3,
+   "desde": 20.478,
+   "hasta": 23.19,
+   "texto": "Fuerza y carrera sí suman."
+  },
+  {
+   "seg": 4,
+   "desde": 23.44,
+   "hasta": 26.488,
+   "texto": "Sepáralas al menos tres horas."
+  },
+  {
+   "seg": 5,
+   "desde": 26.94,
+   "hasta": 28.812,
+   "texto": "Guárdalo."
+  }
+ ],
+ "control": {
+  "frases_ok": 8,
+  "frases": 8,
+  "desfase_medio_ms": 1,
+  "detalle": [
+   {
+    "frase": 0,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 4,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 1,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 3,
+    "emparejadas": 4,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 2,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 17,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 3,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 7,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 4,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 12,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 5,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 2,
+    "emparejadas": 5,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 6,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 5,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 7,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 1,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   }
+  ]
+ },
+ "palabras": [
+  {
+   "w": "¿Correr",
+   "desde": 0.1,
+   "hasta": 0.488,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "te",
+   "desde": 0.5,
+   "hasta": 0.6,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "quita",
+   "desde": 0.613,
+   "hasta": 0.838,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "músculo?",
+   "desde": 0.85,
+   "hasta": 2.05,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "Vamos",
+   "desde": 2.748,
+   "hasta": 3.235,
+   "seg": 0,
+   "frase": 1
+  },
+  {
+   "w": "a",
+   "desde": 3.248,
+   "hasta": 3.308,
+   "seg": 0,
+   "frase": 1
+  },
+  {
+   "w": "los",
+   "desde": 3.308,
+   "hasta": 3.448,
+   "seg": 0,
+   "frase": 1
+  },
+  {
+   "w": "datos.",
+   "desde": 3.46,
+   "hasta": 4.66,
+   "seg": 0,
+   "frase": 1
+  },
+  {
+   "w": "Un",
+   "desde": 5.231,
+   "hasta": 5.468,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "metaanálisis",
+   "desde": 5.481,
+   "hasta": 6.205,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "de",
+   "desde": 6.218,
+   "hasta": 6.31,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "cuarenta",
+   "desde": 6.323,
+   "hasta": 6.692,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "y",
+   "desde": 6.705,
+   "hasta": 6.765,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "tres",
+   "desde": 6.765,
+   "hasta": 6.981,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "estudios",
+   "desde": 6.994,
+   "hasta": 7.547,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "no",
+   "desde": 7.56,
+   "hasta": 7.692,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "encontró",
+   "desde": 7.705,
+   "hasta": 8.113,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "diferencias",
+   "desde": 8.126,
+   "hasta": 8.771,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "en",
+   "desde": 8.784,
+   "hasta": 8.929,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "fuerza",
+   "desde": 8.942,
+   "hasta": 9.244,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "máxima",
+   "desde": 9.258,
+   "hasta": 9.744,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "ni",
+   "desde": 9.758,
+   "hasta": 9.902,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "en",
+   "desde": 9.916,
+   "hasta": 10.021,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "masa",
+   "desde": 10.034,
+   "hasta": 10.297,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "muscular.",
+   "desde": 10.31,
+   "hasta": 11.51,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "Solo",
+   "desde": 12.302,
+   "hasta": 12.71,
+   "seg": 1,
+   "frase": 3
+  },
+  {
+   "w": "la",
+   "desde": 12.723,
+   "hasta": 12.841,
+   "seg": 1,
+   "frase": 3
+  },
+  {
+   "w": "fuerza",
+   "desde": 12.855,
+   "hasta": 13.197,
+   "seg": 1,
+   "frase": 3
+  },
+  {
+   "w": "explosiva",
+   "desde": 13.21,
+   "hasta": 13.802,
+   "seg": 1,
+   "frase": 3
+  },
+  {
+   "w": "mejoró",
+   "desde": 13.815,
+   "hasta": 14.236,
+   "seg": 1,
+   "frase": 3
+  },
+  {
+   "w": "algo",
+   "desde": 14.249,
+   "hasta": 14.46,
+   "seg": 1,
+   "frase": 3
+  },
+  {
+   "w": "menos.",
+   "desde": 14.473,
+   "hasta": 15.673,
+   "seg": 1,
+   "frase": 3
+  },
+  {
+   "w": "Y",
+   "desde": 16.321,
+   "hasta": 16.488,
+   "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "sobre",
+   "desde": 16.501,
+   "hasta": 16.81,
+   "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "todo",
+   "desde": 16.823,
+   "hasta": 17.068,
+   "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "al",
+   "desde": 17.081,
+   "hasta": 17.145,
+   "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "hacer",
+   "desde": 17.158,
+   "hasta": 17.416,
+   "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "las",
+   "desde": 17.429,
+   "hasta": 17.597,
+   "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "dos",
+   "desde": 17.609,
+   "hasta": 17.777,
+   "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "cosas",
+   "desde": 17.79,
+   "hasta": 18.176,
+   "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "en",
+   "desde": 18.189,
+   "hasta": 18.28,
+   "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "la",
+   "desde": 18.292,
+   "hasta": 18.383,
+   "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "misma",
+   "desde": 18.395,
+   "hasta": 18.692,
+   "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "sesión.",
+   "desde": 18.705,
+   "hasta": 19.905,
+   "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "Fuerza",
+   "desde": 20.578,
+   "hasta": 21.088,
+   "seg": 3,
+   "frase": 5
+  },
+  {
+   "w": "y",
+   "desde": 21.101,
+   "hasta": 21.161,
+   "seg": 3,
+   "frase": 5
+  },
+  {
+   "w": "carrera",
+   "desde": 21.161,
+   "hasta": 21.547,
+   "seg": 3,
+   "frase": 5
+  },
+  {
+   "w": "sí",
+   "desde": 21.56,
+   "hasta": 21.7,
+   "seg": 3,
+   "frase": 5
+  },
+  {
+   "w": "suman.",
+   "desde": 21.713,
+   "hasta": 22.913,
+   "seg": 3,
+   "frase": 5
+  },
+  {
+   "w": "Sepáralas",
+   "desde": 23.541,
+   "hasta": 24.27,
+   "seg": 4,
+   "frase": 6
+  },
+  {
+   "w": "al",
+   "desde": 24.283,
+   "hasta": 24.387,
+   "seg": 4,
+   "frase": 6
+  },
+  {
+   "w": "menos",
+   "desde": 24.4,
+   "hasta": 24.739,
+   "seg": 4,
+   "frase": 6
+  },
+  {
+   "w": "tres",
+   "desde": 24.752,
+   "hasta": 25.012,
+   "seg": 4,
+   "frase": 6
+  },
+  {
+   "w": "horas.",
+   "desde": 25.025,
+   "hasta": 26.225,
+   "seg": 4,
+   "frase": 6
+  },
+  {
+   "w": "Guárdalo.",
+   "desde": 27.04,
+   "hasta": 28.24,
+   "seg": 5,
+   "frase": 7
+  }
+ ]
+}

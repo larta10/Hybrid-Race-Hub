@@ -12,13 +12,13 @@ import { renderMedia, renderStill, selectComposition, ensureBrowser } from "@rem
 import { VIDEO, ROOT, PUBLIC, OUT, FONTS_DIR, REELS_DIR, mkdirp, ffmpeg, mediaDuration, loadReel, clipSlots, clipListo } from "./lib/common.mjs";
 import { localClip, prepareVertical, clipKey } from "./lib/clips.mjs";
 import { pickTrack } from "./lib/music.mjs";
-import { archivoIlustracion, cargarBiblioteca } from "./ilustraciones.mjs";
+import { cargarBiblioteca, planoLocal } from "./biblioteca.mjs";
 
 const RUNTIME = path.join(PUBLIC, "runtime");
 const MAX_MB = 50;
 
 /** Copia fuentes, clips y música a public/ (Remotion solo sirve archivos de esa carpeta) */
-export function preparePublic({ clipFiles = {}, musicFile = null, voz = null, clipSeg = {}, ilustraciones = {} } = {}) {
+export function preparePublic({ clipFiles = {}, musicFile = null, voz = null, clipSeg = {}, fotos = {} } = {}) {
   const fonts = mkdirp(path.join(PUBLIC, "fonts"));
   for (const f of readdirSync(FONTS_DIR).filter((x) => x.endsWith(".ttf"))) copyFileSync(path.join(FONTS_DIR, f), path.join(fonts, f));
   // Efectos de sonido (instagram/sfx, generados con scripts/make-sfx.mjs)
@@ -34,12 +34,12 @@ export function preparePublic({ clipFiles = {}, musicFile = null, voz = null, cl
     copyFileSync(file, path.join(RUNTIME, "clips", `${slot}.mp4`));
     clips[slot] = `runtime/clips/${slot}.mp4`;
   }
-  // Ilustraciones de escena (instagram/assets/ilustraciones, ver ilustraciones.mjs)
-  const ilus = {};
-  for (const [slot, file] of Object.entries(ilustraciones)) {
-    mkdirp(path.join(RUNTIME, "ilus"));
-    copyFileSync(path.join(ROOT, file), path.join(RUNTIME, "ilus", `${slot}.jpg`));
-    ilus[slot] = `runtime/ilus/${slot}.jpg`;
+  // Planos de fotografía real de competición (instagram/clips/biblioteca.json, ver biblioteca.mjs)
+  const fotosOut = {};
+  for (const [slot, file] of Object.entries(fotos)) {
+    mkdirp(path.join(RUNTIME, "fotos"));
+    copyFileSync(file, path.join(RUNTIME, "fotos", `${slot}.jpg`));
+    fotosOut[slot] = `runtime/fotos/${slot}.jpg`;
   }
   let music = null;
   if (musicFile) {
@@ -51,20 +51,20 @@ export function preparePublic({ clipFiles = {}, musicFile = null, voz = null, cl
     copyFileSync(voz.mp3, path.join(RUNTIME, "voz.mp3"));
     vozOut = { file: "runtime/voz.mp3", words: voz.words };
   }
-  return { clips, music, voz: vozOut, clipSeg, ilustraciones: ilus };
+  return { clips, music, voz: vozOut, clipSeg, fotos: fotosOut };
 }
 
-/** Ilustraciones de un guion: { "<i>": archivo, final: archivo } (solo las que ya existen en la caché) */
-export function ilustracionesDe(reel) {
-  if (!(reel.escenas || []).some((e) => e.ilustracion) && !reel.ilustracion_final) return {};
-  const bib = cargarBiblioteca();
+/** Planos reales de un guion: { "<i>": ruta local, final: ruta local }. Se bajan de nuestro bucket si faltan. */
+export async function fotosDe(reel) {
+  const planos = new Map(cargarBiblioteca().planos.map((p) => [p.id, p]));
   const out = {};
-  (reel.escenas || []).forEach((e, i) => {
-    const f = archivoIlustracion(e.ilustracion, bib);
-    if (f) out[String(i)] = f;
-  });
-  const fin = archivoIlustracion(reel.ilustracion_final, bib);
-  if (fin) out.final = fin;
+  const pedir = [...(reel.escenas || []).map((e, i) => [String(i), e.foto?.plano]), ["final", reel.foto_final?.plano]];
+  for (const [slot, id] of pedir) {
+    if (!id) continue;
+    const p = planos.get(id);
+    if (!p) throw new Error(`plano desconocido "${id}" (ver instagram/clips/biblioteca.json)`);
+    out[slot] = await planoLocal(p);
+  }
   return out;
 }
 
@@ -237,13 +237,8 @@ export async function renderReel(reelOrId, { outDir = OUT, fecha, soloRevisados 
   if (voz) console.log(`  voz: ${voz.words.voz}, ${voz.words.duracion} s`);
   // Segundos útiles de cada clip recortado (duración de la escena en el guion + 0,5 s)
   const clipSeg = Object.fromEntries(clipSlots(reel).map((s) => [s.clave, s.clip.tramo ?? s.duracion + 0.5]));
-  const ilustraciones = ilustracionesDe(reel);
-  const sinImagen = (reel.escenas || []).map((e, i) => (e.ilustracion && !ilustraciones[String(i)] ? `escena ${i + 1}` : null)).filter(Boolean);
-  // Una ilustración que falta o se rechazó en la revisión no bloquea la publicación: esa escena sale con fondo neutro
-  if (sinImagen.length) {
-    console.warn(`  Aviso: sin ilustración en ${sinImagen.join(", ")}. Esas escenas salen con fondo neutro.`);
-  }
-  const assets = preparePublic({ clipFiles, musicFile: track, voz, clipSeg, ilustraciones });
+  const fotos = await fotosDe(reel);
+  const assets = preparePublic({ clipFiles, musicFile: track, voz, clipSeg, fotos });
   // Con voz, la música se mezcla fuera de Remotion con ducking real (ver mezclar)
   const mezcla = voz && track ? { path: track.path, inicio: track.inicio || 0 } : null;
   if (mezcla) assets.mezclaExterna = true;

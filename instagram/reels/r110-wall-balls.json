@@ -145,20 +145,7 @@
       "texto": [
         "Error: talones arriba, balón lejos",
         "Lanzas con hombros y te fundes"
-      ],
-      "tecnica": {
-        "pose": "wall_ball",
-        "comparar": true,
-        "marcas": [
-          {
-            "tipo": "angulo",
-            "articulacion": "rodilla"
-          },
-          {
-            "tipo": "trayectoria"
-          }
-        ]
-      }
+      ]
     },
     {
       "duracion": 3,

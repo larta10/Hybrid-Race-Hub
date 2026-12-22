@@ -6,7 +6,6 @@ import { ROOT } from "./config.mjs";
 import { PILARES, fullCaption } from "./posts.mjs";
 import { scriptSeconds } from "../../../video/src/timeline.js";
 import { claveClip, variedadCola } from "./variedad.mjs";
-import { POSES } from "../../../video/src/poses.js";
 
 export const REELS_DIR = path.join(ROOT, "instagram/reels");
 const GRAFICAS = ["barras", "agrupadas", "linea", "area", "contador", "comparativa", "donut"];
@@ -121,15 +120,8 @@ export function validateReel(r, post) {
       req(s.duracion >= 2.5, `${n}: la fuente debe verse al menos 2,5 s`);
       checkFuente(s.fuente, n);
     }
-    if (s.tecnica) {
-      const t = s.tecnica;
-      req(i > 0, `${n}: el gancho nunca es el monigote (siempre vídeo real)`);
-      req(POSES[t.pose], `${n}: pose desconocida "${t.pose}" (ver video/src/poses.js)`);
-      req(s.clip?.sin_clip === true, `${n}: una escena de técnica no lleva clip (sin_clip: true)`);
-      req(typeof t.comparar === "boolean", `${n}: tecnica.comparar debe ser true o false`);
-      req(!t.comparar || POSES[t.pose]?.error, `${n}: la pose "${t.pose}" no tiene versión de error para comparar`);
-      req(!s.grafica, `${n}: una escena de técnica no lleva gráfica`);
-    }
+    // El monigote de técnica se retiró el 22-12-2026: solo fotografía y vídeo real (instagram/style-guide.md)
+    req(!s.tecnica?.pose, `${n}: monigote o pose dibujada (prohibido: solo fotografía y vídeo real)`);
     for (const m of s.musculo || []) {
       req(m.nombre, `${n}: músculo sin nombre`);
       if (m.clip) {

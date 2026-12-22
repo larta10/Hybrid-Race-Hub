@@ -1,0 +1,537 @@
+{
+ "hash": "e8df928c7996706f",
+ "voz": "edge-es-ES-AlvaroNeural",
+ "duracion": 29.648,
+ "segmentos": [
+  {
+   "tipo": "gancho",
+   "i": 0,
+   "desde": 0.0,
+   "voz_desde": 0.0,
+   "voz_hasta": 3.408,
+   "hasta": 3.658,
+   "transcripcion": "Jáirocs en España en dos mil veintisiete"
+  },
+  {
+   "tipo": "texto",
+   "i": 1,
+   "desde": 3.658,
+   "voz_desde": 3.658,
+   "voz_hasta": 11.682,
+   "hasta": 11.932,
+   "transcripcion": "Bilbao en febrero Madrid en marzo Y Málaga en abril"
+  },
+  {
+   "tipo": "texto",
+   "i": 2,
+   "desde": 11.932,
+   "voz_desde": 11.932,
+   "voz_hasta": 15.556,
+   "hasta": 15.806,
+   "transcripcion": "Barcelona y Valencia aún sin fecha"
+  },
+  {
+   "tipo": "texto",
+   "i": 3,
+   "desde": 15.806,
+   "voz_desde": 15.806,
+   "voz_hasta": 18.878,
+   "hasta": 19.128,
+   "transcripcion": "Y Bilbao ya tiene lista de espera"
+  },
+  {
+   "tipo": "conclusion",
+   "desde": 19.128,
+   "voz_desde": 19.128,
+   "voz_hasta": 21.528,
+   "hasta": 21.778,
+   "transcripcion": "Tres sedes con fecha"
+  },
+  {
+   "tipo": "aplicacion",
+   "desde": 21.778,
+   "voz_desde": 21.778,
+   "voz_hasta": 25.714,
+   "hasta": 25.964,
+   "transcripcion": "Si empiezas de cero cuenta doce semanas"
+  },
+  {
+   "tipo": "cierre",
+   "desde": 25.964,
+   "voz_desde": 25.964,
+   "voz_hasta": 28.148,
+   "hasta": 29.648,
+   "transcripcion": "Todo en la web"
+  }
+ ],
+ "frases": [
+  {
+   "seg": 0,
+   "desde": 0.0,
+   "hasta": 3.408,
+   "texto": "HYROX en España en dos mil veintisiete."
+  },
+  {
+   "seg": 1,
+   "desde": 3.658,
+   "hasta": 6.298,
+   "texto": "Bilbao, en febrero."
+  },
+  {
+   "seg": 1,
+   "desde": 6.578,
+   "hasta": 8.978,
+   "texto": "Madrid, en marzo."
+  },
+  {
+   "seg": 1,
+   "desde": 9.258,
+   "hasta": 11.682,
+   "texto": "Y Málaga, en abril."
+  },
+  {
+   "seg": 2,
+   "desde": 11.932,
+   "hasta": 15.556,
+   "texto": "Barcelona y Valencia, aún sin fecha."
+  },
+  {
+   "seg": 3,
+   "desde": 15.806,
+   "hasta": 18.878,
+   "texto": "Y Bilbao ya tiene lista de espera."
+  },
+  {
+   "seg": 4,
+   "desde": 19.128,
+   "hasta": 21.528,
+   "texto": "Tres sedes con fecha."
+  },
+  {
+   "seg": 5,
+   "desde": 21.778,
+   "hasta": 25.714,
+   "texto": "Si empiezas de cero, cuenta doce semanas."
+  },
+  {
+   "seg": 6,
+   "desde": 25.964,
+   "hasta": 28.148,
+   "texto": "Todo, en la web."
+  }
+ ],
+ "control": {
+  "frases_ok": 9,
+  "frases": 9,
+  "desfase_medio_ms": 0,
+  "detalle": [
+   {
+    "frase": 0,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 6,
+    "ok": true,
+    "coincidencia": 0.8571428571428571,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 1,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 3,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 2,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 3,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 3,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 4,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 4,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 1,
+    "emparejadas": 6,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 5,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 7,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 6,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 4,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 7,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 7,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 8,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 4,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   }
+  ]
+ },
+ "palabras": [
+  {
+   "w": "HYROX",
+   "desde": 0.1,
+   "hasta": 0.762,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "en",
+   "desde": 0.775,
+   "hasta": 0.863,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "España",
+   "desde": 0.875,
+   "hasta": 1.262,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "en",
+   "desde": 1.275,
+   "hasta": 1.375,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "dos",
+   "desde": 1.387,
+   "hasta": 1.55,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "mil",
+   "desde": 1.562,
+   "hasta": 1.712,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "veintisiete.",
+   "desde": 1.725,
+   "hasta": 2.925,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "Bilbao,",
+   "desde": 3.758,
+   "hasta": 4.377,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "en",
+   "desde": 4.647,
+   "hasta": 4.802,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "febrero.",
+   "desde": 4.815,
+   "hasta": 6.015,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "Madrid,",
+   "desde": 6.678,
+   "hasta": 7.181,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "en",
+   "desde": 7.425,
+   "hasta": 7.516,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "marzo.",
+   "desde": 7.529,
+   "hasta": 8.729,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "Y",
+   "desde": 9.359,
+   "hasta": 9.539,
+   "seg": 1,
+   "frase": 3
+  },
+  {
+   "w": "Málaga,",
+   "desde": 9.552,
+   "hasta": 9.99,
+   "seg": 1,
+   "frase": 3
+  },
+  {
+   "w": "en",
+   "desde": 10.183,
+   "hasta": 10.287,
+   "seg": 1,
+   "frase": 3
+  },
+  {
+   "w": "abril.",
+   "desde": 10.299,
+   "hasta": 11.499,
+   "seg": 1,
+   "frase": 3
+  },
+  {
+   "w": "Barcelona",
+   "desde": 12.032,
+   "hasta": 12.676,
+   "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "y",
+   "desde": 12.689,
+   "hasta": 12.749,
+   "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "Valencia,",
+   "desde": 12.749,
+   "hasta": 13.308,
+   "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "aún",
+   "desde": 13.553,
+   "hasta": 13.836,
+   "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "sin",
+   "desde": 13.849,
+   "hasta": 14.068,
+   "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "fecha.",
+   "desde": 14.081,
+   "hasta": 15.281,
+   "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "Y",
+   "desde": 15.907,
+   "hasta": 16.074,
+   "seg": 3,
+   "frase": 5
+  },
+  {
+   "w": "Bilbao",
+   "desde": 16.087,
+   "hasta": 16.474,
+   "seg": 3,
+   "frase": 5
+  },
+  {
+   "w": "ya",
+   "desde": 16.487,
+   "hasta": 16.68,
+   "seg": 3,
+   "frase": 5
+  },
+  {
+   "w": "tiene",
+   "desde": 16.693,
+   "hasta": 16.938,
+   "seg": 3,
+   "frase": 5
+  },
+  {
+   "w": "lista",
+   "desde": 16.951,
+   "hasta": 17.26,
+   "seg": 3,
+   "frase": 5
+  },
+  {
+   "w": "de",
+   "desde": 17.273,
+   "hasta": 17.35,
+   "seg": 3,
+   "frase": 5
+  },
+  {
+   "w": "espera.",
+   "desde": 17.363,
+   "hasta": 18.563,
+   "seg": 3,
+   "frase": 5
+  },
+  {
+   "w": "Tres",
+   "desde": 19.228,
+   "hasta": 19.547,
+   "seg": 4,
+   "frase": 6
+  },
+  {
+   "w": "sedes",
+   "desde": 19.56,
+   "hasta": 19.891,
+   "seg": 4,
+   "frase": 6
+  },
+  {
+   "w": "con",
+   "desde": 19.904,
+   "hasta": 20.095,
+   "seg": 4,
+   "frase": 6
+  },
+  {
+   "w": "fecha.",
+   "desde": 20.108,
+   "hasta": 21.308,
+   "seg": 4,
+   "frase": 6
+  },
+  {
+   "w": "Si",
+   "desde": 21.878,
+   "hasta": 22.191,
+   "seg": 5,
+   "frase": 7
+  },
+  {
+   "w": "empiezas",
+   "desde": 22.204,
+   "hasta": 22.633,
+   "seg": 5,
+   "frase": 7
+  },
+  {
+   "w": "de",
+   "desde": 22.646,
+   "hasta": 22.75,
+   "seg": 5,
+   "frase": 7
+  },
+  {
+   "w": "cero,",
+   "desde": 22.763,
+   "hasta": 23.141,
+   "seg": 5,
+   "frase": 7
+  },
+  {
+   "w": "cuenta",
+   "desde": 23.467,
+   "hasta": 23.779,
+   "seg": 5,
+   "frase": 7
+  },
+  {
+   "w": "doce",
+   "desde": 23.792,
+   "hasta": 24.079,
+   "seg": 5,
+   "frase": 7
+  },
+  {
+   "w": "semanas.",
+   "desde": 24.092,
+   "hasta": 25.292,
+   "seg": 5,
+   "frase": 7
+  },
+  {
+   "w": "Todo,",
+   "desde": 26.064,
+   "hasta": 26.431,
+   "seg": 6,
+   "frase": 8
+  },
+  {
+   "w": "en",
+   "desde": 26.721,
+   "hasta": 26.835,
+   "seg": 6,
+   "frase": 8
+  },
+  {
+   "w": "la",
+   "desde": 26.847,
+   "hasta": 26.936,
+   "seg": 6,
+   "frase": 8
+  },
+  {
+   "w": "web.",
+   "desde": 26.948,
+   "hasta": 28.148,
+   "seg": 6,
+   "frase": 8
+  }
+ ]
+}

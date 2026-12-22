@@ -1,41 +1,27 @@
 {
   "id": "q02-hyrox-donde-se-va-el-tiempo",
+  "version": 2,
   "fecha": "2026-12-23",
   "hora": "19:00",
   "tipo": "ciencia",
   "pilar": "entrenamiento",
-  "duracion_objetivo": 28,
-  "gancho": "En HYROX *gana* quien corre",
+  "duracion_objetivo": 25,
+  "gancho": "En HYROX el tiempo se va *corriendo*",
   "escenas": [
     {
       "duracion": 4,
       "clip": {
         "sin_clip": true
       },
-      "ilustracion": {
-        "clave": "carrera-pabellon"
-      },
-      "texto": []
+      "texto": [],
+      "foto": {
+        "plano": "salida-carrera-pabellon-abierto"
+      }
     },
     {
       "duracion": 4,
       "clip": {
         "sin_clip": true
-      },
-      "ilustracion": {
-        "clave": "sled-push"
-      },
-      "texto": [
-        "¿Fuerza o motor?"
-      ]
-    },
-    {
-      "duracion": 4,
-      "clip": {
-        "sin_clip": true
-      },
-      "ilustracion": {
-        "clave": "carrera-pabellon"
       },
       "texto": [],
       "grafica": {
@@ -55,6 +41,9 @@
           "unidad": "min"
         },
         "destacar": "a"
+      },
+      "foto": {
+        "plano": "salida-carrera-pabellon-cerrado"
       }
     },
     {
@@ -62,19 +51,19 @@
       "clip": {
         "sin_clip": true
       },
-      "ilustracion": {
-        "clave": "rodaje-calle"
-      },
       "texto": [
         "El VO2máx fue lo que",
         "más se asoció al tiempo final"
       ],
-      "fuente": "Brandt et al., 2025, Front Physiol"
+      "fuente": "Brandt et al., 2025, Front Physiol",
+      "foto": {
+        "plano": "pareja-carrera-pabellon-medio"
+      }
     }
   ],
   "conclusion": [
-    "Más motor,",
-    "*mejor* HYROX"
+    "El motor",
+    "*pesa* mucho"
   ],
   "aplicacion": [
     "Tres días de carrera por semana",
@@ -83,17 +72,16 @@
   ],
   "narracion": {
     "escenas": [
-      "En HYROX, el que gana no es el más fuerte.",
-      "Un estudio cronometró a once atletas en una simulación completa.",
-      "Pasaron unos cincuenta y un minutos corriendo y unos treinta y tres en las estaciones.",
-      "Y lo que más se relacionó con el tiempo final fue el consumo máximo de oxígeno, el motor."
+      "En HYROX, el tiempo se va sobre todo corriendo.",
+      "Once atletas: unos cincuenta y un minutos corriendo y treinta y tres en estaciones.",
+      "Y quienes tenían más motor tendían a acabar antes. Es una asociación, no prueba causa."
     ],
-    "conclusion": "Más motor, mejor carrera.",
-    "aplicacion": "Corre tres días por semana, mete series de un kilómetro y no abandones el fondo por las estaciones.",
-    "cierre": "Guárdalo para tu próximo bloque."
+    "conclusion": "El motor pesa mucho.",
+    "aplicacion": "Corre tres días por semana y no dejes el fondo.",
+    "cierre": "Guárdalo."
   },
-  "ilustracion_final": {
-    "clave": "carrera-pabellon"
+  "foto_final": {
+    "plano": "sendero-competicion-medio"
   },
   "tarjeta_final": {
     "titulo": "Guárdalo",

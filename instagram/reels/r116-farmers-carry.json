@@ -114,20 +114,7 @@
       "texto": [
         "Erguido, hombros atrás y abajo",
         "Pasos cortos y rápidos"
-      ],
-      "tecnica": {
-        "pose": "farmers_carry",
-        "comparar": false,
-        "marcas": [
-          {
-            "tipo": "espalda"
-          },
-          {
-            "tipo": "texto",
-            "texto": "Erguido, pasos cortos"
-          }
-        ]
-      }
+      ]
     },
     {
       "duracion": 3,
@@ -143,16 +130,7 @@
       "texto": [
         "Error: encorvado, hombros delante",
         "El agarre dura menos"
-      ],
-      "tecnica": {
-        "pose": "farmers_carry",
-        "comparar": true,
-        "marcas": [
-          {
-            "tipo": "espalda"
-          }
-        ]
-      }
+      ]
     },
     {
       "duracion": 3,

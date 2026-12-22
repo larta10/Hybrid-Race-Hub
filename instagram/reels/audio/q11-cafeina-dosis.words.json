@@ -1,0 +1,524 @@
+{
+ "hash": "78b5b9268f33d201",
+ "voz": "edge-es-ES-AlvaroNeural",
+ "duracion": 28.542,
+ "segmentos": [
+  {
+   "tipo": "gancho",
+   "i": 0,
+   "desde": 0.0,
+   "voz_desde": 0.0,
+   "voz_hasta": 4.504,
+   "hasta": 4.754,
+   "transcripcion": "Café antes de competir Cuánto"
+  },
+  {
+   "tipo": "grafica",
+   "i": 1,
+   "desde": 4.754,
+   "voz_desde": 4.754,
+   "voz_hasta": 11.786,
+   "hasta": 12.036,
+   "transcripcion": "La Sociedad Internacional de Nutrición Deportiva habla de tres a seis miligramos por kilo una hora antes"
+  },
+  {
+   "tipo": "texto",
+   "i": 2,
+   "desde": 12.036,
+   "voz_desde": 12.036,
+   "voz_hasta": 17.148,
+   "hasta": 17.398,
+   "transcripcion": "Y pruébalo antes en un entreno nunca por primera vez el día de la carrera"
+  },
+  {
+   "tipo": "conclusion",
+   "desde": 17.398,
+   "voz_desde": 17.398,
+   "voz_hasta": 20.038,
+   "hasta": 20.288,
+   "transcripcion": "Funciona con cabeza"
+  },
+  {
+   "tipo": "aplicacion",
+   "desde": 20.288,
+   "voz_desde": 20.288,
+   "voz_hasta": 24.92,
+   "hasta": 25.17,
+   "transcripcion": "Para setenta kilos de doscientos a cuatrocientos miligramos"
+  },
+  {
+   "tipo": "cierre",
+   "desde": 25.17,
+   "voz_desde": 25.17,
+   "voz_hasta": 27.042,
+   "hasta": 28.542,
+   "transcripcion": "Guárdalo"
+  }
+ ],
+ "frases": [
+  {
+   "seg": 0,
+   "desde": 0.0,
+   "hasta": 2.352,
+   "texto": "Café antes de competir."
+  },
+  {
+   "seg": 0,
+   "desde": 2.632,
+   "hasta": 4.504,
+   "texto": "¿Cuánto?"
+  },
+  {
+   "seg": 1,
+   "desde": 4.754,
+   "hasta": 11.786,
+   "texto": "La Sociedad Internacional de Nutrición Deportiva habla de tres a seis miligramos por kilo, una hora antes."
+  },
+  {
+   "seg": 2,
+   "desde": 12.036,
+   "hasta": 17.148,
+   "texto": "Y pruébalo antes en un entreno, nunca por primera vez el día de la carrera."
+  },
+  {
+   "seg": 3,
+   "desde": 17.398,
+   "hasta": 20.038,
+   "texto": "Funciona, con cabeza."
+  },
+  {
+   "seg": 4,
+   "desde": 20.288,
+   "hasta": 24.92,
+   "texto": "Para setenta kilos, de doscientos a cuatrocientos miligramos."
+  },
+  {
+   "seg": 5,
+   "desde": 25.17,
+   "hasta": 27.042,
+   "texto": "Guárdalo."
+  }
+ ],
+ "control": {
+  "frases_ok": 7,
+  "frases": 7,
+  "desfase_medio_ms": 0,
+  "detalle": [
+   {
+    "frase": 0,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 4,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 1,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 1,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 2,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 17,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 3,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 15,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 4,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 3,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 5,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 8,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 6,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 1,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   }
+  ]
+ },
+ "palabras": [
+  {
+   "w": "Café",
+   "desde": 0.1,
+   "hasta": 0.463,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "antes",
+   "desde": 0.475,
+   "hasta": 0.762,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "de",
+   "desde": 0.775,
+   "hasta": 0.838,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "competir.",
+   "desde": 0.85,
+   "hasta": 2.05,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "¿Cuánto?",
+   "desde": 2.732,
+   "hasta": 3.932,
+   "seg": 0,
+   "frase": 1
+  },
+  {
+   "w": "La",
+   "desde": 4.854,
+   "hasta": 5.117,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "Sociedad",
+   "desde": 5.13,
+   "hasta": 5.578,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "Internacional",
+   "desde": 5.591,
+   "hasta": 6.262,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "de",
+   "desde": 6.275,
+   "hasta": 6.354,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "Nutrición",
+   "desde": 6.367,
+   "hasta": 6.867,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "Deportiva",
+   "desde": 6.88,
+   "hasta": 7.433,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "habla",
+   "desde": 7.446,
+   "hasta": 7.657,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "de",
+   "desde": 7.67,
+   "hasta": 7.788,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "tres",
+   "desde": 7.801,
+   "hasta": 8.091,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "a",
+   "desde": 8.104,
+   "hasta": 8.17,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "seis",
+   "desde": 8.183,
+   "hasta": 8.446,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "miligramos",
+   "desde": 8.459,
+   "hasta": 8.999,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "por",
+   "desde": 9.012,
+   "hasta": 9.196,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "kilo,",
+   "desde": 9.209,
+   "hasta": 9.564,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "una",
+   "desde": 9.867,
+   "hasta": 10.038,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "hora",
+   "desde": 10.051,
+   "hasta": 10.249,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "antes.",
+   "desde": 10.262,
+   "hasta": 11.462,
+   "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "Y",
+   "desde": 12.137,
+   "hasta": 12.304,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "pruébalo",
+   "desde": 12.317,
+   "hasta": 12.742,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "antes",
+   "desde": 12.755,
+   "hasta": 13.09,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "en",
+   "desde": 13.103,
+   "hasta": 13.206,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "un",
+   "desde": 13.219,
+   "hasta": 13.309,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "entreno,",
+   "desde": 13.322,
+   "hasta": 13.786,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "nunca",
+   "desde": 14.096,
+   "hasta": 14.366,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "por",
+   "desde": 14.379,
+   "hasta": 14.547,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "primera",
+   "desde": 14.559,
+   "hasta": 14.894,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "vez",
+   "desde": 14.907,
+   "hasta": 15.126,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "el",
+   "desde": 15.139,
+   "hasta": 15.242,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "día",
+   "desde": 15.255,
+   "hasta": 15.436,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "de",
+   "desde": 15.449,
+   "hasta": 15.526,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "la",
+   "desde": 15.539,
+   "hasta": 15.629,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "carrera.",
+   "desde": 15.642,
+   "hasta": 16.842,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "Funciona,",
+   "desde": 17.498,
+   "hasta": 18.187,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "con",
+   "desde": 18.416,
+   "hasta": 18.608,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "cabeza.",
+   "desde": 18.62,
+   "hasta": 19.82,
+   "seg": 3,
+   "frase": 4
+  },
+  {
+   "w": "Para",
+   "desde": 20.388,
+   "hasta": 20.661,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "setenta",
+   "desde": 20.674,
+   "hasta": 21.117,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "kilos,",
+   "desde": 21.13,
+   "hasta": 21.547,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "de",
+   "desde": 21.794,
+   "hasta": 21.898,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "doscientos",
+   "desde": 21.911,
+   "hasta": 22.458,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "a",
+   "desde": 22.471,
+   "hasta": 22.531,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "cuatrocientos",
+   "desde": 22.536,
+   "hasta": 23.227,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "miligramos.",
+   "desde": 23.24,
+   "hasta": 24.44,
+   "seg": 4,
+   "frase": 5
+  },
+  {
+   "w": "Guárdalo.",
+   "desde": 25.27,
+   "hasta": 26.47,
+   "seg": 5,
+   "frase": 6
+  }
+ ]
+}
