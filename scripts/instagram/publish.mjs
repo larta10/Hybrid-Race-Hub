@@ -13,10 +13,11 @@ import { loadReels, reelReady, calendarReady } from "./lib/reels.mjs";
 import { renderPost } from "./render.mjs";
 import { sendReserveEmail } from "./lib/reserve.mjs";
 import { enviarAlerta } from "./lib/alertas.mjs";
-import { reelDeHoy, diasDeCola } from "./lib/cola.mjs";
+import { reelDeHoy, loadQueue, diasDeCola } from "./lib/cola.mjs";
+import { publicable, notaReel, NOTA_MINIMA } from "./qa-visual.mjs";
 import { tokenVigente } from "./token.mjs";
 
-const VIDEO_DAYS_KEPT = 14;
+const VIDEO_DAYS_KEPT = 7;
 const REEL_TIMEOUT_MIN = 15;
 
 const DRY_RUN = String(process.env.DRY_RUN || "").toLowerCase() === "true";
@@ -213,7 +214,7 @@ Se intenta publicar un carrusel en su lugar.`, { dryRun: DRY_RUN });
   }
 }
 
-/** Borra del bucket los vídeos de reels/{fecha}/ con más de 14 días */
+/** Borra del bucket los vídeos de reels/{fecha}/ con más de 7 días */
 async function cleanupOldVideos() {
   const limite = addDays(TODAY, -VIDEO_DAYS_KEPT);
   const { data: dias, error } = await db.storage.from(STORAGE_BUCKET).list("reels", { limit: 1000 });
@@ -313,7 +314,15 @@ async function main() {
   const posts = loadPosts();
 
   // ---- 1. Cola diaria de Reels ----
-  const qreel = reelDeHoy(TODAY, done);
+  // v2: un Reel con nota < 8 (scripts/instagram/qa-visual.mjs) no se publica. Sale el siguiente de la cola que sí
+  // la tenga (de los próximos 7 días), y el apartado vuelve a su sitio cuando se arregle. Ningún día sin publicar.
+  let qreel = reelDeHoy(TODAY, done);
+  if (qreel && !publicable(qreel)) {
+    const n = notaReel(qreel);
+    console.log(`Reel ${qreel.id} con nota ${n.nota} (${n.fuente}): no se publica en la versión nueva`);
+    await enviarAlerta(`${qreel.id} no llega a ${NOTA_MINIMA}`, `El Reel programado para ${qreel.fecha} tiene nota ${n.nota} (${n.fuente}): ${n.auto.problemas.join("; ") || n.comentario || "revisión a ojo"}. Hoy sale el siguiente que esté bien.`, { dryRun: DRY_RUN });
+    qreel = loadQueue().find((r) => !done.has(r.id) && r.fecha > TODAY && r.fecha <= addDays(TODAY, 7) && publicable(r)) || null;
+  }
   const quedan = diasDeCola(TODAY, done);
   if (quedan <= 5 && DOW === 0) await enviarAlerta(`quedan ${quedan} días de Reels en la cola`, `La cola de instagram/queue se acaba en ${quedan} días. Genera la siguiente tanda con scripts/instagram/build-queue.mjs.`, { dryRun: DRY_RUN });
   if (qreel) {

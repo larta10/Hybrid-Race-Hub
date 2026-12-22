@@ -1,0 +1,99 @@
+name: Instagram control nocturno
+
+# Cada noche, antes de que toquen: renderiza los Reels de los próximos 3 días, les pasa el control de calidad visual
+# (scripts/instagram/qa-visual.mjs: «¿parece grabado por un profesional en una competición?», nota mínima 8),
+# avisa por email de los que no llegan y borra de Storage lo generado hace más de 7 días.
+# No publica nada ni toca la cola: si un Reel no llega a 8, publish.mjs saca ese día el siguiente que esté bien.
+on:
+  schedule:
+    - cron: "30 1 * * *" # 2:30 de Madrid en invierno, 3:30 en verano
+  workflow_dispatch:
+    inputs:
+      proximos:
+        description: "Cuántos días de cola revisar"
+        type: string
+        default: "3"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: instagram-nocturno
+  cancel-in-progress: true
+
+jobs:
+  control:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Dependencias de sistema para el render de vídeo
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libnss3 libdbus-1-3 libatk1.0-0 libgbm-dev libasound2t64 \
+            libxrandr2 libxkbcommon-dev libxfixes3 libxcomposite1 libxdamage1 libatk-bridge2.0-0 libcups2
+
+      - name: Caché de dependencias de vídeo
+        id: video-deps
+        uses: actions/cache@v4
+        with:
+          path: video/node_modules
+          key: video-deps-${{ runner.os }}-${{ hashFiles('video/package-lock.json') }}
+
+      - name: Instalar dependencias de vídeo
+        if: steps.video-deps.outputs.cache-hit != 'true'
+        working-directory: video
+        run: npm ci
+
+      - name: Caché de planos reales
+        uses: actions/cache@v4
+        with:
+          path: video/cache/biblioteca
+          key: biblioteca-${{ hashFiles('instagram/clips/biblioteca.json') }}
+
+      - name: Render de los próximos días
+        continue-on-error: true
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          N: ${{ inputs.proximos || '3' }}
+        run: |
+          mkdir -p qa
+          hoy=$(TZ=Europe/Madrid date +%F)
+          ids=$(node -e '
+            const fs=require("fs");const hoy=process.argv[1],n=+process.argv[2];
+            const q=fs.readdirSync("instagram/queue").filter(f=>/^q\d+.*\.json$/.test(f)).map(f=>JSON.parse(fs.readFileSync("instagram/queue/"+f,"utf8")));
+            console.log(q.filter(r=>r.fecha>=hoy&&r.version===2).sort((a,b)=>a.fecha<b.fecha?-1:1).slice(0,n).map(r=>r.id).join(" "))' "$hoy" "$N")
+          echo "Revisión: $ids"
+          for id in $ids; do (cd video && node scripts/render.mjs "$id" --out=../qa) || echo "::warning::falló el render de $id"; done
+
+      - name: Control de calidad visual y aviso
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          FFMPEG_PATH: /usr/bin/ffmpeg
+        run: node scripts/instagram/qa-visual.mjs --proximos=${{ inputs.proximos || '3' }} --video=qa --hoja --alerta
+
+      - name: Hojas de control
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: qa-visual
+          path: qa/*-hoja.jpg
+          retention-days: 7
+          if-no-files-found: ignore
+
+      - name: Limpieza de Storage (más de 7 días)
+        if: always()
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: node scripts/instagram/limpiar-storage.mjs --dias=7

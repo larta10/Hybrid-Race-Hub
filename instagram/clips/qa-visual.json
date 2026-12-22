@@ -1,0 +1,34 @@
+{
+  "revisiones": {
+    "q02-hyrox-donde-se-va-el-tiempo": {
+      "nota": 8,
+      "hash": "29ecf6a110ab",
+      "fecha": "2026-12-22",
+      "comentario": "Pabellón real en todo el reel, gancho fuerte, gráfica legible; final sobre fondo oscuro"
+    },
+    "q03-hyrox-espana-2027": {
+      "nota": 8,
+      "hash": "003006faf63c",
+      "fecha": "2026-12-22",
+      "comentario": "Fotos reales de competición, sedes y fechas en pantalla; repite dos planos"
+    },
+    "q05-fuerza-economia-carrera": {
+      "nota": 8,
+      "hash": "0d738a273431",
+      "fecha": "2026-12-22",
+      "comentario": "Fotos reales, gráfica clara, sacos en competición"
+    },
+    "q08-remo-1000-metros": {
+      "nota": 8.5,
+      "hash": "e0c40dc0b5ce",
+      "fecha": "2026-12-22",
+      "comentario": "Remo real en campeonato; congelado con línea y ángulo legible"
+    },
+    "q25-sled-push-postura": {
+      "nota": 7,
+      "hash": "034b3f8036d1",
+      "fecha": "2026-12-22",
+      "comentario": "Mismo plano de trineo todo el reel: pide metraje propio"
+    }
+  }
+}
