@@ -1,5 +1,5 @@
 // Artículo: plan de 12 semanas para la primera HYROX. Formato y pesos según hyrox.com (verificado 15-10-2026).
-export default {
+const article = {
   slug: "plan-entrenamiento-hyrox-12-semanas",
   title: "Plan de entrenamiento HYROX de 12 semanas para tu primera carrera",
   metaTitle: "Plan de entrenamiento HYROX de 12 semanas para principiantes (tabla por semanas)",
@@ -114,3 +114,5 @@ export default {
 <div data-block="faq"></div>
 `,
 };
+
+export default article;

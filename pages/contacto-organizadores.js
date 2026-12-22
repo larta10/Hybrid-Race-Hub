@@ -3,6 +3,7 @@ import { trackContactSubmit } from "../lib/track";
 import Head from "next/head";
 
 import { SITE_URL, breadcrumbLd, ROBOTS_INDEX } from "../lib/site";
+import Link from "next/link";
 const INITIAL_FORM = { nombre: "", email: "", tipo: "", mensaje: "" };
 
 export default function ContactOrganizers() {
@@ -127,6 +128,7 @@ export default function ContactOrganizers() {
           line-height: 1.7;
         }
         .contact-sub strong { color: var(--text); font-weight: 600; }
+        .contact-sub a { color: var(--text); text-decoration: underline; text-underline-offset: 3px; }
         .contact-email { margin-top: 1.5rem; }
         .contact-email a {
           font-family: var(--font-mono);
@@ -246,7 +248,7 @@ export default function ContactOrganizers() {
       `}</style>
 
       <div className="contact-page">
-        <a href="/" className="back-link">← Volver al calendario</a>
+        <Link href="/" className="back-link">← Volver al calendario</Link>
 
         <header className="contact-hero">
           <p className="contact-eyebrow">Colaboraciones</p>
@@ -257,7 +259,7 @@ export default function ContactOrganizers() {
           <p className="contact-sub">
             Publicamos gratis carreras híbridas, HYROX-like, DEKA, ligas de box y carreras de obstáculos que se celebren en España, y centros con
             material para prepararlas. Cuéntanos nombre, fecha, sede y enlace de inscripción: la comprobamos en tu web y te mandamos el enlace de su ficha.
-            En la <a href="/organizadores">página de organizadores</a> tienes cómo funciona y el sello «Carrera verificada» para tu web.
+            En la <Link href="/organizadores">página de organizadores</Link> tienes cómo funciona y el sello «Carrera verificada» para tu web.
           </p>
           <p className="contact-email">
             <a href="mailto:hola@hybridracehub.com">hola@hybridracehub.com</a>
@@ -349,7 +351,7 @@ export default function ContactOrganizers() {
                 "Enviar mensaje →"
               )}
             </button>
-            <p className="form-privacy"><strong>Protección de datos.</strong> Responsable: Hybrid Race Hub. Finalidad: responder a tu mensaje y, si nos lo pides, publicar tu carrera o tu centro. Base legal: tu consentimiento. No cedemos tus datos. Puedes ejercer tus derechos en hola@hybridracehub.com. Más información en la <a href="/privacidad">política de privacidad</a>.</p>
+            <p className="form-privacy"><strong>Protección de datos.</strong> Responsable: Hybrid Race Hub. Finalidad: responder a tu mensaje y, si nos lo pides, publicar tu carrera o tu centro. Base legal: tu consentimiento. No cedemos tus datos. Puedes ejercer tus derechos en hola@hybridracehub.com. Más información en la <Link href="/privacidad">política de privacidad</Link>.</p>
           </form>
         </section>
 
@@ -363,7 +365,7 @@ export default function ContactOrganizers() {
           </ol>
           <p>
             Para centros: necesitamos nombre, dirección, web o Instagram y qué material tenéis (trineo, SkiErg, remo, wall balls).
-            Aparecéis en el <a href="/centros-entrenamiento">directorio de centros</a> y en la página de vuestra ciudad, también gratis.
+            Aparecéis en el <Link href="/centros-entrenamiento">directorio de centros</Link> y en la página de vuestra ciudad, también gratis.
           </p>
         </section>
       </div>

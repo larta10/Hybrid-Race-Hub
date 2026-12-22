@@ -384,12 +384,12 @@ export default function CalculadoraHyrox() {
         <p>
           Lo útil no es el total, sino ver dónde se te va el tiempo. Si tus kilómetros 5 a 8 son más de 30 segundos más lentos que los primeros, te falta
           correr cansado; si una estación se come más del doble que las demás, es la que toca entrenar. Los pesos de la tabla son los de la categoría Open;
-          en Pro suben, y los tienes todos en <a href="/blog/que-es-hyrox">qué es HYROX</a>.
+          en Pro suben, y los tienes todos en <Link href="/blog/que-es-hyrox">qué es HYROX</Link>.
         </p>
         <p>
-          Con el tiempo objetivo claro, elige sede en el <a href="/blog/calendario-hyrox-espana-2027">calendario HYROX España 2027</a> y deja que el
-          <a href="/plan-entrenamiento-hyrox"> plan de entrenamiento gratis</a> reparta las semanas que faltan. Para el trineo y el SkiErg, busca
-          un <a href="/centros-entrenamiento">gimnasio o centro HYROX</a> cerca de casa.
+          Con el tiempo objetivo claro, elige sede en el <Link href="/blog/calendario-hyrox-espana-2027">calendario HYROX España 2027</Link> y deja que el
+          <Link href="/plan-entrenamiento-hyrox"> plan de entrenamiento gratis</Link> reparta las semanas que faltan. Para el trineo y el SkiErg, busca
+          un <Link href="/centros-entrenamiento">gimnasio o centro HYROX</Link> cerca de casa.
         </p>
       </section>
     </>

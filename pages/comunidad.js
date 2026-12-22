@@ -3,6 +3,7 @@ import Head from "next/head";
 import { SUPABASE_URL, ANON_KEY } from "../lib/shared";
 
 import { SITE_URL, breadcrumbLd } from "../lib/site";
+import Link from "next/link";
 const CATEGORIES = ["Todos", "Guías OCR", "Equipamiento", "Noticias"];
 
 export default function Comunidad() {
@@ -143,7 +144,7 @@ export default function Comunidad() {
       `}</style>
 
       <div className="comunidad-page">
-        <a href="/" className="back-link">← Volver al calendario</a>
+        <Link href="/" className="back-link">← Volver al calendario</Link>
 
         <header className="comunidad-header">
           <p className="comunidad-eyebrow">Comunidad</p>
@@ -172,7 +173,9 @@ export default function Comunidad() {
           <div className="articles-grid">
             {filtered.map(art => (
               <a key={art.id} href={`/comunidad/${art.slug}`} className="article-card">
+                {/* Portadas subidas por usuarios desde cualquier dominio: sin optimizador */}
                 {art.cover_image_url && (
+                  // eslint-disable-next-line @next/next/no-img-element
                   <img src={art.cover_image_url} alt={art.title} className="article-image" loading="lazy" />
                 )}
                 <div className="article-content">

@@ -15,6 +15,7 @@ import CENTROS from "../../lib/centros-entrenamiento.json";
 import { CENTER_CITIES } from "../../lib/center-cities";
 import { monthsWithCounts } from "../../lib/calendar-months";
 
+import Link from "next/link";
 export async function getStaticPaths() {
   return { paths: HYBRID_CITIES.map(c => ({ params: { ciudad: c.slug } })), fallback: false };
 }
@@ -164,7 +165,7 @@ export default function CiudadPage(props) {
   useEffect(() => {
     track("city_page_view", { city_name: city.name, city_slug: city.slug, races_count: races.length });
     trackRegionView(city.slug);
-  }, [city.slug]);
+  }, [city.slug]); // eslint-disable-line react-hooks/exhaustive-deps -- una vista por página, no por cambio de datos
 
   const events = races.map(r => raceEventSchema(r, SITE_URL)).filter(Boolean).map(e => ({ "@context": "https://schema.org", ...e }));
   const schema = [
@@ -229,7 +230,7 @@ export default function CiudadPage(props) {
             <p>
               Ciudades con centros para entrenar {city.en}:{" "}
               {centerCities.map((cc, i) => <span key={cc.slug}>{i > 0 && " · "}<a href={`/centros-entrenamiento/${cc.slug}`}>{cc.name}</a> ({cc.count})</span>)}.
-              Y si ya tienes carrera, el <a href="/plan-entrenamiento-hyrox">plan de entrenamiento gratis</a> te da las semanas que faltan.
+              Y si ya tienes carrera, el <Link href="/plan-entrenamiento-hyrox">plan de entrenamiento gratis</Link> te da las semanas que faltan.
             </p>
           )}
 
@@ -247,8 +248,8 @@ export default function CiudadPage(props) {
               </p>
               {nearbyRaces.length
                 ? <RaceList races={nearbyRaces} pageUrl={url} showRegion />
-                : <p>Tampoco hay fechas en las zonas de alrededor. Tienes todas las de España ({totalSpain}) en el <a href="/calendario">calendario completo</a>.</p>}
-              <p>¿Organizas una carrera {city.en}? <a href="/contacto-organizadores">Envíanos la fecha</a> y la publicamos gratis.</p>
+                : <p>Tampoco hay fechas en las zonas de alrededor. Tienes todas las de España ({totalSpain}) en el <Link href="/calendario">calendario completo</Link>.</p>}
+              <p>¿Organizas una carrera {city.en}? <Link href="/contacto-organizadores">Envíanos la fecha</Link> y la publicamos gratis.</p>
             </>
           )}
           {pastRaces.length > 0 && (
@@ -276,7 +277,7 @@ export default function CiudadPage(props) {
                   </li>
                 ))}
               </ul>
-              {centersTotal > centers.length && <p><a href="/centros-entrenamiento">Ver los {centersTotal} centros en el directorio →</a></p>}
+              {centersTotal > centers.length && <p><Link href="/centros-entrenamiento">Ver los {centersTotal} centros en el directorio →</Link></p>}
               {centerCities.length > 0 && (
                 <p>
                   Por ciudad:{" "}
@@ -287,7 +288,7 @@ export default function CiudadPage(props) {
               )}
             </>
           ) : (
-            <p>Aún no tenemos centros registrados aquí. Busca por código postal en el <a href="/centros-entrenamiento">directorio de centros</a> o escríbenos si quieres que añadamos el tuyo.</p>
+            <p>Aún no tenemos centros registrados aquí. Busca por código postal en el <Link href="/centros-entrenamiento">directorio de centros</Link> o escríbenos si quieres que añadamos el tuyo.</p>
           )}
 
           <h2 id="cerca">Carreras híbridas cerca de {city.name}</h2>
@@ -299,13 +300,13 @@ export default function CiudadPage(props) {
             ))}
           </ul>
           <p>
-            Tienes todas las fechas de España en el <a href="/">calendario de carreras híbridas</a>.
-            Si es tu primera, empieza por la guía <a href="/que-es-una-carrera-hibrida">qué es una carrera híbrida</a>: formatos, las 8 estaciones de HYROX y cómo prepararla.
-            Y para el material, las guías de <a href="/productos/zapatillas-hyrox">zapatillas HYROX</a> y <a href="/productos/zapatillas-trail">zapatillas de trail para OCR</a>.
+            Tienes todas las fechas de España en el <Link href="/">calendario de carreras híbridas</Link>.
+            Si es tu primera, empieza por la guía <Link href="/que-es-una-carrera-hibrida">qué es una carrera híbrida</Link>: formatos, las 8 estaciones de HYROX y cómo prepararla.
+            Y para el material, las guías de <Link href="/productos/zapatillas-hyrox">zapatillas HYROX</Link> y <Link href="/productos/zapatillas-trail">zapatillas de trail para OCR</Link>.
           </p>
           <p>
-            Para preparar tu carrera: <a href="/blog/carreras-hibridas-principiantes-primera-prueba">cómo elegir tu primera prueba</a>,{" "}
-            <a href="/blog/que-es-hyrox">qué es HYROX y cómo inscribirte</a> y el <a href="/blog/plan-entrenamiento-hyrox-12-semanas">plan de entrenamiento de 12 semanas</a>.
+            Para preparar tu carrera: <Link href="/blog/carreras-hibridas-principiantes-primera-prueba">cómo elegir tu primera prueba</Link>,{" "}
+            <Link href="/blog/que-es-hyrox">qué es HYROX y cómo inscribirte</Link> y el <Link href="/blog/plan-entrenamiento-hyrox-12-semanas">plan de entrenamiento de 12 semanas</Link>.
           </p>
 
           <h2 id="faq">Preguntas frecuentes sobre carreras híbridas en {city.name}</h2>

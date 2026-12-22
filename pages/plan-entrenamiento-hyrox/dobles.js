@@ -3,6 +3,7 @@
 import PlanLanding from "../../components/plan/PlanLanding";
 import PartnerBuscarPareja from "../../components/PartnerBuscarPareja";
 
+import Link from "next/link";
 const FAQS = [
   { q: "¿En dobles se corre la mitad?", a: "No. Los dos corréis juntos los ocho kilómetros. Lo que se reparte es el trabajo de las estaciones: mientras uno empuja, rema o lanza, el otro descansa, y os podéis turnar las veces que queráis." },
   { q: "¿Cómo repartimos las estaciones?", a: "Por puntos fuertes y en bloques cortos. Quien mejor empuja lleva más metros de trineo; quien mejor rema, más metros de remo. En las largas, como el SkiErg o las wall balls, funcionan mejor muchos turnos cortos que dos largos: cambiad antes de que el ritmo caiga." },
@@ -54,7 +55,7 @@ export default function PlanHyroxDobles() {
       </div>
       <p>
         Es un punto de partida, no una regla: probadlo en entrenamiento y ajustad. Los pesos de dobles son los de la categoría Open; los tienes en{" "}
-        <a href="/blog/que-es-hyrox">qué es HYROX</a>.
+        <Link href="/blog/que-es-hyrox">qué es HYROX</Link>.
       </p>
 
       <h2 id="ritmo">El ritmo lo pone quien corre más despacio</h2>
@@ -84,10 +85,10 @@ export default function PlanHyroxDobles() {
       <h2 id="mas">Para seguir</h2>
       <p>
         Si dudáis entre dobles, relevos o individual, en{" "}
-        <a href="/blog/formato-individual-parejas-mixtas-equipo">individual, parejas, mixtas o equipo</a> está cómo funciona cada formato. Si para uno de los dos
-        es la primera carrera, mirad el <a href="/plan-entrenamiento-hyrox/principiantes">plan para principiantes</a>. La explicación de las fases y de cada
-        estación está en la página del <a href="/plan-entrenamiento-hyrox">plan de entrenamiento HYROX</a>, y las fechas, en el{" "}
-        <a href="/blog/calendario-hyrox-espana-2027">calendario HYROX de España</a>.
+        <Link href="/blog/formato-individual-parejas-mixtas-equipo">individual, parejas, mixtas o equipo</Link> está cómo funciona cada formato. Si para uno de los dos
+        es la primera carrera, mirad el <Link href="/plan-entrenamiento-hyrox/principiantes">plan para principiantes</Link>. La explicación de las fases y de cada
+        estación está en la página del <Link href="/plan-entrenamiento-hyrox">plan de entrenamiento HYROX</Link>, y las fechas, en el{" "}
+        <Link href="/blog/calendario-hyrox-espana-2027">calendario HYROX de España</Link>.
       </p>
     </PlanLanding>
   );

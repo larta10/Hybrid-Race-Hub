@@ -7,6 +7,7 @@ import { SITE_URL, SITE_EMAIL, pageTitle, breadcrumbLd, ROBOTS_INDEX } from "../
 import { fetchUpcomingRaces } from "../lib/races-server";
 import { fechaLarga } from "../lib/dates";
 
+import Link from "next/link";
 const PATH = "/organizadores";
 
 export async function getStaticProps() {
@@ -58,8 +59,8 @@ export default function Organizadores({ races }) {
 
           <h2 id="anadir">Cómo añadir tu carrera</h2>
           <ol>
-            <li>Mándanos el nombre, la fecha, la sede y el enlace de inscripción desde el <a href="/contacto-organizadores#contact-form">formulario para organizadores</a> o a <a href={`mailto:${SITE_EMAIL}`}>{SITE_EMAIL}</a>.</li>
-            <li>La comprobamos en tu web como hacemos con todas: fecha, sede, inscripción y precio (<a href="/como-verificamos-las-carreras">cómo verificamos las carreras</a>).</li>
+            <li>Mándanos el nombre, la fecha, la sede y el enlace de inscripción desde el <Link href="/contacto-organizadores#contact-form">formulario para organizadores</Link> o a <a href={`mailto:${SITE_EMAIL}`}>{SITE_EMAIL}</a>.</li>
+            <li>La comprobamos en tu web como hacemos con todas: fecha, sede, inscripción y precio (<Link href="/como-verificamos-las-carreras">cómo verificamos las carreras</Link>).</li>
             <li>Te respondemos con el enlace de la ficha, normalmente en 48 horas. Si cambias fecha o precio, avísanos y lo actualizamos.</li>
           </ol>
           <p>No cobramos por aparecer ni vendemos dorsales: el botón de inscripción lleva siempre a tu web.</p>
@@ -69,7 +70,9 @@ export default function Organizadores({ races }) {
             Si tu carrera ya está en el calendario, puedes poner este sello en tu web. Enlaza a la ficha de tu carrera, donde los atletas ven la fecha,
             la sede, cómo prepararla y dónde entrenar cerca. Es un SVG de menos de 1 KB y no carga nada más.
           </p>
-          <p><img src="/sello-carrera-verificada.svg" width="240" height="64" alt="Carrera verificada en Hybrid Race Hub" /></p>
+          <p>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src="/sello-carrera-verificada.svg" width="240" height="64" alt="Carrera verificada en Hybrid Race Hub" /></p>
           {races.length > 0 ? (
             <>
               <label className="org-label" htmlFor="org-race">Elige tu carrera</label>
@@ -82,7 +85,7 @@ export default function Organizadores({ races }) {
           ) : (
             <pre className="org-code"><code>{snippet("nombre-de-tu-carrera-2027")}</code></pre>
           )}
-          <p>¿Tu carrera no está en la lista? Envíala primero desde el <a href="/contacto-organizadores#contact-form">formulario</a>.</p>
+          <p>¿Tu carrera no está en la lista? Envíala primero desde el <Link href="/contacto-organizadores#contact-form">formulario</Link>.</p>
         </div>
       </article>
     </PageShell>

@@ -2,7 +2,7 @@
 // Formatos tomados de las guías ya verificadas del sitio (que-es-hyrox, que-es-hurbax, que-es-el-hyatlon)
 // y de las webs oficiales hurbax.com, hyatlon.org y hybrid-day.com (consultadas el 27-10-2026). Fechas y precios de 2027
 // actualizados el 22-12-2026 con la tabla races (verificada en las webs oficiales).
-export default {
+const article = {
   slug: "hyrox-vs-carrera-hibrida-diferencias",
   title: "HYROX vs carrera híbrida: ¿es lo mismo? Diferencias con DEKA, Spartan y OCR",
   metaTitle: "¿HYROX es lo mismo que una carrera híbrida? Diferencias",
@@ -101,3 +101,5 @@ export default {
 <div data-block="faq"></div>
 `,
 };
+
+export default article;

@@ -1,7 +1,7 @@
 // Guía: Hyatlón. Datos verificados el 15-10-2026 en hyatlon.org (formatos, modalidades, sedes)
 // y en triatlon.org (aprobación por la FETRI y papel de World Triathlon). Actualizado el 22-12-2026 con las seis sedes
 // de 2027 y las tarifas por tramos que publica hyatlon.org (ficha de Sevilla 2027).
-export default {
+const article = {
   slug: "que-es-el-hyatlon",
   title: "Qué es el Hyatlón: formatos H6 y H8, estaciones y calendario",
   metaTitle: "Hyatlón: qué es, formatos H6 y H8 y próximas pruebas",
@@ -119,3 +119,5 @@ export default {
 <div data-block="faq"></div>
 `,
 };
+
+export default article;

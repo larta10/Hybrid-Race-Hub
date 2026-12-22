@@ -2,6 +2,7 @@
    La tabla fija sesión a sesión sigue en /blog/plan-entrenamiento-hyrox-12-semanas (intención distinta: leer un plan cerrado). */
 import PlanLanding from "../../components/plan/PlanLanding";
 
+import Link from "next/link";
 const FAQS = [
   { q: "¿Por qué 12 semanas y no 8 o 16?", a: "Porque es lo mínimo en lo que caben las cuatro fases enteras, dos semanas de descarga y dos de taper. Con 8 semanas se recorta la base; con 16 se alarga, que viene bien si empiezas de cero, pero no cambia la estructura." },
   { q: "¿Cuándo tengo que empezar?", a: "Doce semanas antes del día de la carrera. Si pones la fecha en el generador, lo calcula solo y cada sesión sale con su día. Si faltan más de doce semanas, el plan se alarga; no hace falta esperar." },
@@ -86,11 +87,11 @@ export default function PlanHyrox12Semanas() {
       <h2 id="tabla-fija">Si prefieres una tabla fija</h2>
       <p>
         Hay quien quiere leer el plan entero antes de empezar. Para eso está el artículo del{" "}
-        <a href="/blog/plan-entrenamiento-hyrox-12-semanas">plan HYROX de 12 semanas para tu primera carrera</a>: una tabla cerrada de cuatro días, con las
+        <Link href="/blog/plan-entrenamiento-hyrox-12-semanas">plan HYROX de 12 semanas para tu primera carrera</Link>: una tabla cerrada de cuatro días, con las
         series de cada martes y el combinado de cada jueves. Si es tu primera vez, mira también el{" "}
-        <a href="/plan-entrenamiento-hyrox/principiantes">plan para principiantes</a>; y la explicación completa de las fases y las estaciones está en la
-        página del <a href="/plan-entrenamiento-hyrox">plan de entrenamiento HYROX</a>. Para elegir fecha, el{" "}
-        <a href="/blog/calendario-hyrox-espana-2027">calendario HYROX de España</a>.
+        <Link href="/plan-entrenamiento-hyrox/principiantes">plan para principiantes</Link>; y la explicación completa de las fases y las estaciones está en la
+        página del <Link href="/plan-entrenamiento-hyrox">plan de entrenamiento HYROX</Link>. Para elegir fecha, el{" "}
+        <Link href="/blog/calendario-hyrox-espana-2027">calendario HYROX de España</Link>.
       </p>
     </PlanLanding>
   );

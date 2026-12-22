@@ -13,8 +13,8 @@ import { hubModalities } from "../lib/modalities";
 import { monthsWithCounts } from "../lib/calendar-months";
 import { HYBRID_CITIES, CITY_BY_SLUG, raceMatchesCity } from "../lib/hybrid-cities";
 import { fechaLarga } from "../lib/dates";
+import Link from "next/link";
 import {
-
   InstagramIcon, EnvelopeIcon, SiteFooter, CookieBanner,
 } from "../lib/shared";
 
@@ -152,7 +152,7 @@ function OrganizerContact() {
                 {status==="loading"?"Enviando…":"Enviar mi carrera"}
               </button>
               {status==="error"&&<p className="oc-error">{errMsg}</p>}
-              <p className="form-privacy"><strong>Protección de datos.</strong> Responsable: Hybrid Race Hub. Finalidad: responder a tu mensaje y, si nos lo pides, publicar tu carrera o tu centro. Base legal: tu consentimiento. No cedemos tus datos. Puedes ejercer tus derechos en hola@hybridracehub.com. Más información en la <a href="/privacidad">política de privacidad</a>.</p>
+              <p className="form-privacy"><strong>Protección de datos.</strong> Responsable: Hybrid Race Hub. Finalidad: responder a tu mensaje y, si nos lo pides, publicar tu carrera o tu centro. Base legal: tu consentimiento. No cedemos tus datos. Puedes ejercer tus derechos en hola@hybridracehub.com. Más información en la <Link href="/privacidad">política de privacidad</Link>.</p>
             </form>
           )}
         </div>
@@ -359,8 +359,8 @@ export default function Home({ nextRaces = [], upcomingCount = 0, season, madrid
               Elige fecha y ciudad, prepara la carrera y busca dónde entrenar.
             </p>
             <div className="hero-actions">
-              <a href="/calendario" className="btn-solid">Ver el calendario</a>
-              <a href="/plan-entrenamiento-hyrox" className="btn-line">Crear plan gratis</a>
+              <Link href="/calendario" className="btn-solid">Ver el calendario</Link>
+              <Link href="/plan-entrenamiento-hyrox" className="btn-line">Crear plan gratis</Link>
             </div>
           </div>
         </div>
@@ -375,7 +375,7 @@ export default function Home({ nextRaces = [], upcomingCount = 0, season, madrid
           </div>
           {nextRaces.length
             ? <RaceList races={nextRaces} pageUrl={`${SITE_URL}/`} />
-            : <p className="home-next-sub">Ahora mismo no podemos cargar las próximas fechas. Las tienes en el <a href="/calendario">calendario</a>.</p>}
+            : <p className="home-next-sub">Ahora mismo no podemos cargar las próximas fechas. Las tienes en el <Link href="/calendario">calendario</Link>.</p>}
           <PlanCta title="¿Ya tienes carrera? Prepárala con un plan gratis" text="Elige la prueba y la fecha y te damos las semanas que faltan, sesión a sesión: carrera, estaciones y fuerza, con tus ritmos y tu material. Sin registro." />
           {upcomingCount > 0 && (
             <p className="home-next-sub">
@@ -391,10 +391,10 @@ export default function Home({ nextRaces = [], upcomingCount = 0, season, madrid
             </p>
           )}
           <div className="home-next-more">
-            <a href="/calendario" className="btn-line">Ver todo el calendario</a>
-            <a href="/que-es-una-carrera-hibrida" className="btn-line">Qué es una carrera híbrida</a>
+            <Link href="/calendario" className="btn-line">Ver todo el calendario</Link>
+            <Link href="/que-es-una-carrera-hibrida" className="btn-line">Qué es una carrera híbrida</Link>
           </div>
-          <p className="home-next-sub"><a href="/calendario#celebradas">Ver pruebas ya celebradas</a>.</p>
+          <p className="home-next-sub"><Link href="/calendario#celebradas">Ver pruebas ya celebradas</Link>.</p>
           <PartnerBuscarPareja variant="destacada" placement="home" />
         </div>
       </section>
@@ -408,14 +408,14 @@ export default function Home({ nextRaces = [], upcomingCount = 0, season, madrid
             como Spartan y el resto de OCR. Revisamos las fechas con las webs de los organizadores y enlazamos siempre a la inscripción oficial.
           </p>
           <p>
-            También tienes las competiciones híbridas por zona, de <a href="/carreras-hibridas/madrid">Madrid</a> y <a href="/carreras-hibridas/cataluna">Cataluña</a>{" "}
-            a <a href="/carreras-hibridas/andalucia">Andalucía</a>, <a href="/carreras-hibridas/canarias">Canarias</a> o <a href="/carreras-hibridas/galicia">Galicia</a>,
-            y las que ya tienen fecha en 2027. Si es tu primera, empieza por <a href="/que-es-una-carrera-hibrida">qué es una carrera híbrida</a>.
+            También tienes las competiciones híbridas por zona, de <Link href="/carreras-hibridas/madrid">Madrid</Link> y <Link href="/carreras-hibridas/cataluna">Cataluña</Link>{" "}
+            a <Link href="/carreras-hibridas/andalucia">Andalucía</Link>, <Link href="/carreras-hibridas/canarias">Canarias</Link> o <Link href="/carreras-hibridas/galicia">Galicia</Link>,
+            y las que ya tienen fecha en 2027. Si es tu primera, empieza por <Link href="/que-es-una-carrera-hibrida">qué es una carrera híbrida</Link>.
           </p>
           <p>
-            Todas las pruebas, mes a mes, en el <a href="/calendario">calendario de carreras híbridas {season} en España</a>; las sedes y fechas de HYROX,
-            en el <a href="/blog/calendario-hyrox-espana-2027">calendario HYROX España 2027</a>; y los boxes con trineo y SkiErg de tu ciudad, en los{" "}
-            <a href="/centros-entrenamiento">centros de entrenamiento HYROX e híbrido por ciudad</a>.
+            Todas las pruebas, mes a mes, en el <Link href="/calendario">calendario de carreras híbridas {season} en España</Link>; las sedes y fechas de HYROX,
+            en el <Link href="/blog/calendario-hyrox-espana-2027">calendario HYROX España 2027</Link>; y los boxes con trineo y SkiErg de tu ciudad, en los{" "}
+            <Link href="/centros-entrenamiento">centros de entrenamiento HYROX e híbrido por ciudad</Link>.
           </p>
         </div>
       </section>
@@ -438,8 +438,8 @@ export default function Home({ nextRaces = [], upcomingCount = 0, season, madrid
               {modalities.map(m => (
                 <li key={m.slug}><a href={m.hub}>{m.slug === "hyrox" ? "Calendario HYROX España" : `Carreras ${m.name} en España`} ({m.count})</a></li>
               ))}
-              <li><a href="/blog/que-es-hurbax">Qué es HURBAX y sus sedes</a></li>
-              <li><a href="/blog/que-es-el-hyatlon">Qué es el Hyatlón y sus fechas</a></li>
+              <li><Link href="/blog/que-es-hurbax">Qué es HURBAX y sus sedes</Link></li>
+              <li><Link href="/blog/que-es-el-hyatlon">Qué es el Hyatlón y sus fechas</Link></li>
             </ul>
           </div>
           {nextLinks.length > 0 && (
@@ -458,24 +458,24 @@ export default function Home({ nextRaces = [], upcomingCount = 0, season, madrid
               {trainCities.map(c => (
                 <li key={c.slug}><a href={`/centros-entrenamiento/${c.slug}`}>Dónde entrenar HYROX en {c.name} ({c.count} centros)</a></li>
               ))}
-              <li><a href="/centros-entrenamiento">Todos los centros por ciudad</a></li>
+              <li><Link href="/centros-entrenamiento">Todos los centros por ciudad</Link></li>
             </ul>
           </div>
           <div className="home-guides">
             <p className="section-label">Empieza aquí</p>
             <ul>
-              <li><a href="/que-es-una-carrera-hibrida">Qué es una carrera híbrida y qué tipos hay</a></li>
-              <li><a href="/blog/que-es-hyrox">Qué es HYROX: estaciones, pesos y cómo inscribirte</a></li>
-              <li><a href="/blog/calendario-hyrox-espana-2027">Calendario HYROX España 2027: fechas y sedes</a></li>
-              <li><a href="/blog/carreras-hibridas-principiantes-primera-prueba">Cómo elegir tu primera carrera híbrida</a></li>
-              <li><a href="/plan-entrenamiento-hyrox">Plan de entrenamiento HYROX gratis, a tu fecha</a></li>
-              <li><a href="/plan-entrenamiento-ocr">Plan para carreras de obstáculos</a></li>
-              <li><a href="/blog/plan-entrenamiento-hyrox-12-semanas">Plan de entrenamiento HYROX de 12 semanas</a></li>
-              <li><a href="/blog/material-hyrox-carreras-obstaculos">Material para HYROX y carreras de obstáculos</a></li>
-              <li><a href="/productos/zapatillas-hyrox">guía de zapatillas para HYROX</a></li>
-              <li><a href="/productos/zapatillas-trail">guía de zapatillas de trail para OCR</a></li>
-              <li><a href="/productos/relojes">guía de relojes GPS</a></li>
-              <li><a href="/calculadora-hyrox">Calculadora de tiempos HYROX</a></li>
+              <li><Link href="/que-es-una-carrera-hibrida">Qué es una carrera híbrida y qué tipos hay</Link></li>
+              <li><Link href="/blog/que-es-hyrox">Qué es HYROX: estaciones, pesos y cómo inscribirte</Link></li>
+              <li><Link href="/blog/calendario-hyrox-espana-2027">Calendario HYROX España 2027: fechas y sedes</Link></li>
+              <li><Link href="/blog/carreras-hibridas-principiantes-primera-prueba">Cómo elegir tu primera carrera híbrida</Link></li>
+              <li><Link href="/plan-entrenamiento-hyrox">Plan de entrenamiento HYROX gratis, a tu fecha</Link></li>
+              <li><Link href="/plan-entrenamiento-ocr">Plan para carreras de obstáculos</Link></li>
+              <li><Link href="/blog/plan-entrenamiento-hyrox-12-semanas">Plan de entrenamiento HYROX de 12 semanas</Link></li>
+              <li><Link href="/blog/material-hyrox-carreras-obstaculos">Material para HYROX y carreras de obstáculos</Link></li>
+              <li><Link href="/productos/zapatillas-hyrox">guía de zapatillas para HYROX</Link></li>
+              <li><Link href="/productos/zapatillas-trail">guía de zapatillas de trail para OCR</Link></li>
+              <li><Link href="/productos/relojes">guía de relojes GPS</Link></li>
+              <li><Link href="/calculadora-hyrox">Calculadora de tiempos HYROX</Link></li>
             </ul>
           </div>
         </div>
@@ -493,20 +493,20 @@ export default function Home({ nextRaces = [], upcomingCount = 0, season, madrid
               <span className="step-num">01</span>
               <h3 className="step-title">Elige carrera</h3>
               <p className="step-text">Todas las fechas de OCR, HYROX y funcional que conocemos en España. Filtra por ciudad, mes y formato: individual, parejas o equipos.</p>
-              <a href="/calendario" className="step-link">Ver calendario →</a>
+              <Link href="/calendario" className="step-link">Ver calendario →</Link>
             </li>
             <li className="step">
               <span className="step-num">02</span>
               <h3 className="step-title">Prepárala con un plan</h3>
               <p className="step-text">Pones la fecha y tu nivel y te damos las semanas que faltan hasta la carrera, con tus ritmos, descargas y taper. Sin registro. Lo bajas en PDF o Excel.</p>
               <p className="step-text step-text--small">¿Prefieres que te lleve un entrenador? Escríbenos a <a href="mailto:hola@hybridracehub.com">hola@hybridracehub.com</a></p>
-              <a href="/plan-entrenamiento-hyrox" className="step-link">Crear mi plan →</a>
+              <Link href="/plan-entrenamiento-hyrox" className="step-link">Crear mi plan →</Link>
             </li>
             <li className="step">
               <span className="step-num">03</span>
               <h3 className="step-title">Entrena cerca de casa</h3>
               <p className="step-text">Más de 400 boxes y centros con sleds, rigs y remos. Busca por ciudad o código postal y llama antes de ir.</p>
-              <a href="/centros-entrenamiento" className="step-link">Buscar centro →</a>
+              <Link href="/centros-entrenamiento" className="step-link">Buscar centro →</Link>
             </li>
           </ol>
         </div>

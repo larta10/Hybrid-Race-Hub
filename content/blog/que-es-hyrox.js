@@ -1,6 +1,6 @@
 // Artículo: qué es HYROX. Formato y pesos verificados en hyrox.com/the-fitness-race (15-10-2026);
 // sedes y fechas de España en hyrox.es (15-10-2026). Sedes 2027 revisadas el 22-12-2026 (Bilbao 5-7 feb, Málaga 15-18 abr).
-export default {
+const article = {
   slug: "que-es-hyrox",
   title: "Qué es HYROX: formato, estaciones, categorías y cómo inscribirte",
   metaTitle: "Qué es HYROX: formato, estaciones, pesos, categorías e inscripción",
@@ -130,3 +130,5 @@ export default {
 <div data-block="faq"></div>
 `,
 };
+
+export default article;

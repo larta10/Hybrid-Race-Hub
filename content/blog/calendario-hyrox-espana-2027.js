@@ -5,7 +5,7 @@
 // - Hyatlón 2027: hyatlon.org (Sevilla 12-14 feb, Badajoz, Logroño, Tenerife, Madrid, Zaragoza) y precios de Sevilla.
 // - ATHX by HYPRO: hypro.es/athx2027. DEKA 2027: es.spartan.com/es/races. Hybrid Day: hybrid-day.com (solo Portugal en 2027).
 // El bloque data-block="race-table" se rellena con las HYROX futuras de Supabase en cada regeneración.
-export default {
+const article = {
   slug: "calendario-hyrox-espana-2027",
   title: "Calendario HYROX España 2027: fechas, sedes y precios",
   metaTitle: "Calendario HYROX España 2027: fechas, sedes y precios",
@@ -112,3 +112,5 @@ export default {
 <div data-block="faq"></div>
 `,
 };
+
+export default article;

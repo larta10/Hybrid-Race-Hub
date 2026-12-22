@@ -2,6 +2,7 @@ import Head from "next/head";
 import PageShell, { Breadcrumbs } from "../components/PageShell";
 import { SITE_URL, SITE_NAME, SITE_EMAIL, SITE_INSTAGRAM, ROBOTS_INDEX } from "../lib/site";
 
+import Link from "next/link";
 const PATH = "/sobre-nosotros";
 const UPDATED = "2026-11-10";
 
@@ -96,7 +97,7 @@ export default function SobreNosotros() {
             <li>Revisamos las webs y redes de los organizadores y añadimos cada prueba con su fecha, lugar, formato y precio cuando está publicado.</li>
             <li>Si un dato no está confirmado, no lo inventamos: lo dejamos en blanco o indicamos que hay que consultarlo en la web oficial.</li>
             <li>Solo enlazamos a la web del organizador o de su plataforma de inscripción. Si no tenemos una web oficial fiable, no ponemos enlace.</li>
-            <li>¿Organizas una prueba o has visto un error? Escríbenos a <a href={`mailto:${SITE_EMAIL}`}>{SITE_EMAIL}</a> o usa el <a href="/contacto-organizadores">formulario para organizadores</a>.</li>
+            <li>¿Organizas una prueba o has visto un error? Escríbenos a <a href={`mailto:${SITE_EMAIL}`}>{SITE_EMAIL}</a> o usa el <Link href="/contacto-organizadores">formulario para organizadores</Link>.</li>
           </ul>
 
           <h2>¿Cómo escribimos las guías de material?</h2>

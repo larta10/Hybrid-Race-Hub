@@ -2,7 +2,7 @@
 // sedes 2026 y final de Madrid) y hurbax.com/resultados. Revisado el 03-11-2026 en hurbax.com/eventos
 // (fechas de las seis pruebas de 2026, todas finalizadas). Actualizado el 22-12-2026 con las sedes de 2027
 // (hurbax.com/eventos y las fichas de cada sede: Santander, 6 km + 6 estaciones, inscripción desde 62 €).
-export default {
+const article = {
   slug: "que-es-hurbax",
   title: "Qué es HURBAX: formato, campeonato y temporada 2027",
   metaTitle: "HURBAX: qué es, formato y fechas de HURBAX 2027",
@@ -123,3 +123,5 @@ export default {
 <div data-block="faq"></div>
 `,
 };
+
+export default article;

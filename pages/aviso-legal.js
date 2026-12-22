@@ -4,6 +4,7 @@ import PageShell, { Breadcrumbs } from "../components/PageShell";
 import { SITE_URL, SITE_EMAIL, pageTitle, breadcrumbLd, ROBOTS_INDEX } from "../lib/site";
 import { fechaLarga } from "../lib/dates";
 
+import Link from "next/link";
 const UPDATED = "2026-11-10";
 
 export default function AvisoLegal() {
@@ -41,7 +42,7 @@ export default function AvisoLegal() {
 
           <h2 id="responsabilidad">Responsabilidad sobre los datos de las carreras</h2>
           <p>
-            Comprobamos cada carrera con la web oficial del organizador (<a href="/como-verificamos-las-carreras">así lo hacemos</a>), pero fechas,
+            Comprobamos cada carrera con la web oficial del organizador (<Link href="/como-verificamos-las-carreras">así lo hacemos</Link>), pero fechas,
             precios y plazas los decide el organizador y pueden cambiar. Confírmalos en su web antes de pagar.
           </p>
 
@@ -55,7 +56,7 @@ export default function AvisoLegal() {
           <p>Los textos, el diseño y el logotipo de Hybrid Race Hub son nuestros. Las marcas de carreras y productos que se citan pertenecen a sus titulares y se mencionan solo para identificarlos.</p>
 
           <h2 id="datos">Datos personales y cookies</h2>
-          <p>Ver la <a href="/privacidad">política de privacidad</a> y la <a href="/politica-cookies">política de cookies</a>.</p>
+          <p>Ver la <Link href="/privacidad">política de privacidad</Link> y la <Link href="/politica-cookies">política de cookies</Link>.</p>
         </div>
       </article>
     </PageShell>

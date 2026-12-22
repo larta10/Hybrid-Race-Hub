@@ -2,6 +2,7 @@
 import { useEffect, useState } from "react";
 import { readConsent, saveConsent, OPEN_EVENT } from "../lib/consent";
 
+import Link from "next/link";
 export default function ConsentBanner() {
   const [open, setOpen] = useState(false);
   const [settings, setSettings] = useState(false);
@@ -34,7 +35,7 @@ export default function ConsentBanner() {
           Usamos cookies técnicas y, si aceptas, de analítica (Google Analytics) y publicidad (Google Ads).
         </p>
         <p className="consent-text">
-          Puedes cambiarlo cuando quieras en «Configurar cookies», al pie. <a href="/politica-cookies">Política de cookies</a>.
+          Puedes cambiarlo cuando quieras en «Configurar cookies», al pie. <Link href="/politica-cookies">Política de cookies</Link>.
         </p>
 
         {settings && (

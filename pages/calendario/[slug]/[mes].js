@@ -10,6 +10,7 @@ import { MONTH_SLUGS, MIN_MONTH_RACES, nextMonths } from "../../../lib/calendar-
 import { HYBRID_CITIES, raceMatchesCity } from "../../../lib/hybrid-cities";
 import { fechaLarga } from "../../../lib/dates";
 
+import Link from "next/link";
 const FIRST_MONTH = "2026-11"; // primer mes publicado
 
 export async function getStaticPaths() {
@@ -100,7 +101,7 @@ export default function Mes({ year, mes, key, races, regions, mods, past, months
             {next && <a href={next.href}>{next.label} →</a>}
           </nav>
           {past ? (
-            <p className="guide-lead">Este mes ya ha pasado. Tienes las carreras de los próximos meses en el <a href="/calendario">calendario</a>.</p>
+            <p className="guide-lead">Este mes ya ha pasado. Tienes las carreras de los próximos meses en el <Link href="/calendario">calendario</Link>.</p>
           ) : n ? (
             <p className="guide-lead">
               En {label} hay {n} {n === 1 ? "carrera híbrida programada" : "carreras híbridas programadas"} en España
@@ -113,6 +114,7 @@ export default function Mes({ year, mes, key, races, regions, mods, past, months
               Todavía no hay carreras con fecha en {label}. Los organizadores suelen anunciar con pocos meses de margen: vuelve más adelante o mira los meses de alrededor.
             </p>
           )}
+          {n > 0 && <h2 id="carreras">Las {n} carreras de {label}</h2>}
           {n > 0 && <RaceList races={races} />}
           {n > 0 && (
             <>

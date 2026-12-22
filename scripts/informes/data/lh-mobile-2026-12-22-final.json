@@ -1,0 +1,134 @@
+[
+ {
+  "path": "/",
+  "perf": 95,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 100,
+  "lcp": "2.8 s",
+  "cls": "0",
+  "tbt": "120 ms",
+  "fails": []
+ },
+ {
+  "path": "/calendario",
+  "perf": 98,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 100,
+  "lcp": "2.4 s",
+  "cls": "0",
+  "tbt": "30 ms",
+  "fails": []
+ },
+ {
+  "path": "/calendario/2027/enero",
+  "perf": 97,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 100,
+  "lcp": "2.5 s",
+  "cls": "0",
+  "tbt": "40 ms",
+  "fails": []
+ },
+ {
+  "path": "/carreras/hyrox-madrid-2027",
+  "perf": 97,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 100,
+  "lcp": "2.6 s",
+  "cls": "0",
+  "tbt": "50 ms",
+  "fails": []
+ },
+ {
+  "path": "/carreras/hybrid-day-vigo-2026",
+  "perf": 97,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 100,
+  "lcp": "2.5 s",
+  "cls": "0",
+  "tbt": "50 ms",
+  "fails": []
+ },
+ {
+  "path": "/carreras-hibridas/andalucia",
+  "perf": 99,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 100,
+  "lcp": "2.3 s",
+  "cls": "0",
+  "tbt": "60 ms",
+  "fails": []
+ },
+ {
+  "path": "/centros-entrenamiento",
+  "perf": 92,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 100,
+  "lcp": "3.2 s",
+  "cls": "0",
+  "tbt": "100 ms",
+  "fails": []
+ },
+ {
+  "path": "/centros-entrenamiento/vigo",
+  "perf": 97,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 100,
+  "lcp": "2.5 s",
+  "cls": "0",
+  "tbt": "50 ms",
+  "fails": []
+ },
+ {
+  "path": "/blog/calendario-hyrox-espana-2027",
+  "perf": 95,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 100,
+  "lcp": "2.9 s",
+  "cls": "0",
+  "tbt": "50 ms",
+  "fails": []
+ },
+ {
+  "path": "/plan-entrenamiento-hyrox",
+  "perf": 97,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 100,
+  "lcp": "2.6 s",
+  "cls": "0",
+  "tbt": "40 ms",
+  "fails": []
+ },
+ {
+  "path": "/que-es-una-carrera-hibrida",
+  "perf": 96,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 100,
+  "lcp": "2.7 s",
+  "cls": "0",
+  "tbt": "80 ms",
+  "fails": []
+ },
+ {
+  "path": "/contacto-organizadores",
+  "perf": 96,
+  "a11y": 100,
+  "bp": 100,
+  "seo": 100,
+  "lcp": "2.7 s",
+  "cls": "0",
+  "tbt": "30 ms",
+  "fails": []
+ }
+]

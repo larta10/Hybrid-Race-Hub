@@ -5,6 +5,7 @@ import PageShell, { Breadcrumbs } from "../components/PageShell";
 import { SITE_URL, SITE_EMAIL, pageTitle, breadcrumbLd, ROBOTS_INDEX } from "../lib/site";
 import { fechaLarga } from "../lib/dates";
 
+import Link from "next/link";
 const PATH = "/como-verificamos-las-carreras";
 const UPDATED = "2026-11-03";
 
@@ -70,9 +71,9 @@ export default function ComoVerificamos() {
           <h2 id="errores">Si ves un error</h2>
           <p>
             Escríbenos a <a href={`mailto:${SITE_EMAIL}`}>{SITE_EMAIL}</a> con el enlace de la ficha y la fuente oficial, y lo corregimos.
-            Si organizas una carrera, puedes <a href="/organizadores">enviárnosla desde la página de organizadores</a>.
+            Si organizas una carrera, puedes <Link href="/organizadores">enviárnosla desde la página de organizadores</Link>.
           </p>
-          <p>Empieza por el <a href="/calendario">calendario completo</a> o por <a href="/que-es-una-carrera-hibrida">qué es una carrera híbrida</a>.</p>
+          <p>Empieza por el <Link href="/calendario">calendario completo</Link> o por <Link href="/que-es-una-carrera-hibrida">qué es una carrera híbrida</Link>.</p>
         </div>
       </article>
     </PageShell>

@@ -9,6 +9,7 @@ import { HYBRID_CITIES } from "../../lib/hybrid-cities";
 import { CENTER_CITIES, CENTER_CITY_BY_SLUG } from "../../lib/center-cities";
 import { trackRegionView, trackCenterOutbound } from "../../lib/track";
 
+import Link from "next/link";
 // Frases propias de las ciudades con más búsquedas. El resto de la intro sale de los datos.
 const CITY_NOTES = {
   madrid: "En Madrid casi todos los barrios tienen algún box, pero los que tienen trineo con pista larga y SkiErg son menos de los que parece: si preparas HYROX, pregunta por esas dos cosas antes de apuntarte.",
@@ -168,9 +169,9 @@ function RacesBlock({ city, nearRaces, ccaaRegion, region }) {
       )}
       <p>
         {ccaaRegion
-          ? <>Todas las fechas de la zona, con precio e inscripción, en <a href={`/carreras-hibridas/${ccaaRegion.slug}`}>carreras híbridas en {ccaaRegion.name}</a>{region && region.slug !== ccaaRegion.slug ? <> y en <a href={`/carreras-hibridas/${region.slug}`}>carreras híbridas en {region.name}</a></> : null}. El resto de España, en el <a href="/calendario">calendario</a>.</>
-          : <>Fechas, precios e inscripción en el <a href="/calendario">calendario de carreras híbridas de España</a>.</>}
-        {" "}Para preparar la primera, hazte el <a href="/plan-entrenamiento-hyrox">plan de entrenamiento HYROX gratis</a>.
+          ? <>Todas las fechas de la zona, con precio e inscripción, en <a href={`/carreras-hibridas/${ccaaRegion.slug}`}>carreras híbridas en {ccaaRegion.name}</a>{region && region.slug !== ccaaRegion.slug ? <> y en <a href={`/carreras-hibridas/${region.slug}`}>carreras híbridas en {region.name}</a></> : null}. El resto de España, en el <Link href="/calendario">calendario</Link>.</>
+          : <>Fechas, precios e inscripción en el <Link href="/calendario">calendario de carreras híbridas de España</Link>.</>}
+        {" "}Para preparar la primera, hazte el <Link href="/plan-entrenamiento-hyrox">plan de entrenamiento HYROX gratis</Link>.
       </p>
     </>
   );
@@ -317,7 +318,7 @@ export default function CentrosCiudad(props) {
               </ul>
             </>
           )}
-          <p>¿Falta tu centro o hay un dato mal? <a href="/contacto-organizadores">Escríbenos</a> y lo corregimos.</p>
+          <p>¿Falta tu centro o hay un dato mal? <Link href="/contacto-organizadores">Escríbenos</Link> y lo corregimos.</p>
 
           <h2 id="faq">Preguntas frecuentes</h2>
           <dl className="faq-list">
@@ -334,7 +335,7 @@ export default function CentrosCiudad(props) {
               </ul>
             </>
           )}
-          <p><a href="/centros-entrenamiento">Ver el directorio completo de centros en España →</a></p>
+          <p><Link href="/centros-entrenamiento">Ver el directorio completo de centros en España →</Link></p>
         </div>
       </article>
     </PageShell>

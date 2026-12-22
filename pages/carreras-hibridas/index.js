@@ -6,6 +6,7 @@ import { fetchUpcomingRaces, seasonLabel, todayISO } from "../../lib/races-serve
 import { HYBRID_CITIES, raceMatchesCity } from "../../lib/hybrid-cities";
 import { fechaLarga } from "../../lib/dates";
 
+import Link from "next/link";
 export async function getStaticProps() {
   const races = await fetchUpcomingRaces();
   const rows = HYBRID_CITIES.map(c => ({ slug: c.slug, name: c.name, en: c.en || `en ${c.name}`, kind: c.kind, ccaa: c.ccaa, n: races.filter(r => raceMatchesCity(r, c)).length }));
@@ -45,7 +46,7 @@ export default function Regiones({ rows, total, season, generated }) {
         <div className="guide-body">
           <p className="guide-lead">
             Cada comunidad y cada ciudad tiene su página con las carreras con fecha, ordenadas por día, los centros donde entrenar cerca y las zonas de alrededor.
-            Si prefieres verlo todo junto, tienes el <a href="/calendario">calendario completo</a> con filtros por mes y modalidad.
+            Si prefieres verlo todo junto, tienes el <Link href="/calendario">calendario completo</Link> con filtros por mes y modalidad.
           </p>
           <h2 id="comunidades">Comunidades</h2>
           <ul className="city-links city-links--inline">
@@ -55,7 +56,7 @@ export default function Regiones({ rows, total, season, generated }) {
           <ul className="city-links city-links--inline">
             {ciudades.map(r => <li key={r.slug}><a href={`/carreras-hibridas/${r.slug}`}>Carreras híbridas {r.en}<span className="city-count">{r.n ? `${r.n} ${r.n === 1 ? "carrera" : "carreras"}` : "sin fechas"}</span></a></li>)}
           </ul>
-          <p>¿Buscas dónde entrenar? Mira los <a href="/centros-entrenamiento#por-ciudad">centros por ciudad</a>.</p>
+          <p>¿Buscas dónde entrenar? Mira los <Link href="/centros-entrenamiento#por-ciudad">centros por ciudad</Link>.</p>
         </div>
       </article>
     </PageShell>

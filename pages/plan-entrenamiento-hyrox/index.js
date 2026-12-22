@@ -2,6 +2,7 @@
    Formato, estaciones y reglas según hyrox.com (los mismos datos verificados de /blog/que-es-hyrox). */
 import PlanLanding from "../../components/plan/PlanLanding";
 
+import Link from "next/link";
 const PATH = "/plan-entrenamiento-hyrox";
 
 const FAQS = [
@@ -53,7 +54,7 @@ export default function PlanHyrox() {
       <p>
         Con la fecha, el plan se cuenta <strong>hacia atrás desde el día de la carrera</strong>: si faltan nueve semanas, tiene nueve, y la última acaba en la
         línea de salida. Si aún no tienes fecha, te da un bloque de doce semanas que termina con un test. Y si vienes desde la ficha de una carrera
-        del <a href="/calendario">calendario</a>, la prueba y la fecha ya llegan puestas.
+        del <Link href="/calendario">calendario</Link>, la prueba y la fecha ya llegan puestas.
       </p>
       <p>
         El plan se abre en una página con su propio enlace. No hace falta cuenta: guarda el enlace o compártelo y el plan se vuelve a montar igual.
@@ -100,7 +101,7 @@ export default function PlanHyrox() {
 
       <h2 id="estaciones">Las 8 estaciones y el error más frecuente en cada una</h2>
       <p>
-        Las distancias son las mismas en todas las sedes; los pesos cambian según la categoría y están en <a href="/blog/que-es-hyrox">qué es HYROX</a>.
+        Las distancias son las mismas en todas las sedes; los pesos cambian según la categoría y están en <Link href="/blog/que-es-hyrox">qué es HYROX</Link>.
         Esto es lo que más tiempo cuesta en cada estación:
       </p>
       <ol>
@@ -132,7 +133,7 @@ export default function PlanHyrox() {
       <ul>
         <li><strong>Con 6 semanas</strong> solo compensa si ya corres y haces fuerza. El plan va casi directo a correr con fatiga y a las simulaciones.</li>
         <li><strong>Con 8 semanas</strong> hay tiempo para una base corta y una descarga a mitad de plan. Es lo justo para una primera HYROX si no partes de cero.</li>
-        <li><strong>Con 12 semanas</strong> entran las cuatro fases completas, dos descargas y dos semanas de taper. Tienes el reparto explicado en el <a href="/plan-entrenamiento-hyrox/12-semanas">plan HYROX de 12 semanas</a>.</li>
+        <li><strong>Con 12 semanas</strong> entran las cuatro fases completas, dos descargas y dos semanas de taper. Tienes el reparto explicado en el <Link href="/plan-entrenamiento-hyrox/12-semanas">plan HYROX de 12 semanas</Link>.</li>
         <li><strong>Con menos de 4 semanas</strong> el generador te lo dice claro: no da para mejorar la forma. Te prepara una puesta a punto de una a tres semanas.</li>
         <li><strong>Con más de 24 semanas</strong> el plan cubre las últimas 24 y te dice qué día empieza.</li>
       </ul>
@@ -150,19 +151,19 @@ export default function PlanHyrox() {
       </ul>
       <p>
         Los sustitutos mantienen el esfuerzo, pero el gesto no es igual. Si puedes, busca un centro con material de carrera en el{" "}
-        <a href="/centros-entrenamiento">directorio de centros</a> y haz allí al menos las simulaciones de la fase específica.
+        <Link href="/centros-entrenamiento">directorio de centros</Link> y haz allí al menos las simulaciones de la fase específica.
       </p>
 
       <h2 id="otros-planes">Otros planes</h2>
       <ul>
-        <li><a href="/plan-entrenamiento-hyrox/principiantes">Plan HYROX para principiantes</a>: qué necesitas antes de empezar y qué cambia si es tu primera carrera.</li>
-        <li><a href="/plan-entrenamiento-hyrox/12-semanas">Plan HYROX de 12 semanas</a>: el reparto semana a semana del bloque más habitual.</li>
-        <li><a href="/plan-entrenamiento-hyrox/dobles">Plan HYROX para dobles</a>: cómo entrenar con tu pareja y repartir las estaciones.</li>
-        <li><a href="/plan-entrenamiento-ocr">Plan de entrenamiento para carreras de obstáculos</a>: agarre, cuestas y cargas para una OCR o una Spartan.</li>
+        <li><Link href="/plan-entrenamiento-hyrox/principiantes">Plan HYROX para principiantes</Link>: qué necesitas antes de empezar y qué cambia si es tu primera carrera.</li>
+        <li><Link href="/plan-entrenamiento-hyrox/12-semanas">Plan HYROX de 12 semanas</Link>: el reparto semana a semana del bloque más habitual.</li>
+        <li><Link href="/plan-entrenamiento-hyrox/dobles">Plan HYROX para dobles</Link>: cómo entrenar con tu pareja y repartir las estaciones.</li>
+        <li><Link href="/plan-entrenamiento-ocr">Plan de entrenamiento para carreras de obstáculos</Link>: agarre, cuestas y cargas para una OCR o una Spartan.</li>
       </ul>
       <p>
-        Cuando tengas tiempos de tus simulaciones, pásalos por la <a href="/calculadora-hyrox">calculadora HYROX</a> para estimar tu marca. Y si todavía no has
-        elegido carrera, en el <a href="/blog/calendario-hyrox-espana-2027">calendario HYROX de España</a> están las sedes con fecha.
+        Cuando tengas tiempos de tus simulaciones, pásalos por la <Link href="/calculadora-hyrox">calculadora HYROX</Link> para estimar tu marca. Y si todavía no has
+        elegido carrera, en el <Link href="/blog/calendario-hyrox-espana-2027">calendario HYROX de España</Link> están las sedes con fecha.
       </p>
     </PlanLanding>
   );

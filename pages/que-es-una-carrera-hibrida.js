@@ -9,6 +9,7 @@ import { CITY_BY_SLUG, raceMatchesCity } from "../lib/hybrid-cities";
 const CONTENT_UPDATED = "2026-12-22";
 import { hubModalities } from "../lib/modalities";
 
+import Link from "next/link";
 const PATH = "/que-es-una-carrera-hibrida";
 
 export async function getStaticProps() {
@@ -178,9 +179,9 @@ export default function Guia({ modTable = [], upcoming, total, madrid, counts, p
             El formato más conocido es HYROX: 8 km en tramos de 1 km y, tras cada uno, una estación (SkiErg, trineos, remo, wall balls). También lo son DEKA, Hyatlón, HURBAX y las carreras de obstáculos.
           </p>
           <p className="guide-start">
-            Para empezar: <a href="/calendario">calendario con las {total} carreras con fecha</a> · <a href="/plan-entrenamiento-hyrox">plan de entrenamiento gratis</a> · carreras en{" "}
-            <a href="/carreras-hibridas/madrid">Madrid</a>, <a href="/carreras-hibridas/cataluna">Cataluña</a>, <a href="/carreras-hibridas/andalucia">Andalucía</a>,{" "}
-            <a href="/carreras-hibridas/comunidad-valenciana">Comunidad Valenciana</a>, <a href="/carreras-hibridas/galicia">Galicia</a> y <a href="/carreras-hibridas/canarias">Canarias</a>.
+            Para empezar: <Link href="/calendario">calendario con las {total} carreras con fecha</Link> · <Link href="/plan-entrenamiento-hyrox">plan de entrenamiento gratis</Link> · carreras en{" "}
+            <Link href="/carreras-hibridas/madrid">Madrid</Link>, <Link href="/carreras-hibridas/cataluna">Cataluña</Link>, <Link href="/carreras-hibridas/andalucia">Andalucía</Link>,{" "}
+            <Link href="/carreras-hibridas/comunidad-valenciana">Comunidad Valenciana</Link>, <Link href="/carreras-hibridas/galicia">Galicia</Link> y <Link href="/carreras-hibridas/canarias">Canarias</Link>.
           </p>
           <p className="guide-updated">Última actualización: <time dateTime={CONTENT_UPDATED}>{updated.long}</time> · El calendario de abajo se actualiza cada día</p>
         </div>
@@ -240,7 +241,7 @@ export default function Guia({ modTable = [], upcoming, total, madrid, counts, p
             Se corre en pabellones o recintos feriales, con el mismo recorrido y los mismos pesos en todo el mundo. Por eso tu tiempo en Valencia vale lo mismo que en Londres.
           </p>
           <p className="guide-dates">
-            Guía completa: <a href="/blog/que-es-hyrox">qué es HYROX, estaciones y pesos</a> · Fechas: <a href="/blog/calendario-hyrox-espana-2027">calendario HYROX España 2027</a>
+            Guía completa: <Link href="/blog/que-es-hyrox">qué es HYROX, estaciones y pesos</Link> · Fechas: <Link href="/blog/calendario-hyrox-espana-2027">calendario HYROX España 2027</Link>
           </p>
 
           <h3>OCR (carreras de obstáculos)</h3>
@@ -248,7 +249,7 @@ export default function Guia({ modTable = [], upcoming, total, madrid, counts, p
             OCR viene de <em>Obstacle Course Racing</em>. Son carreras al aire libre, normalmente con desnivel, barro y agua, en las que hay que superar muros, cuerdas,
             arrastres, cargas y pasos de equilibrio. Cada recorrido es distinto, así que aquí importa más adaptarse al terreno que el ritmo por kilómetro.
           </p>
-          <p className="guide-dates">Guía: <a href="/blog/primera-carrera-obstaculos-guia">cómo preparar tu primera carrera de obstáculos</a></p>
+          <p className="guide-dates">Guía: <Link href="/blog/primera-carrera-obstaculos-guia">cómo preparar tu primera carrera de obstáculos</Link></p>
           <Dates hubs={hubs} slug="ocr" label="Carreras de obstáculos con fecha en España" />
 
           <h3>Spartan Race</h3>
@@ -270,13 +271,13 @@ export default function Guia({ modTable = [], upcoming, total, madrid, counts, p
             La carrera híbrida oficial de la Federación Española de Triatlón, aprobada en 2026 y desarrollada junto a World Triathlon. Alterna tramos de 1 km con estaciones
             en recinto cerrado, en dos formatos: H6 (6 estaciones) y H8 (las mismas 8 que HYROX), más un H4 de iniciación en algunas sedes. Tiene modalidad individual, dobles, relevos y ParaHyatlón,
             y en 2027 seis sedes, de Sevilla en febrero a Zaragoza en noviembre, con el individual desde 69 €.
-            Te lo explicamos en <a href="/blog/que-es-el-hyatlon">qué es el Hyatlón</a>.
+            Te lo explicamos en <Link href="/blog/que-es-el-hyatlon">qué es el Hyatlón</Link>.
           </p>
 
           <h3>HURBAX</h3>
           <p>
             Circuito español que se corre al aire libre, por el centro de la ciudad: 6 km de carrera y 6 estaciones en 2027 (5 y 5 en 2026), en individual, parejas o equipos de cuatro.
-            Funciona como una liga por puntos con ranking nacional y clasificación de clubes; en 2027 tiene cinco sedes, de Santander en marzo a Oviedo en junio, desde 50 €. Más detalles en <a href="/blog/que-es-hurbax">qué es HURBAX</a>.
+            Funciona como una liga por puntos con ranking nacional y clasificación de clubes; en 2027 tiene cinco sedes, de Santander en marzo a Oviedo en junio, desde 50 €. Más detalles en <Link href="/blog/que-es-hurbax">qué es HURBAX</Link>.
           </p>
 
           <h3>Hybrid Day</h3>
@@ -304,10 +305,10 @@ export default function Guia({ modTable = [], upcoming, total, madrid, counts, p
             sesiones a la semana se llega bien.
           </p>
           <ul>
-            <li>Cómo elegirla según tu perfil: <a href="/blog/carreras-hibridas-principiantes-primera-prueba">carreras híbridas para principiantes</a>.</li>
-            <li>Qué comprar primero, sin gastar de más: <a href="/blog/material-hyrox-carreras-obstaculos">material para HYROX y OCR</a> y, si vas a pista o pabellón, la <a href="/productos/zapatillas-hyrox">guía de zapatillas para HYROX</a>.</li>
-            <li>Si te tira el monte: las <a href="/productos/zapatillas-trail">zapatillas de trail con tacos para OCR</a> que elegiríamos.</li>
-            <li>Elegir fecha: el <a href="/calendario">calendario completo</a> o las de <a href="/carreras-hibridas/madrid">Madrid</a>, <a href="/carreras-hibridas/cataluna">Cataluña</a> y <a href="/carreras-hibridas/andalucia">Andalucía</a>.</li>
+            <li>Cómo elegirla según tu perfil: <Link href="/blog/carreras-hibridas-principiantes-primera-prueba">carreras híbridas para principiantes</Link>.</li>
+            <li>Qué comprar primero, sin gastar de más: <Link href="/blog/material-hyrox-carreras-obstaculos">material para HYROX y OCR</Link> y, si vas a pista o pabellón, la <Link href="/productos/zapatillas-hyrox">guía de zapatillas para HYROX</Link>.</li>
+            <li>Si te tira el monte: las <Link href="/productos/zapatillas-trail">zapatillas de trail con tacos para OCR</Link> que elegiríamos.</li>
+            <li>Elegir fecha: el <Link href="/calendario">calendario completo</Link> o las de <Link href="/carreras-hibridas/madrid">Madrid</Link>, <Link href="/carreras-hibridas/cataluna">Cataluña</Link> y <Link href="/carreras-hibridas/andalucia">Andalucía</Link>.</li>
           </ul>
 
           <h2 id="hyrox">Cómo es una prueba HYROX</h2>
@@ -334,8 +335,8 @@ export default function Guia({ modTable = [], upcoming, total, madrid, counts, p
             y llegar a las sandbag lunges sin piernas. La carrera se gana en la segunda mitad.
           </p>
           <p>
-            Para saber qué tiempo puedes hacer, mete tus parciales en la <a href="/calculadora-hyrox">calculadora HYROX</a>: te da el total y en qué rango de categoría estarías.
-            Tienes el formato completo, con los pesos oficiales de cada categoría y las sedes en España, en <a href="/blog/que-es-hyrox">qué es HYROX</a>.
+            Para saber qué tiempo puedes hacer, mete tus parciales en la <Link href="/calculadora-hyrox">calculadora HYROX</Link>: te da el total y en qué rango de categoría estarías.
+            Tienes el formato completo, con los pesos oficiales de cada categoría y las sedes en España, en <Link href="/blog/que-es-hyrox">qué es HYROX</Link>.
           </p>
 
           <h2 id="comparativa">HYROX vs OCR vs Spartan vs Hyatlón vs HURBAX: ¿en qué se diferencian?</h2>
@@ -353,7 +354,7 @@ export default function Guia({ modTable = [], upcoming, total, madrid, counts, p
               </tbody>
             </table>
           </div>
-          <p>Si quieres leer la comparación con más detalle, tienes el artículo <a href="/blog/hyrox-vs-ocr-diferencias">HYROX vs OCR: diferencias y cuál encaja contigo</a>.</p>
+          <p>Si quieres leer la comparación con más detalle, tienes el artículo <Link href="/blog/hyrox-vs-ocr-diferencias">HYROX vs OCR: diferencias y cuál encaja contigo</Link>.</p>
 
           <h2 id="categorias">¿Qué categoría elijo?</h2>
           <ul>
@@ -364,7 +365,7 @@ export default function Guia({ modTable = [], upcoming, total, madrid, counts, p
           </ul>
           <p>
             En OCR la división habitual es entre categoría de grupos de edad (Age Group), Open y Élite. En Élite los obstáculos no se pueden saltar y las penalizaciones son estrictas;
-            en Open puedes pedir ayuda y nadie te mira mal. Si dudas entre formatos individuales y por equipos, lee <a href="/blog">nuestras guías en el blog</a>.
+            en Open puedes pedir ayuda y nadie te mira mal. Si dudas entre formatos individuales y por equipos, lee <Link href="/blog">nuestras guías en el blog</Link>.
           </p>
 
           <h2 id="preparacion">¿Cómo me preparo para una carrera híbrida?</h2>
@@ -377,33 +378,33 @@ export default function Guia({ modTable = [], upcoming, total, madrid, counts, p
             <li><strong>Descarga la última semana</strong>: menos volumen, algo de intensidad corta y dormir bien.</li>
           </ol>
           <p>
-            Si no quieres pensar la planificación, el <a href="/plan-entrenamiento-hyrox">plan de entrenamiento gratis</a> te prepara las semanas que faltan hasta tu carrera, con cargas y descargas,
-            y lo puedes bajar en Excel o PDF. Si prefieres una tabla fija, sigue nuestro <a href="/blog/plan-entrenamiento-hyrox-12-semanas">plan HYROX de 12 semanas</a>.
-            Para encontrar dónde entrenar con sled y SkiErg, mira el <a href="/centros-entrenamiento">directorio de centros</a>.
+            Si no quieres pensar la planificación, el <Link href="/plan-entrenamiento-hyrox">plan de entrenamiento gratis</Link> te prepara las semanas que faltan hasta tu carrera, con cargas y descargas,
+            y lo puedes bajar en Excel o PDF. Si prefieres una tabla fija, sigue nuestro <Link href="/blog/plan-entrenamiento-hyrox-12-semanas">plan HYROX de 12 semanas</Link>.
+            Para encontrar dónde entrenar con sled y SkiErg, mira el <Link href="/centros-entrenamiento">directorio de centros</Link>.
           </p>
 
           <h2 id="material">Material recomendado</h2>
           <p>No hace falta gastar mucho para la primera. Por orden de importancia:</p>
           <ul>
-            <li><strong>Zapatillas</strong>: estables para HYROX (<a href="/productos/zapatillas-hyrox">guía de zapatillas HYROX</a>) o de trail con tacos para OCR (<a href="/productos/zapatillas-trail">guía de zapatillas trail para OCR</a>).</li>
-            <li><strong>Reloj GPS</strong> para controlar ritmos y la carga semanal (<a href="/productos/relojes">guía de relojes</a>).</li>
-            <li><strong>Pulsómetro de pecho</strong> si quieres datos fiables en las estaciones (<a href="/productos/pulsometros">guía de pulsómetros</a>).</li>
-            <li><strong>Ropa</strong> que no roce con barro ni sudor (<a href="/productos/ropa">guía de ropa técnica</a>).</li>
+            <li><strong>Zapatillas</strong>: estables para HYROX (<Link href="/productos/zapatillas-hyrox">guía de zapatillas HYROX</Link>) o de trail con tacos para OCR (<Link href="/productos/zapatillas-trail">guía de zapatillas trail para OCR</Link>).</li>
+            <li><strong>Reloj GPS</strong> para controlar ritmos y la carga semanal (<Link href="/productos/relojes">guía de relojes</Link>).</li>
+            <li><strong>Pulsómetro de pecho</strong> si quieres datos fiables en las estaciones (<Link href="/productos/pulsometros">guía de pulsómetros</Link>).</li>
+            <li><strong>Ropa</strong> que no roce con barro ni sudor (<Link href="/productos/ropa">guía de ropa técnica</Link>).</li>
           </ul>
-          <p>Lo tienes todo ordenado por necesidad, con pros y contras, en la guía de <a href="/blog/material-hyrox-carreras-obstaculos">material para HYROX y carreras de obstáculos</a>. Y si todavía dudas qué carrera hacer, lee cómo <a href="/blog/carreras-hibridas-principiantes-primera-prueba">elegir tu primera prueba</a>.</p>
+          <p>Lo tienes todo ordenado por necesidad, con pros y contras, en la guía de <Link href="/blog/material-hyrox-carreras-obstaculos">material para HYROX y carreras de obstáculos</Link>. Y si todavía dudas qué carrera hacer, lee cómo <Link href="/blog/carreras-hibridas-principiantes-primera-prueba">elegir tu primera prueba</Link>.</p>
 
           <h2 id="proximas">Próximas carreras híbridas en España</h2>
           {upcoming.length ? (
             <>
               <p>Estas son las siguientes {upcoming.length} pruebas de nuestro calendario, ordenadas por fecha. Fechas y precios los publica cada organizador: confirma siempre en su web.</p>
               <RaceList races={upcoming} pageUrl={url} compact />
-              <p><a href="/calendario" className="step-link">Ver las {total} carreras del calendario →</a></p>
+              <p><Link href="/calendario" className="step-link">Ver las {total} carreras del calendario →</Link></p>
             </>
           ) : (
-            <p>No hemos podido cargar el calendario ahora mismo. Lo tienes completo en <a href="/calendario">el calendario de carreras</a>.</p>
+            <p>No hemos podido cargar el calendario ahora mismo. Lo tienes completo en <Link href="/calendario">el calendario de carreras</Link>.</p>
           )}
           <p className="guide-cities">
-            Por zona: <a href="/carreras-hibridas/madrid">Madrid</a> · <a href="/carreras-hibridas/cataluna">Cataluña</a> · <a href="/carreras-hibridas/andalucia">Andalucía</a> · <a href="/carreras-hibridas/comunidad-valenciana">Comunidad Valenciana</a> · <a href="/carreras-hibridas/canarias">Canarias</a> · <a href="/carreras-hibridas/galicia">Galicia</a> · <a href="/carreras-hibridas/bilbao">Bilbao</a> · <a href="/carreras-hibridas/zaragoza">Zaragoza</a>
+            Por zona: <Link href="/carreras-hibridas/madrid">Madrid</Link> · <Link href="/carreras-hibridas/cataluna">Cataluña</Link> · <Link href="/carreras-hibridas/andalucia">Andalucía</Link> · <Link href="/carreras-hibridas/comunidad-valenciana">Comunidad Valenciana</Link> · <Link href="/carreras-hibridas/canarias">Canarias</Link> · <Link href="/carreras-hibridas/galicia">Galicia</Link> · <Link href="/carreras-hibridas/bilbao">Bilbao</Link> · <Link href="/carreras-hibridas/zaragoza">Zaragoza</Link>
           </p>
 
           <h2 id="faq">Preguntas frecuentes</h2>

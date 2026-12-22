@@ -241,7 +241,7 @@ export default function CentrosEntrenamiento() {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd([{ name: "Inicio", href: "/" }, { name: "Centros de entrenamiento" }], `${SITE_URL}/centros-entrenamiento`)) }} />
       </Head>
 
-      <style>{`
+      <style dangerouslySetInnerHTML={{ __html: `
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
         body { background:var(--bg); color:var(--text); font-family:var(--font-body); }
         a { color:inherit; text-decoration:none; }
@@ -349,7 +349,7 @@ export default function CentrosEntrenamiento() {
           .filter-row { flex-wrap:nowrap; overflow-x:auto; -webkit-overflow-scrolling:touch; scrollbar-width:none; margin-right:-1rem; padding-right:1rem; }
           .filter-chip { flex:0 0 auto; white-space:nowrap; }
         }
-      `}</style>
+      ` }} />
 
       <SiteHeader activePath="/centros-entrenamiento" />
 
@@ -367,8 +367,8 @@ export default function CentrosEntrenamiento() {
           </p>
           <p className="page-sub">
             Cada ciudad tiene su página con los centros, la dirección y la web, y las próximas carreras de la zona, para que sepas dónde
-            entrenar y dónde competir. Si ya tienes fecha, el <a href="/plan-entrenamiento-hyrox">plan de entrenamiento gratis</a> te dice
-            qué hacer cada semana, y en el <a href="/calendario">calendario de carreras híbridas</a> están todas las pruebas de España.
+            entrenar y dónde competir. Si ya tienes fecha, el <Link href="/plan-entrenamiento-hyrox">plan de entrenamiento gratis</Link> te dice
+            qué hacer cada semana, y en el <Link href="/calendario">calendario de carreras híbridas</Link> están todas las pruebas de España.
           </p>
           <p className="page-sub page-sub--cities">
             Ciudades con más centros:{" "}
@@ -548,9 +548,9 @@ export default function CentrosEntrenamiento() {
             Si gestionas un centro de entrenamiento funcional, CrossFit, HYROX u OCR
             y quieres aparecer en el directorio, escríbenos. El listado es gratuito.
           </p>
-          <a href="/contacto-organizadores" className="btn-line cta-line">
+          <Link href="/contacto-organizadores" className="btn-line cta-line">
             Añadir mi centro
-          </a>
+          </Link>
         </div>
 
         {/* Contenido pilar (22-12-2026): comunidades, training clubs, cómo elegir y FAQ */}
@@ -585,8 +585,8 @@ export default function CentrosEntrenamiento() {
             <li><strong>Bono o drop-in:</strong> si ya pagas un gimnasio, busca un box que venda clases sueltas para las sesiones específicas.</li>
           </ul>
           <p>
-            Cuando tengas fecha, el <a href="/plan-entrenamiento-hyrox">plan de entrenamiento gratis</a> te dice qué sesiones hacer en el gimnasio y cuáles en la calle,
-            y en el <a href="/calendario">calendario de carreras híbridas</a> ves qué pruebas tienes cerca.
+            Cuando tengas fecha, el <Link href="/plan-entrenamiento-hyrox">plan de entrenamiento gratis</Link> te dice qué sesiones hacer en el gimnasio y cuáles en la calle,
+            y en el <Link href="/calendario">calendario de carreras híbridas</Link> ves qué pruebas tienes cerca.
           </p>
 
           <FaqBlock faq={CENTROS_FAQ} id="faq" />

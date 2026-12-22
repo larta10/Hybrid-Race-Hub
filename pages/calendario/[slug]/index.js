@@ -12,6 +12,7 @@ import { monthsWithCounts } from "../../../lib/calendar-months";
 import { HYBRID_CITIES, raceMatchesCity } from "../../../lib/hybrid-cities";
 import { fechaLarga } from "../../../lib/dates";
 
+import Link from "next/link";
 const hubSlugs = races => hubModalities(races).filter(m => !m.fixedHub).map(m => m.slug);
 
 export async function getStaticPaths() {
@@ -85,6 +86,7 @@ export default function Hub({ mod, races, regions, season, months, others, gener
             Ahora mismo hay {n} carreras {mod.name} con fecha en nuestro calendario{cities.length ? `, en ${cities.length > 6 ? `${cities.slice(0, 6).join(", ")} y otras` : cities.join(", ")}` : ""}.
             Cada tarjeta lleva a su ficha, con la sede, el precio publicado, el estado de la inscripción y el enlace a la web oficial.
           </p>
+          <h2 id="carreras">Próximas carreras {mod.name} con fecha</h2>
           <RaceList races={races} />
 
           {regions.length > 0 && (
@@ -108,7 +110,7 @@ export default function Hub({ mod, races, regions, season, months, others, gener
           <p>
             Antes de inscribirte, lee <a href={mod.guide.href}>{mod.guide.label.charAt(0).toLowerCase() + mod.guide.label.slice(1)}</a>.
             Para el calzado, la guía de <a href={mod.ranking.href}>{mod.ranking.label.toLowerCase()}</a>, y para encontrar box con material,
-            el <a href="/centros-entrenamiento">directorio de centros por ciudad</a>.
+            el <Link href="/centros-entrenamiento">directorio de centros por ciudad</Link>.
           </p>
 
           <Related title="Otras modalidades" links={others.map(o => ({ href: o.href, label: `${o.label} (${o.n})` }))} />

@@ -1,6 +1,7 @@
 /* Plan HYROX para principiantes: generador con el nivel ya puesto y guía propia. */
 import PlanLanding from "../../components/plan/PlanLanding";
 
+import Link from "next/link";
 const FAQS = [
   { q: "¿Puedo hacer una HYROX sin haber competido nunca?", a: "Sí. Para la categoría Open no hay que clasificarse ni acreditar ninguna marca, y las estaciones no piden técnica difícil. Lo que sí hace falta es poder correr: si aguantas 30 minutos seguidos a ritmo suave, con un plan de 10 a 12 semanas llegas a la meta." },
   { q: "¿Cuánto se tarda en terminar una primera HYROX?", a: "Depende mucho de cómo corras. En un estudio con deportistas aficionados que simularon la prueba, la media fue de 86 minutos. Para una primera carrera es más útil ponerse como objetivo no parar en las estaciones que perseguir un tiempo." },
@@ -68,17 +69,17 @@ export default function PlanHyroxPrincipiantes() {
         <li><strong>Entrenar solo las estaciones.</strong> Son lo vistoso, pero la carrera es más de la mitad del tiempo. Quien llega corriendo bien, llega.</li>
         <li><strong>Hacer todos los días a tope.</strong> Los rodajes fáciles tienen que ser fáciles de verdad. Si no puedes hablar, vas rápido.</li>
         <li><strong>Saltarse la descarga porque te encuentras bien.</strong> Te encuentras bien precisamente porque aún no has acumulado cansancio. Respétala.</li>
-        <li><strong>No probar nunca el trineo.</strong> Si tu gimnasio no tiene, busca un centro en el <a href="/centros-entrenamiento">directorio</a> y ve dos o tres veces antes de la carrera.</li>
+        <li><strong>No probar nunca el trineo.</strong> Si tu gimnasio no tiene, busca un centro en el <Link href="/centros-entrenamiento">directorio</Link> y ve dos o tres veces antes de la carrera.</li>
         <li><strong>Salir rápido el día de la carrera.</strong> El primer kilómetro, más lento de lo que te pide el cuerpo. Quedan siete.</li>
       </ol>
 
       <h2 id="siguiente">Antes de inscribirte</h2>
       <p>
-        Si aún no tienes claro el formato, lee <a href="/blog/que-es-hyrox">qué es HYROX</a>, con las estaciones y los pesos de cada categoría, y{" "}
-        <a href="/blog/carreras-hibridas-principiantes-primera-prueba">cómo elegir tu primera carrera híbrida</a>. Las sedes y fechas están en el{" "}
-        <a href="/blog/calendario-hyrox-espana-2027">calendario HYROX de España</a>: cuenta al menos diez semanas desde hoy. Y si vais a ir dos, mira
-        el <a href="/plan-entrenamiento-hyrox/dobles">plan para dobles</a>. La guía completa del plan está en la página del{" "}
-        <a href="/plan-entrenamiento-hyrox">plan de entrenamiento HYROX</a>.
+        Si aún no tienes claro el formato, lee <Link href="/blog/que-es-hyrox">qué es HYROX</Link>, con las estaciones y los pesos de cada categoría, y{" "}
+        <Link href="/blog/carreras-hibridas-principiantes-primera-prueba">cómo elegir tu primera carrera híbrida</Link>. Las sedes y fechas están en el{" "}
+        <Link href="/blog/calendario-hyrox-espana-2027">calendario HYROX de España</Link>: cuenta al menos diez semanas desde hoy. Y si vais a ir dos, mira
+        el <Link href="/plan-entrenamiento-hyrox/dobles">plan para dobles</Link>. La guía completa del plan está en la página del{" "}
+        <Link href="/plan-entrenamiento-hyrox">plan de entrenamiento HYROX</Link>.
       </p>
     </PlanLanding>
   );

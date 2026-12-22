@@ -2,6 +2,7 @@ import Head from "next/head";
 import { SUPABASE_URL, ANON_KEY } from "../../lib/shared";
 
 import { SITE_URL, ROBOTS_INDEX } from "../../lib/site";
+import Link from "next/link";
 function parseMarkdown(md) {
   if (!md) return "";
   // Escapar HTML antes de aplicar el markdown (evita XSS desde la BD)
@@ -39,7 +40,7 @@ export default function ArticlePage({ article }) {
   if (!article) {
     return (
       <div style={{ background: "var(--bg)", minHeight: "100svh", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center", gap: "1rem" }}>
-        <a href="/comunidad" style={{ color: "var(--text)", textDecoration: "underline" }}>← Volver a Comunidad</a>
+        <Link href="/comunidad" style={{ color: "var(--text)", textDecoration: "underline" }}>← Volver a Comunidad</Link>
         <h1 style={{ color: "var(--text)", fontFamily: "var(--font-display)" }}>Artículo no encontrado</h1>
       </div>
     );
@@ -124,7 +125,7 @@ export default function ArticlePage({ article }) {
       `}</style>
 
       <div className="article-page">
-        <a href="/comunidad" className="back-link">← Volver a Comunidad</a>
+        <Link href="/comunidad" className="back-link">← Volver a Comunidad</Link>
 
         <header className="article-header">
           <p className="article-cat">{article.category}</p>
@@ -136,7 +137,9 @@ export default function ArticlePage({ article }) {
           </p>
         </header>
 
+        {/* Portada subida por el usuario desde cualquier dominio: sin optimizador */}
         {article.cover_image_url && (
+          // eslint-disable-next-line @next/next/no-img-element
           <img src={article.cover_image_url} alt={article.title} className="article-cover" />
         )}
 
@@ -146,7 +149,7 @@ export default function ArticlePage({ article }) {
         />
 
         <div className="article-footer">
-          <a href="/comunidad" className="back-btn">← Más artículos</a>
+          <Link href="/comunidad" className="back-btn">← Más artículos</Link>
         </div>
       </div>
     </>

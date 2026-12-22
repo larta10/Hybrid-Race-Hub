@@ -5,7 +5,7 @@ import { PODCASTS } from "../../data/podcasts.js";
 const es = PODCASTS.filter(p => p.lang === "ES").length;
 const en = PODCASTS.filter(p => p.lang === "EN").length;
 
-export default {
+const article = {
   slug: "mejores-podcasts-hyrox-deporte-hibrido",
   title: "Los mejores podcasts de HYROX y deporte híbrido (en español e inglés)",
   metaTitle: "Los mejores podcasts de HYROX y deporte híbrido (en español e inglés)",
@@ -73,3 +73,5 @@ export default {
 <div data-block="faq"></div>
 `,
 };
+
+export default article;

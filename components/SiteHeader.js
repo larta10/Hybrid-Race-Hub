@@ -2,6 +2,7 @@
 import { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 
+import Link from "next/link";
 const MAIN = [
   { href: "/calendario", label: "Calendario" },
   { href: "/plan-entrenamiento-hyrox", label: "Plan gratis" },
@@ -59,11 +60,11 @@ export default function SiteHeader({ activePath }) {
   return (
     <header className="sh">
       <div className="sh-inner">
-        <a href="/" className="sh-brand" aria-label="Hybrid Race Hub, inicio">
+        <Link href="/" className="sh-brand" aria-label="Hybrid Race Hub, inicio">
           <Image src="/logo-icon.svg" alt="" width={30} height={30} className="logo-light" />
           <Image src="/logo-icon-light.svg" alt="" width={30} height={30} loading="eager" className="logo-dark" />
           <span className="sh-name">Hybrid Race Hub</span>
-        </a>
+        </Link>
         <nav className="sh-nav" aria-label="Navegación principal">
           {MAIN.map(l => <a key={l.href} href={l.href} className={isActive(l.href) ? "is-active" : undefined}>{l.label}</a>)}
         </nav>

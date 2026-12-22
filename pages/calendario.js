@@ -18,6 +18,7 @@ import { withOfficialUrl } from "../lib/race-links";
 import RACE_REDIRECTS from "../lib/race-redirects.json";
 import FaqBlock, { faqLd } from "../components/FaqBlock";
 
+import Link from "next/link";
 // El HTML sale ya con todas las carreras futuras (ISR cada hora): Google ve el calendario
 // sin ejecutar JS y los filtros trabajan en el navegador sobre estos datos, sin más consultas.
 export async function getStaticProps() {
@@ -187,7 +188,7 @@ export default function Calendario({ races = [], season, today, recent = [], mon
       (!f.mes || (r.fecha_iso || "").startsWith(f.mes)) &&
       words.every(w => hay.includes(w));
   };
-  const filtered = useMemo(() => races.filter(r => match(r, { region, mod, mes, q })), [races, region, mod, mes, q]); // eslint-disable-line react-hooks/exhaustive-deps
+  const filtered = useMemo(() => races.filter(r => match(r, { region, mod, mes, q })), [races, region, mod, mes, q]);
   // Sin resultados: cuántas habría quitando cada filtro, para ofrecer la salida más útil
   const escapes = useMemo(() => {
     if (filtered.length) return [];
@@ -198,7 +199,7 @@ export default function Calendario({ races = [], season, today, recent = [], mon
       region && { key: "region", label: `Quitar ${region}`, run: () => setRegion("") },
       mod && { key: "mod", label: "Quitar la modalidad", run: () => setMod("") },
     ].filter(Boolean).map(e => ({ ...e, n: races.filter(r => match(r, { ...f, [e.key]: "" })).length })).filter(e => e.n > 0);
-  }, [filtered.length, races, region, mod, mes, q]); // eslint-disable-line react-hooks/exhaustive-deps
+  }, [filtered.length, races, region, mod, mes, q]);
 
   const anyFilter = region || mod || mes || q.trim();
   const set = (fn, type) => v => { if (v) track("calendar_filter", { filter_type: type, filter_value: v }); fn(v); };
@@ -325,15 +326,15 @@ export default function Calendario({ races = [], season, today, recent = [], mon
 
           <h2 id="elegir">Cómo elegir tu prueba</h2>
           <ul className="cal-guide">
-            <li><strong>Si vienes de correr:</strong> HYROX o el <a href="/blog/que-es-el-hyatlon">Hyatlón</a>. Hay 1 km de carrera entre estación y estación, así que tu fondo cuenta mucho; lo que tendrás que entrenar son el trineo y los wall balls.</li>
+            <li><strong>Si vienes de correr:</strong> HYROX o el <Link href="/blog/que-es-el-hyatlon">Hyatlón</Link>. Hay 1 km de carrera entre estación y estación, así que tu fondo cuenta mucho; lo que tendrás que entrenar son el trineo y los wall balls.</li>
             <li><strong>Si vienes del box o del gimnasio:</strong> DEKA (menos carrera y más estaciones) o una competición por parejas. El tramo de carrera es corto y gana quien no se para.</li>
             <li><strong>Si prefieres el monte:</strong> una OCR o una Spartan Sprint. Barro, desnivel y obstáculos, y cada recorrido es distinto.</li>
-            <li><strong>Si quieres algo diferente:</strong> <a href="/blog/que-es-hurbax">HURBAX</a>, que se corre por el centro de la ciudad, o ATHX, que mezcla fuerza máxima, motor y metcon.</li>
+            <li><strong>Si quieres algo diferente:</strong> <Link href="/blog/que-es-hurbax">HURBAX</Link>, que se corre por el centro de la ciudad, o ATHX, que mezcla fuerza máxima, motor y metcon.</li>
           </ul>
           <p>
             Antes de pagar, mira tres cosas en la ficha: el formato (individual, parejas o relevos), las semanas que faltan y si la inscripción está abierta.
-            Las fechas de HYROX tienen su propia página, el <a href="/blog/calendario-hyrox-espana-2027">calendario HYROX España 2027</a>. Cuando elijas,
-            el <a href="/plan-entrenamiento-hyrox">plan de entrenamiento gratis</a> te da las semanas que faltan, y en los <a href="/centros-entrenamiento">centros de entrenamiento</a> tienes dónde preparar las estaciones.
+            Las fechas de HYROX tienen su propia página, el <Link href="/blog/calendario-hyrox-espana-2027">calendario HYROX España 2027</Link>. Cuando elijas,
+            el <Link href="/plan-entrenamiento-hyrox">plan de entrenamiento gratis</Link> te da las semanas que faltan, y en los <Link href="/centros-entrenamiento">centros de entrenamiento</Link> tienes dónde preparar las estaciones.
           </p>
 
           {summary && <FaqBlock faq={calendarFaq({ races, season, summary })} id="faq" />}

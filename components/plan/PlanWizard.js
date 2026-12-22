@@ -12,6 +12,7 @@ import { MI_PLAN_PATH } from "../../lib/plan/from-race.js";
 import { trackPlan } from "../../lib/track";
 import s from "./plan.module.css";
 
+import Link from "next/link";
 const STEPS = ["prueba", "fecha", "nivel", "ritmo", "dias", "minutos", "material", "debiles", "datos"];
 const EMPTY = { prueba: null, fecha: "", sinFecha: false, nivel: null, ritmoTipo: "t5k", ritmo: "", dias: null, min: null, material: null, debiles: [], edad: "", peso: "", altura: "", carrera: null };
 
@@ -103,6 +104,8 @@ export default function PlanWizard({ presets = {} }) {
     if (!isComplete(input)) { go(STEPS.findIndex(k => !valid[k])); return; }
     const weeks = planLength(input.fecha, today || madridToday()).weeks;
     trackPlan("plan_generated", { prueba: input.prueba, semanas: weeks, nivel: input.nivel, dias: input.dias, con_fecha: !!input.fecha });
+    // Carga completa a propósito: /mi-plan lee el plan de la URL al montar y así se comparte tal cual
+    // eslint-disable-next-line @next/next/no-location-assign-relative-destination
     window.location.assign(`${MI_PLAN_PATH}?${toQueryString(input)}`);
   }
   // En las preguntas de una sola respuesta, tocar la opción ya pasa a la siguiente
@@ -160,7 +163,7 @@ export default function PlanWizard({ presets = {} }) {
             </label>
             {fechaMsg && !a.sinFecha && <p className={len.mode === "pasada" ? s.error : s.info} role="status">{fechaMsg}</p>}
             <Option label="Aún no tengo fecha" sub="Bloque de 12 semanas que acaba con un test" selected={a.sinFecha} onClick={() => pick({ sinFecha: true })} />
-            <p className={s.hint}>¿Buscas carrera? Mira el <a href="/calendario">calendario</a> y vuelve desde su ficha.</p>
+            <p className={s.hint}>¿Buscas carrera? Mira el <Link href="/calendario">calendario</Link> y vuelve desde su ficha.</p>
           </>
         )}
 

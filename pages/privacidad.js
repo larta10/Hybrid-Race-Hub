@@ -5,6 +5,7 @@ import { SITE_URL, SITE_EMAIL, pageTitle, breadcrumbLd, ROBOTS_INDEX } from "../
 import { openConsentSettings } from "../lib/consent";
 import { fechaLarga } from "../lib/dates";
 
+import Link from "next/link";
 const UPDATED = "2026-11-10";
 
 export default function Privacidad() {
@@ -73,7 +74,7 @@ export default function Privacidad() {
           <h2 id="cookies">Cookies</h2>
           <p>
             Usamos cookies técnicas y, solo si las aceptas, cookies de analítica (Google Analytics) y de publicidad (Google Ads y, si se activa, Meta).
-            Lo tienes explicado en la <a href="/politica-cookies">política de cookies</a> y puedes cambiar tu elección cuando quieras:{" "}
+            Lo tienes explicado en la <Link href="/politica-cookies">política de cookies</Link> y puedes cambiar tu elección cuando quieras:{" "}
             <button type="button" className="sf-consent-link" onClick={openConsentSettings}>configurar cookies</button>.
           </p>
         </div>

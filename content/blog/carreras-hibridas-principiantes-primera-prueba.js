@@ -1,6 +1,6 @@
 // Artículo: elegir la primera carrera híbrida. Formatos verificados en webs oficiales (15-10-2026):
 // HYROX (hyrox.com), Spartan y DEKA (es.spartan.com), Desafío de Guerreros y Survivor Race (webs oficiales).
-export default {
+const article = {
   slug: "carreras-hibridas-principiantes-primera-prueba",
   title: "Carreras híbridas para principiantes: cómo elegir tu primera prueba en España",
   metaTitle: "Carreras híbridas para principiantes: cómo elegir tu primera prueba en España",
@@ -116,3 +116,5 @@ export default {
 <div data-block="faq"></div>
 `,
 };
+
+export default article;

@@ -1,5 +1,5 @@
 // Artículo: material para HYROX y OCR. Recomendaciones editoriales, sin enlaces de compra ni precios.
-export default {
+const article = {
   slug: "material-hyrox-carreras-obstaculos",
   title: "Material para HYROX y carreras de obstáculos: lo que de verdad necesitas",
   metaTitle: "Material para HYROX y carreras de obstáculos: lo que de verdad necesitas",
@@ -159,3 +159,5 @@ export default {
 <div data-block="faq"></div>
 `,
 };
+
+export default article;

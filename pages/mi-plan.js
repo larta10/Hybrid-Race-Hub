@@ -13,6 +13,7 @@ import { fechaLarga } from "../lib/dates";
 import { SITE_URL, ROBOTS_NOINDEX } from "../lib/site";
 import s from "../components/plan/plan.module.css";
 
+import Link from "next/link";
 export async function getServerSideProps({ query, res }) {
   const input = parseParams(query);
   const qs = toQueryString(input);
@@ -125,8 +126,8 @@ export default function MiPlan({ input, qs, today, race, others, emailEnabled })
 
         <div className={s.foot}>
           <a className="btn-line" href={`${landing}?${qs}`}>Cambiar respuestas</a>
-          <a className="btn-line" href="/calendario">Ver el calendario</a>
-          <a className="btn-line" href="/centros-entrenamiento">Dónde entrenar</a>
+          <Link className="btn-line" href="/calendario">Ver el calendario</Link>
+          <Link className="btn-line" href="/centros-entrenamiento">Dónde entrenar</Link>
         </div>
       </article>
     </PageShell>

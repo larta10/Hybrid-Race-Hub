@@ -131,3 +131,64 @@ Re-rastreo tras la fase 3:
 - 333 URLs, 330 indexables;
 - 0 errores, 0 títulos o H1 duplicados, 0 huérfanas;
 - única página fina: /contacto-organizadores (177 palabras, ya ampliada).
+
+## Fase 4: rendimiento, accesibilidad y limpieza
+
+**Lighthouse móvil** (`node scripts/qa/lighthouse-mobile.mjs`, build de producción en local; objetivo Perf ≥90, A11y ≥95, BP ≥95, SEO 100):
+
+| URL | Perf | A11y | BP | SEO | LCP |
+|---|---|---|---|---|---|
+| / | 95 | 100 | 100 | 100 | 2,8 s |
+| /calendario | 98 | 100 | 100 | 100 | 2,4 s |
+| /calendario/2027/enero | 97 | 100 | 100 | 100 | 2,5 s |
+| /carreras/hyrox-madrid-2027 | 97 | 100 | 100 | 100 | 2,6 s |
+| /carreras/hybrid-day-vigo-2026 | 97 | 100 | 100 | 100 | 2,5 s |
+| /carreras-hibridas/andalucia | 99 | 100 | 100 | 100 | 2,3 s |
+| /centros-entrenamiento | 92 | 100 | 100 | 100 | 3,2 s |
+| /centros-entrenamiento/vigo | 97 | 100 | 100 | 100 | 2,5 s |
+| /blog/calendario-hyrox-espana-2027 | 95 | 100 | 100 | 100 | 2,9 s |
+| /plan-entrenamiento-hyrox | 97 | 100 | 100 | 100 | 2,6 s |
+| /que-es-una-carrera-hibrida | 96 | 100 | 100 | 100 | 2,7 s |
+| /contacto-organizadores | 96 | 100 | 100 | 100 | 2,7 s |
+
+CLS 0 en todas. En la primera pasada fallaban cuatro cosas, ya corregidas:
+- **/centros-entrenamiento con un error de hidratación** (React #423, BP 96). Venía de antes: un `<style>` con `content:""`. React escapa las comillas en el servidor, el texto ya no coincide en el cliente y se repintaba toda la página. Ahora los `<style>` con caracteres escapables usan `dangerouslySetInnerHTML`.
+- **Orden de títulos en las páginas de mes y de modalidad**: se pasaba de H1 a los H3 de las tarjetas. Se ha añadido un H2 «Las N carreras de {mes}».
+- **Enlace sin subrayar dentro de un párrafo** en /contacto-organizadores.
+- **El pilar HYROX 2027 dio 84 en la primera medición** y 95 en la segunda. El LCP es la foto de portada (`next/image` con `priority`) y el 81 % es tiempo de render. Es variación entre pasadas, no un problema de la página.
+
+El único aviso que queda en todas es el JavaScript sin usar de GTM. Va detrás del consentimiento y no se ha tocado.
+
+**axe-core** (`node scripts/qa/axe-2026-12-22.mjs`, WCAG 2.1 A/AA, móvil): 0 errores graves o críticos en las 12 URLs, en tema oscuro y en claro (`--light`). La consola queda limpia en las 7 plantillas revisadas.
+
+**Lint y build**
+- `npm run lint`: 0 errores y 0 avisos. Había 202.
+- 182 enlaces internos pasados de `<a>` a `<Link>` en 30 archivos, convertidos en las posiciones que da ESLint.
+- 9 artículos del blog con `export default` anónimo, ahora con nombre.
+- 3 directivas `eslint-disable` que no hacían nada, eliminadas.
+- Las 5 `<img>` que quedan llevan su motivo: dos SVG de 30 px, el sello y dos portadas de usuarios de cualquier dominio. `window.location.assign` hacia /mi-plan es una carga completa a propósito.
+- `npm run build` compila sin avisos.
+
+**Limpieza (sin borrar nada)**
+- `AUDITORIA*.md` e `INFORME-*.md` → `docs/historico/` con `git mv`, y un README que explica qué hay.
+- `audit-report-*.json` y `audit-seo-*.json` → `docs/historico/`. Son locales e ignorados por git.
+- `fix-ccaa.mjs` e `insert-new-races.mjs` → `scripts/legacy/`. Ningún import ni script de `package.json` los usaba.
+- Se ha actualizado la referencia a `AUDITORIA.md` en `lib/shared.js`.
+- `.gitignore` ya excluía `.env*.local`, `.next/`, `output/`, `qa-screenshots/`, `audit-screenshots/` y `backups/`. No hace falta cambiarlo.
+
+## Pendiente (no se ha podido hacer o no conviene hoy)
+
+- **23 carreras futuras sin precio**: su web oficial no lo publica todavía. La lista está en la fase 1.
+- **Precio de HYROX**: sigue sin publicarse fuera de la tienda oficial. No se ha puesto ninguno.
+- **Spartan Madrid 2026** duplicada (ids 3 y 66) y **6 filas sin fecha**: no se borra nada sin tu permiso.
+- **Titles de las fichas**: la plantilla «{Nombre} {año}: fecha, precio e inscripción» se publicó ayer (21-12). Antes de tocarla otra vez hay que medir su CTR 3-4 semanas; si las fichas DEKA siguen por debajo del 2 %, probar con la fecha en el title («DEKA Torremolinos 2027: 27-28 feb y precio»).
+- **Metas largas en /productos/***: es la zona de afiliación, fuera de alcance por indicación.
+- **Fichas de 2026 sin edición nueva**: siguen indexables. Revisar en marzo si se redirigen a su comunidad.
+
+## Las 5 siguientes acciones, por impacto en tráfico
+
+1. **Pedir reindexación de /calendario y /centros-entrenamiento** en Search Console y enviar IndexNow de las URLs cambiadas. Están en la posición 11-12 y es el salto más grande disponible: pasar a la primera página multiplica los clics de dos de las URLs con más impresiones. El contenido pilar nuevo ya está publicado.
+2. **Medir en 3-4 semanas el CTR de las guías** (HYROX, HURBAX, Hyatlón, diferencias, carrera híbrida) con los titles nuevos. Si alguna sigue por debajo del 2 % con posición ≤5, rehacer el title con la pregunta exacta de la consulta que más impresiones le da.
+3. **Completar el precio de las 23 carreras futuras** en cuanto cada organizador lo publique: semanalmente, con `scripts/check-race-urls.mjs` y revisión manual. El precio en la meta es lo que más mueve el CTR de las fichas, y sus consultas («precio», «inscripción») son de alta intención.
+4. **Distancia entre escritorio (posición 9,3) y móvil (5,9)**. En escritorio compiten más agregadores y webs oficiales. Las tablas nuevas y FAQPage en calendario, centros, comunidades y guías dan más resultados enriquecidos. Revisar en Search Console, filtrando por escritorio, qué consultas pierden posición, empezando por «hyrox {ciudad}».
+5. **Repetir en las páginas de ciudad de centros** (`/centros-entrenamiento/{ciudad}`, 31 páginas) lo hecho hoy en las comunidades: un párrafo calculado y FAQ. Son la puerta de entrada local de «gimnasio hyrox {ciudad}» y hoy tienen menos texto propio que las comunidades.

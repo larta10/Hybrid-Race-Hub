@@ -22,6 +22,7 @@ import PlanCta from "../../components/plan/PlanCta";
 import RACE_REDIRECTS from "../../lib/race-redirects.json";
 import { raceAbout, raceGettingThere, registrationWindow, mapsHref } from "../../lib/race-copy";
 
+import Link from "next/link";
 // Las ediciones celebradas siguen indexables un año (con aviso y pruebas parecidas); las que tienen
 // la siguiente edición publicada llevan 301 (lib/race-redirects.json) y no llegan aquí.
 const NOINDEX_AFTER_DAYS = 365;
@@ -242,7 +243,7 @@ export default function Ficha({ about = [], gettingThere = null, regWindow = nul
           <h1 className="guide-title">{h1}</h1>
           <p className="guide-updated">
             {updated ? <>Dato actualizado el <time dateTime={updated}>{fechaLarga(updated)}</time></> : null}
-            {" · "}<a href="/como-verificamos-las-carreras">Cómo verificamos las carreras</a>
+            {" · "}<Link href="/como-verificamos-las-carreras">Cómo verificamos las carreras</Link>
           </p>
         </div>
 
@@ -305,7 +306,7 @@ export default function Ficha({ about = [], gettingThere = null, regWindow = nul
               <p><a href={mapHref} target="_blank" rel="nofollow noopener noreferrer">Ver la sede en el mapa</a>{ccaaPage && <> · <a href={`/carreras-hibridas/${ccaaPage.slug}`}>Más carreras híbridas {ccaaPage.en}</a></>}</p>
             </section>
           )}
-          {isHyrox && <p>Todas las sedes y fechas de la temporada en el <a href="/blog/calendario-hyrox-espana-2027">calendario HYROX España 2027</a>.</p>}
+          {isHyrox && <p>Todas las sedes y fechas de la temporada en el <Link href="/blog/calendario-hyrox-espana-2027">calendario HYROX España 2027</Link>.</p>}
           {!gettingThere && ccaaPage && <p>Más carreras de la zona en <a href={`/carreras-hibridas/${ccaaPage.slug}`}>carreras híbridas {ccaaPage.en}</a>.</p>}
           {!past && teamRace && <PartnerBuscarPareja variant="compacta" placement="ficha_carrera" />}
           <p className="guide-note">Fecha, precio y plazas los publica el organizador y pueden cambiar: confírmalos en su web antes de pagar.</p>
@@ -335,7 +336,7 @@ export default function Ficha({ about = [], gettingThere = null, regWindow = nul
           <p>
             Lo primero que conviene tener resuelto son las zapatillas. Para esta modalidad, mira la guía de{" "}
             <a href={mod.ranking.href}>{mod.ranking.label.toLowerCase()}</a>; y si es tu primera, la guía de{" "}
-            <a href="/blog/material-hyrox-carreras-obstaculos">material para HYROX y carreras de obstáculos</a> ordena por prioridad lo que hace falta y lo que no.
+            <Link href="/blog/material-hyrox-carreras-obstaculos">material para HYROX y carreras de obstáculos</Link> ordena por prioridad lo que hace falta y lo que no.
           </p>
 
           {sameMod.length > 0 && (

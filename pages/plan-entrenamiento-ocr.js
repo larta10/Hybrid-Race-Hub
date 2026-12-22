@@ -2,6 +2,7 @@
    Distancias de Spartan según lib/modalities.js (Sprint ~5 km, Super ~10 km, Beast ~21 km). */
 import PlanLanding from "../components/plan/PlanLanding";
 
+import Link from "next/link";
 const FAQS = [
   { q: "¿Cuánto hay que entrenar para una carrera de obstáculos?", a: "Para una de 5 km, 8 semanas con tres días bastan si ya haces algo de deporte. Para 10 o 12 km, cuenta con 10 a 12 semanas. Para 20 km o más, de 12 a 16 y una tirada larga semanal que llegue a las dos horas y media." },
   { q: "¿Puedo preparar una OCR sin gimnasio?", a: "Sí, es la prueba que mejor se prepara en la calle. Hace falta un sitio donde colgarse (una barra de parque sirve), una mochila que puedas cargar y cuestas. El plan tiene una opción para entrenar en casa o en el parque y adapta cada sesión." },
@@ -82,7 +83,7 @@ export default function PlanOcr() {
       </ul>
       <p>
         Lo que no se puede imitar en casa son los obstáculos técnicos: anillas, barras giratorias, muros altos. Si tu carrera los tiene y te preocupan, ve dos
-        o tres veces a un centro con circuito antes de la prueba; hay varios en el <a href="/centros-entrenamiento">directorio de centros</a>.
+        o tres veces a un centro con circuito antes de la prueba; hay varios en el <Link href="/centros-entrenamiento">directorio de centros</Link>.
       </p>
 
       <h2 id="errores">Lo que más se paga el día de la carrera</h2>
@@ -90,14 +91,14 @@ export default function PlanOcr() {
         <li><strong>Entrenar solo en asfalto.</strong> Las bajadas por terreno suelto castigan piernas que no las han visto nunca.</li>
         <li><strong>Dejar el agarre para el final.</strong> Mejora despacio. Dos minutos colgado repartidos en cada sesión hacen más que una hora el último mes.</li>
         <li><strong>Correr hasta el obstáculo y llegar sin aire.</strong> Baja el ritmo veinte metros antes, respira y entra.</li>
-        <li><strong>Estrenar zapatillas.</strong> Para barro hacen falta tacos; mira la guía de <a href="/productos/zapatillas-trail">zapatillas de trail para OCR</a>.</li>
+        <li><strong>Estrenar zapatillas.</strong> Para barro hacen falta tacos; mira la guía de <Link href="/productos/zapatillas-trail">zapatillas de trail para OCR</Link>.</li>
       </ol>
 
       <h2 id="mas">Para seguir</h2>
       <p>
-        Las fechas están en el <a href="/calendario/ocr">calendario de carreras de obstáculos</a>: desde la ficha de cada carrera puedes abrir este plan con la
-        fecha ya puesta. Si es la primera, lee <a href="/blog/primera-carrera-obstaculos-guia">cómo preparar tu primera carrera de obstáculos</a>. Y si lo
-        tuyo es el pabellón, tienes el <a href="/plan-entrenamiento-hyrox">plan de entrenamiento HYROX</a>.
+        Las fechas están en el <Link href="/calendario/ocr">calendario de carreras de obstáculos</Link>: desde la ficha de cada carrera puedes abrir este plan con la
+        fecha ya puesta. Si es la primera, lee <Link href="/blog/primera-carrera-obstaculos-guia">cómo preparar tu primera carrera de obstáculos</Link>. Y si lo
+        tuyo es el pabellón, tienes el <Link href="/plan-entrenamiento-hyrox">plan de entrenamiento HYROX</Link>.
       </p>
     </PlanLanding>
   );
