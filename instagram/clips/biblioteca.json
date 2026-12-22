@@ -1,0 +1,461 @@
+{
+  "actualizado": "2026-12-22",
+  "nota": "Planos verticales 1080×1920 de fotografía real de competición (nota ≥ 8). Archivos en Supabase Storage (bucket instagram), nunca en el repo. Generado por video/scripts/biblioteca.mjs.",
+  "planos": [
+    {
+      "id": "trineo-frontal-pabellon-abierto",
+      "tipo": "foto",
+      "foto": "trineo-frontal-pabellon",
+      "encuadre": "abierto",
+      "escenas": [
+        "sled-push"
+      ],
+      "nota": 10,
+      "que": "Sled push de frente en pabellón, esfuerzo, fondo oscuro",
+      "archivo": "biblioteca/v1/trineo-frontal-pabellon-abierto.jpg",
+      "autor": "Alexandre Ricart",
+      "licencia": "Licencia Unsplash",
+      "licencia_url": "https://unsplash.com/license",
+      "pagina": "https://unsplash.com/photos/v1pRzleDk2M",
+      "ampliacion": 0.6,
+      "firma": "[{\"fx\":0.5,\"fy\":0.55,\"z\":1},1]"
+    },
+    {
+      "id": "trineo-frontal-pabellon-cerrado",
+      "tipo": "foto",
+      "foto": "trineo-frontal-pabellon",
+      "encuadre": "cerrado",
+      "escenas": [
+        "sled-push"
+      ],
+      "nota": 10,
+      "que": "Sled push de frente en pabellón, esfuerzo, fondo oscuro",
+      "archivo": "biblioteca/v1/trineo-frontal-pabellon-cerrado.jpg",
+      "autor": "Alexandre Ricart",
+      "licencia": "Licencia Unsplash",
+      "licencia_url": "https://unsplash.com/license",
+      "pagina": "https://unsplash.com/photos/v1pRzleDk2M",
+      "ampliacion": 0.9,
+      "firma": "[{\"fx\":0.5,\"fy\":0.45,\"z\":1.5},1]"
+    },
+    {
+      "id": "burpees-pabellon-medio",
+      "tipo": "foto",
+      "foto": "burpees-pabellon",
+      "encuadre": "medio",
+      "escenas": [
+        "burpee-broad-jump"
+      ],
+      "nota": 8,
+      "que": "Burpee en competición, pabellón oscuro",
+      "archivo": "biblioteca/v1/burpees-pabellon-medio.jpg",
+      "autor": "Alexandre Ricart",
+      "licencia": "Licencia Unsplash",
+      "licencia_url": "https://unsplash.com/license",
+      "pagina": "https://unsplash.com/photos/tbjIlLVmamQ",
+      "ampliacion": 0.78,
+      "firma": "[{\"fx\":0.56,\"fy\":0.6,\"z\":1.3},1]"
+    },
+    {
+      "id": "burpees-pabellon-cerrado",
+      "tipo": "foto",
+      "foto": "burpees-pabellon",
+      "encuadre": "cerrado",
+      "escenas": [
+        "burpee-broad-jump"
+      ],
+      "nota": 8,
+      "que": "Burpee en competición, pabellón oscuro",
+      "archivo": "biblioteca/v1/burpees-pabellon-cerrado.jpg",
+      "autor": "Alexandre Ricart",
+      "licencia": "Licencia Unsplash",
+      "licencia_url": "https://unsplash.com/license",
+      "pagina": "https://unsplash.com/photos/tbjIlLVmamQ",
+      "ampliacion": 1.14,
+      "firma": "[{\"fx\":0.6,\"fy\":0.62,\"z\":1.9},1]"
+    },
+    {
+      "id": "zancadas-saco-estocolmo-medio",
+      "tipo": "foto",
+      "foto": "zancadas-saco-estocolmo",
+      "encuadre": "medio",
+      "escenas": [
+        "sandbag-lunges"
+      ],
+      "nota": 9,
+      "que": "Zancadas con saco, HYROX Estocolmo",
+      "archivo": "biblioteca/v1/zancadas-saco-estocolmo-medio.jpg",
+      "autor": "HybridFitty",
+      "licencia": "CC BY 4.0",
+      "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Stockholm_HYROX_lunges.jpg",
+      "ampliacion": 0.72,
+      "firma": "[{\"fx\":0.55,\"fy\":0.5,\"z\":1},1]"
+    },
+    {
+      "id": "zancadas-saco-estocolmo-cerrado",
+      "tipo": "foto",
+      "foto": "zancadas-saco-estocolmo",
+      "encuadre": "cerrado",
+      "escenas": [
+        "sandbag-lunges"
+      ],
+      "nota": 9,
+      "que": "Zancadas con saco, HYROX Estocolmo",
+      "archivo": "biblioteca/v1/zancadas-saco-estocolmo-cerrado.jpg",
+      "autor": "HybridFitty",
+      "licencia": "CC BY 4.0",
+      "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Stockholm_HYROX_lunges.jpg",
+      "ampliacion": 1.04,
+      "firma": "[{\"fx\":0.55,\"fy\":0.42,\"z\":1.45},1]"
+    },
+    {
+      "id": "zancadas-saco-competicion-medio",
+      "tipo": "foto",
+      "foto": "zancadas-saco-competicion",
+      "encuadre": "medio",
+      "escenas": [
+        "sandbag-lunges"
+      ],
+      "nota": 8.5,
+      "que": "Zancadas con saco en competición",
+      "archivo": "biblioteca/v1/zancadas-saco-competicion-medio.jpg",
+      "autor": "Grace Anne Bobadilla",
+      "licencia": "Licencia Unsplash",
+      "licencia_url": "https://unsplash.com/license",
+      "pagina": "https://unsplash.com/photos/S2u10SEGh_Y",
+      "ampliacion": 0.27,
+      "firma": "[{\"fx\":0.5,\"fy\":0.45,\"z\":1},1]"
+    },
+    {
+      "id": "zancadas-saco-competicion-cerrado",
+      "tipo": "foto",
+      "foto": "zancadas-saco-competicion",
+      "encuadre": "cerrado",
+      "escenas": [
+        "sandbag-lunges"
+      ],
+      "nota": 8.5,
+      "que": "Zancadas con saco en competición",
+      "archivo": "biblioteca/v1/zancadas-saco-competicion-cerrado.jpg",
+      "autor": "Grace Anne Bobadilla",
+      "licencia": "Licencia Unsplash",
+      "licencia_url": "https://unsplash.com/license",
+      "pagina": "https://unsplash.com/photos/S2u10SEGh_Y",
+      "ampliacion": 0.43,
+      "firma": "[{\"fx\":0.5,\"fy\":0.33,\"z\":1.6},1]"
+    },
+    {
+      "id": "saco-hombros-pabellon-medio",
+      "tipo": "foto",
+      "foto": "saco-hombros-pabellon",
+      "encuadre": "medio",
+      "escenas": [
+        "sandbag-lunges"
+      ],
+      "nota": 8.5,
+      "que": "Atleta con el saco sobre los hombros, esfuerzo, pabellón",
+      "archivo": "biblioteca/v1/saco-hombros-pabellon-medio.jpg",
+      "autor": "Daan Sonneveld",
+      "licencia": "Licencia Unsplash",
+      "licencia_url": "https://unsplash.com/license",
+      "pagina": "https://unsplash.com/photos/NinlX2lM5mw",
+      "ampliacion": 0.26,
+      "firma": "[{\"fx\":0.5,\"fy\":0.4,\"z\":1},1]"
+    },
+    {
+      "id": "saco-hombros-pabellon-cerrado",
+      "tipo": "foto",
+      "foto": "saco-hombros-pabellon",
+      "encuadre": "cerrado",
+      "escenas": [
+        "sandbag-lunges"
+      ],
+      "nota": 8.5,
+      "que": "Atleta con el saco sobre los hombros, esfuerzo, pabellón",
+      "archivo": "biblioteca/v1/saco-hombros-pabellon-cerrado.jpg",
+      "autor": "Daan Sonneveld",
+      "licencia": "Licencia Unsplash",
+      "licencia_url": "https://unsplash.com/license",
+      "pagina": "https://unsplash.com/photos/NinlX2lM5mw",
+      "ampliacion": 0.4,
+      "firma": "[{\"fx\":0.5,\"fy\":0.3,\"z\":1.5},1]"
+    },
+    {
+      "id": "remo-campeonato-medio",
+      "tipo": "foto",
+      "foto": "remo-campeonato",
+      "encuadre": "medio",
+      "escenas": [
+        "remo"
+      ],
+      "nota": 8,
+      "que": "Remo en el Campeonato del Mundo 2021, público detrás",
+      "archivo": "biblioteca/v1/remo-campeonato-medio.jpg",
+      "autor": "HybridFitty",
+      "licencia": "CC BY 4.0",
+      "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Lauren_Rowing_2021_World_Championships.jpg",
+      "ampliacion": 0.72,
+      "firma": "[{\"fx\":0.6,\"fy\":0.55,\"z\":1},1]"
+    },
+    {
+      "id": "remo-campeonato-cerrado",
+      "tipo": "foto",
+      "foto": "remo-campeonato",
+      "encuadre": "cerrado",
+      "escenas": [
+        "remo"
+      ],
+      "nota": 8,
+      "que": "Remo en el Campeonato del Mundo 2021, público detrás",
+      "archivo": "biblioteca/v1/remo-campeonato-cerrado.jpg",
+      "autor": "HybridFitty",
+      "licencia": "CC BY 4.0",
+      "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Lauren_Rowing_2021_World_Championships.jpg",
+      "ampliacion": 0.97,
+      "firma": "[{\"fx\":0.6,\"fy\":0.5,\"z\":1.35},1]"
+    },
+    {
+      "id": "remo-pabellon-hyrox-medio",
+      "tipo": "foto",
+      "foto": "remo-pabellon-hyrox",
+      "encuadre": "medio",
+      "escenas": [
+        "remo"
+      ],
+      "nota": 8.5,
+      "que": "Remo en HYROX, atleta cerca, pabellón oscuro",
+      "archivo": "biblioteca/v1/remo-pabellon-hyrox-medio.jpg",
+      "autor": "Grace Anne Bobadilla",
+      "licencia": "Licencia Unsplash",
+      "licencia_url": "https://unsplash.com/license",
+      "pagina": "https://unsplash.com/photos/ggIv3nJXx78",
+      "ampliacion": 0.27,
+      "firma": "[{\"fx\":0.55,\"fy\":0.45,\"z\":1},1]"
+    },
+    {
+      "id": "remo-pabellon-hyrox-cerrado",
+      "tipo": "foto",
+      "foto": "remo-pabellon-hyrox",
+      "encuadre": "cerrado",
+      "escenas": [
+        "remo"
+      ],
+      "nota": 8.5,
+      "que": "Remo en HYROX, atleta cerca, pabellón oscuro",
+      "archivo": "biblioteca/v1/remo-pabellon-hyrox-cerrado.jpg",
+      "autor": "Grace Anne Bobadilla",
+      "licencia": "Licencia Unsplash",
+      "licencia_url": "https://unsplash.com/license",
+      "pagina": "https://unsplash.com/photos/ggIv3nJXx78",
+      "ampliacion": 0.37,
+      "firma": "[{\"fx\":0.5,\"fy\":0.38,\"z\":1.4},1]"
+    },
+    {
+      "id": "salida-carrera-pabellon-abierto",
+      "tipo": "foto",
+      "foto": "salida-carrera-pabellon",
+      "encuadre": "abierto",
+      "escenas": [
+        "carrera-pabellon",
+        "salida"
+      ],
+      "nota": 8,
+      "que": "Atleta saliendo a correr, HYROX Estocolmo",
+      "archivo": "biblioteca/v1/salida-carrera-pabellon-abierto.jpg",
+      "autor": "HybridFitty",
+      "licencia": "CC BY 4.0",
+      "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Stockholm_HYROX_run_out.jpg",
+      "ampliacion": 0.67,
+      "firma": "[{\"fx\":0.5,\"fy\":0.5,\"z\":1},1]"
+    },
+    {
+      "id": "salida-carrera-pabellon-cerrado",
+      "tipo": "foto",
+      "foto": "salida-carrera-pabellon",
+      "encuadre": "cerrado",
+      "escenas": [
+        "carrera-pabellon",
+        "salida"
+      ],
+      "nota": 8,
+      "que": "Atleta saliendo a correr, HYROX Estocolmo",
+      "archivo": "biblioteca/v1/salida-carrera-pabellon-cerrado.jpg",
+      "autor": "HybridFitty",
+      "licencia": "CC BY 4.0",
+      "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Stockholm_HYROX_run_out.jpg",
+      "ampliacion": 0.93,
+      "firma": "[{\"fx\":0.5,\"fy\":0.4,\"z\":1.4},1]"
+    },
+    {
+      "id": "pareja-carrera-pabellon-medio",
+      "tipo": "foto",
+      "foto": "pareja-carrera-pabellon",
+      "encuadre": "medio",
+      "escenas": [
+        "parejas",
+        "carrera-pabellon"
+      ],
+      "nota": 8,
+      "que": "Pareja corriendo hacia el pabellón en competición",
+      "archivo": "biblioteca/v1/pareja-carrera-pabellon-medio.jpg",
+      "autor": "Daan Sonneveld",
+      "licencia": "Licencia Unsplash",
+      "licencia_url": "https://unsplash.com/license",
+      "pagina": "https://unsplash.com/photos/zrtTvAAANTM",
+      "ampliacion": 0.31,
+      "firma": "[{\"fx\":0.5,\"fy\":0.62,\"z\":1.15},1]"
+    },
+    {
+      "id": "bici-aire-competicion-medio",
+      "tipo": "foto",
+      "foto": "bici-aire-competicion",
+      "encuadre": "medio",
+      "escenas": [
+        "motor"
+      ],
+      "nota": 8.5,
+      "que": "Bici de aire en competición (Spartan Games), esfuerzo máximo",
+      "archivo": "biblioteca/v1/bici-aire-competicion-medio.jpg",
+      "autor": "HybridFitty",
+      "licencia": "CC BY 4.0",
+      "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Assault_Bike_Spartan_Games_2.jpg",
+      "ampliacion": 0.58,
+      "firma": "[{\"fx\":0.66,\"fy\":0.45,\"z\":1},1]"
+    },
+    {
+      "id": "bici-aire-competicion-cerrado",
+      "tipo": "foto",
+      "foto": "bici-aire-competicion",
+      "encuadre": "cerrado",
+      "escenas": [
+        "motor"
+      ],
+      "nota": 8.5,
+      "que": "Bici de aire en competición (Spartan Games), esfuerzo máximo",
+      "archivo": "biblioteca/v1/bici-aire-competicion-cerrado.jpg",
+      "autor": "HybridFitty",
+      "licencia": "CC BY 4.0",
+      "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Assault_Bike_Spartan_Games_2.jpg",
+      "ampliacion": 0.79,
+      "firma": "[{\"fx\":0.5,\"fy\":0.3,\"z\":1.35},1]"
+    },
+    {
+      "id": "sendero-competicion-medio",
+      "tipo": "foto",
+      "foto": "sendero-competicion",
+      "encuadre": "medio",
+      "escenas": [
+        "rodaje",
+        "ocr-barro"
+      ],
+      "nota": 8.5,
+      "que": "Carrera por sendero en competición (Spartan Games)",
+      "archivo": "biblioteca/v1/sendero-competicion-medio.jpg",
+      "autor": "HybridFitty",
+      "licencia": "CC BY 4.0",
+      "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Spartan_Games_2_Trail_Run_Lauren_Weeks.jpg",
+      "ampliacion": 0.48,
+      "firma": "[{\"fx\":0.58,\"fy\":0.5,\"z\":1},1]"
+    },
+    {
+      "id": "sendero-competicion-cerrado",
+      "tipo": "foto",
+      "foto": "sendero-competicion",
+      "encuadre": "cerrado",
+      "escenas": [
+        "rodaje",
+        "ocr-barro"
+      ],
+      "nota": 8.5,
+      "que": "Carrera por sendero en competición (Spartan Games)",
+      "archivo": "biblioteca/v1/sendero-competicion-cerrado.jpg",
+      "autor": "HybridFitty",
+      "licencia": "CC BY 4.0",
+      "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Spartan_Games_2_Trail_Run_Lauren_Weeks.jpg",
+      "ampliacion": 0.67,
+      "firma": "[{\"fx\":0.6,\"fy\":0.42,\"z\":1.4},1]"
+    },
+    {
+      "id": "ocr-barro-arrastre-medio",
+      "tipo": "foto",
+      "foto": "ocr-barro-arrastre",
+      "encuadre": "medio",
+      "escenas": [
+        "ocr-barro"
+      ],
+      "nota": 8.5,
+      "que": "Arrastre por el barro en carrera de obstáculos",
+      "archivo": "biblioteca/v1/ocr-barro-arrastre-medio.jpg",
+      "autor": "Fernando Lucas",
+      "licencia": "Licencia Pexels",
+      "licencia_url": "https://www.pexels.com/license/",
+      "pagina": "https://www.pexels.com/photo/37926868/",
+      "ampliacion": 0.72,
+      "firma": "[{\"fx\":0.55,\"fy\":0.55,\"z\":1},1]"
+    },
+    {
+      "id": "ocr-barro-arrastre-cerrado",
+      "tipo": "foto",
+      "foto": "ocr-barro-arrastre",
+      "encuadre": "cerrado",
+      "escenas": [
+        "ocr-barro"
+      ],
+      "nota": 8.5,
+      "que": "Arrastre por el barro en carrera de obstáculos",
+      "archivo": "biblioteca/v1/ocr-barro-arrastre-cerrado.jpg",
+      "autor": "Fernando Lucas",
+      "licencia": "Licencia Pexels",
+      "licencia_url": "https://www.pexels.com/license/",
+      "pagina": "https://www.pexels.com/photo/37926868/",
+      "ampliacion": 1.08,
+      "firma": "[{\"fx\":0.55,\"fy\":0.5,\"z\":1.5},1]"
+    },
+    {
+      "id": "ocr-barro-salida-medio",
+      "tipo": "foto",
+      "foto": "ocr-barro-salida",
+      "encuadre": "medio",
+      "escenas": [
+        "ocr-barro"
+      ],
+      "nota": 8,
+      "que": "Salida en el barro, carrera de obstáculos",
+      "archivo": "biblioteca/v1/ocr-barro-salida-medio.jpg",
+      "autor": "Fernando Lucas",
+      "licencia": "Licencia Pexels",
+      "licencia_url": "https://www.pexels.com/license/",
+      "pagina": "https://www.pexels.com/photo/37926830/",
+      "ampliacion": 0.32,
+      "firma": "[{\"fx\":0.5,\"fy\":0.5,\"z\":1},1]"
+    },
+    {
+      "id": "ocr-barro-salida-cerrado",
+      "tipo": "foto",
+      "foto": "ocr-barro-salida",
+      "encuadre": "cerrado",
+      "escenas": [
+        "ocr-barro"
+      ],
+      "nota": 8,
+      "que": "Salida en el barro, carrera de obstáculos",
+      "archivo": "biblioteca/v1/ocr-barro-salida-cerrado.jpg",
+      "autor": "Fernando Lucas",
+      "licencia": "Licencia Pexels",
+      "licencia_url": "https://www.pexels.com/license/",
+      "pagina": "https://www.pexels.com/photo/37926830/",
+      "ampliacion": 0.48,
+      "firma": "[{\"fx\":0.5,\"fy\":0.45,\"z\":1.5},1]"
+    }
+  ]
+}
