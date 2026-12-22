@@ -91,13 +91,13 @@ export default function PlanOcr() {
         <li><strong>Entrenar solo en asfalto.</strong> Las bajadas por terreno suelto castigan piernas que no las han visto nunca.</li>
         <li><strong>Dejar el agarre para el final.</strong> Mejora despacio. Dos minutos colgado repartidos en cada sesión hacen más que una hora el último mes.</li>
         <li><strong>Correr hasta el obstáculo y llegar sin aire.</strong> Baja el ritmo veinte metros antes, respira y entra.</li>
-        <li><strong>Estrenar zapatillas.</strong> Para barro hacen falta tacos; mira la guía de <Link href="/productos/zapatillas-trail">zapatillas de trail para OCR</Link>.</li>
+        <li><strong>Estrenar zapatillas.</strong> Para barro hacen falta tacos; mira la guía de <Link href="/blog/material-hyrox-carreras-obstaculos">zapatillas de trail para OCR</Link>.</li>
       </ol>
 
       <h2 id="mas">Para seguir</h2>
       <p>
         Las fechas están en el <Link href="/calendario/ocr">calendario de carreras de obstáculos</Link>: desde la ficha de cada carrera puedes abrir este plan con la
-        fecha ya puesta. Si es la primera, lee <Link href="/blog/primera-carrera-obstaculos-guia">cómo preparar tu primera carrera de obstáculos</Link>. Y si lo
+        fecha ya puesta. Si es la primera, lee <Link href="/blog/carreras-hibridas-principiantes-primera-prueba">cómo preparar tu primera carrera de obstáculos</Link>. Y si lo
         tuyo es el pabellón, tienes el <Link href="/plan-entrenamiento-hyrox">plan de entrenamiento HYROX</Link>.
       </p>
     </PlanLanding>

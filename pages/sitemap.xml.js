@@ -15,37 +15,26 @@ const BASE = `${SITE_URL}`;
 // Última modificación real del contenido o de las metas de cada plantilla estática.
 // Actualiza la fecha cuando cambies el texto visible o el title/description de la página.
 const STATIC_LASTMOD = {
-  "/que-es-una-carrera-hibrida": "2026-12-21",
-  "/plan-entrenamiento-hyrox": "2026-12-21",
+  "/que-es-una-carrera-hibrida": "2026-12-22",
+  "/plan-entrenamiento-hyrox": "2026-12-22",
   "/plan-entrenamiento-hyrox/principiantes": "2026-11-11",
   "/plan-entrenamiento-hyrox/12-semanas": "2026-11-11",
   "/plan-entrenamiento-hyrox/dobles": "2026-11-11",
   "/plan-entrenamiento-ocr": "2026-11-11",
-  "/centros-entrenamiento": "2026-12-21",
+  "/centros-entrenamiento": "2026-12-22",
   "/calculadora-hyrox": "2026-10-27",
-  "/race-hub": "2026-10-27",
-  "/productos": "2026-11-10",
   "/sobre-nosotros": "2026-10-27",
+  "/creditos-fotos": "2026-12-22",
   "/contacto-organizadores": "2026-10-27",
   "/politica-cookies": "2026-10-27",
   "/como-verificamos-las-carreras": "2026-11-03",
   "/organizadores": "2026-11-03",
-  "/carreras-hibridas": "2026-12-21",
+  "/carreras-hibridas": "2026-12-22",
   "/privacidad": "2026-11-03",
   "/aviso-legal": "2026-11-03",
 };
-const RANKINGS_LASTMOD = "2026-11-10"; // guías de material (antes rankings)
 // Fecha del último cambio de las plantillas de home, calendario y regiones
-const TEMPLATE_LASTMOD = "2026-12-21";
-
-const PRODUCT_SLUGS = [
-  "relojes",
-  "zapatillas-trail",
-  "zapatillas-hyrox",
-  "zapatillas-crossfit",
-  "pulsometros",
-  "ropa",
-];
+const TEMPLATE_LASTMOD = "2026-12-22";
 
 function buildSitemap(urls) {
   return `<?xml version="1.0" encoding="UTF-8"?>
@@ -104,15 +93,8 @@ export async function getServerSideProps({ res }) {
     // Plan de entrenamiento: página pilar y variantes (/mi-plan no va: lleva noindex)
     ...["/plan-entrenamiento-hyrox", "/plan-entrenamiento-hyrox/principiantes", "/plan-entrenamiento-hyrox/12-semanas", "/plan-entrenamiento-hyrox/dobles", "/plan-entrenamiento-ocr"]
       .map((p) => ({ loc: `${BASE}${p}`, lastmod: STATIC_LASTMOD[p], changefreq: "monthly", priority: p === "/plan-entrenamiento-hyrox" ? "0.9" : "0.8" })),
-    ...["/centros-entrenamiento", "/calculadora-hyrox", "/race-hub", "/productos", "/sobre-nosotros", "/contacto-organizadores", "/politica-cookies", "/como-verificamos-las-carreras", "/organizadores", "/carreras-hibridas", "/privacidad", "/aviso-legal"]
+    ...["/centros-entrenamiento", "/calculadora-hyrox", "/sobre-nosotros", "/creditos-fotos", "/contacto-organizadores", "/politica-cookies", "/como-verificamos-las-carreras", "/organizadores", "/carreras-hibridas", "/privacidad", "/aviso-legal"]
       .map((p) => ({ loc: `${BASE}${p}`, lastmod: STATIC_LASTMOD[p], changefreq: "monthly", priority: p === "/centros-entrenamiento" ? "0.8" : "0.6" })),
-
-    ...PRODUCT_SLUGS.map((slug) => ({
-      loc: `${BASE}/productos/${slug}`,
-      lastmod: RANKINGS_LASTMOD,
-      changefreq: "monthly",
-      priority: "0.7",
-    })),
 
     ...cityPages.map(({ slug, lastmod }) => ({
       loc: `${BASE}/carreras-hibridas/${slug}`,

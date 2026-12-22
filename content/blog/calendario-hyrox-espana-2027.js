@@ -106,7 +106,7 @@ const article = {
   <li><strong>Practica las transiciones</strong>: el tiempo entre carrera y estación también cuenta.</li>
   <li><strong>Descarga la última semana</strong>: menos volumen, algo de intensidad corta y dormir bien.</li>
 </ol>
-<p>Para el material, empieza por las zapatillas: tienes la <a href="/productos/zapatillas-hyrox">guía de zapatillas para HYROX</a> y la de <a href="/productos/ropa">ropa para competir</a>.</p>
+<p>Para el material, empieza por las zapatillas: tienes la <a href="/blog/material-hyrox-carreras-obstaculos">guía de zapatillas para HYROX</a> y la de <a href="/blog/material-hyrox-carreras-obstaculos">ropa para competir</a>.</p>
 
 <h2>Preguntas frecuentes</h2>
 <div data-block="faq"></div>

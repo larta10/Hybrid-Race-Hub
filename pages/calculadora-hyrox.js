@@ -305,7 +305,7 @@ export default function CalculadoraHyrox() {
             <Link href="/centros-entrenamiento" style={{ display:"inline-flex", alignItems:"center", gap:6, fontFamily:"var(--font-mono)", fontSize: 14, fontWeight:600, letterSpacing: "0.01em", color:"var(--muted)", border:"0.5px solid rgba(20,22,26,0.08)", borderRadius:2, padding:"6px 14px" }}>
               Centros de entrenamiento →
             </Link>
-            <Link href="/productos/relojes" style={{ display:"inline-flex", alignItems:"center", gap:6, fontFamily:"var(--font-mono)", fontSize: 14, fontWeight:600, letterSpacing: "0.01em", color:"var(--muted)", border:"0.5px solid rgba(20,22,26,0.08)", borderRadius:2, padding:"6px 14px" }}>
+            <Link href="/blog/material-hyrox-carreras-obstaculos" style={{ display:"inline-flex", alignItems:"center", gap:6, fontFamily:"var(--font-mono)", fontSize: 14, fontWeight:600, letterSpacing: "0.01em", color:"var(--muted)", border:"0.5px solid rgba(20,22,26,0.08)", borderRadius:2, padding:"6px 14px" }}>
               Relojes GPS para HYROX →
             </Link>
           </div>

@@ -37,6 +37,15 @@ const nextConfig = {
       { source: "/blog/calendario-hyrox-espana-2026-2027", destination: "/blog/calendario-hyrox-espana-2027", statusCode: 301 },
       // El generador de planes se mudó a la página pilar (11/2026). 301 para no perder los enlaces ni el tráfico.
       { source: "/plan-entrenamiento", destination: "/plan-entrenamiento-hyrox", statusCode: 301 },
+      // Rediseño 22-12-2026: páginas sin impresiones consolidadas en la guía más cercana (contenido útil movido allí)
+      { source: "/productos", destination: "/blog/material-hyrox-carreras-obstaculos", statusCode: 301 },
+      { source: "/productos/:categoria", destination: "/blog/material-hyrox-carreras-obstaculos", statusCode: 301 },
+      { source: "/race-hub", destination: "/", statusCode: 301 },
+      { source: "/blog/zapatillas-hyrox-running-hibrido-2026", destination: "/blog/material-hyrox-carreras-obstaculos", statusCode: 301 },
+      { source: "/blog/hyrox-vs-ocr-diferencias", destination: "/blog/hyrox-vs-carrera-hibrida-diferencias", statusCode: 301 },
+      { source: "/blog/primera-carrera-obstaculos-guia", destination: "/blog/carreras-hibridas-principiantes-primera-prueba", statusCode: 301 },
+      { source: "/blog/formato-individual-parejas-mixtas-equipo", destination: "/blog/que-es-hyrox", statusCode: 301 },
+      { source: "/blog/como-saber-si-puedo-superar-la-carrera", destination: "/blog/carreras-hibridas-principiantes-primera-prueba", statusCode: 301 },
     ];
   },
 
