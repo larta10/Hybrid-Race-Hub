@@ -51,3 +51,6 @@ __pycache__/
 
 # Renders sueltos (reels especiales)
 output/
+
+# Voz de Pablo para clonar en los Reels: nunca al repositorio ni a una URL pública (bucket privado de Supabase si hace falta en Actions)
+instagram/reels/voz-referencia.*
