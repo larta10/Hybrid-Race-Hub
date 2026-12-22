@@ -69,7 +69,7 @@ const article = {
 
 <h2>Hyatlón frente a HYROX</h2>
 <div class="table-wrap"><table>
-  <thead><tr><th></th><th>Hyatlón</th><th>HYROX</th></tr></thead>
+  <thead><tr><th>Comparativa</th><th>Hyatlón</th><th>HYROX</th></tr></thead>
   <tbody>
     <tr><td>Organiza</td><td>Federación Española de Triatlón</td><td>Empresa privada</td></tr>
     <tr><td>Formatos</td><td>H6 y H8</td><td>Uno, de 8 estaciones</td></tr>

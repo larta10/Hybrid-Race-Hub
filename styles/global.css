@@ -2398,3 +2398,6 @@ input, select, textarea { font-size: 16px; }
 .credits-files { color: var(--ink-2); font-size: 14px; margin-top: 4px !important; overflow-wrap: anywhere; }
 .week, .plan-links { padding-left: 0 !important; margin-left: 0 !important; }
 .week li, .plan-links li { margin-left: 0; }
+/* Migas alineadas en todos los anchos (el enlace mide 44 px de alto por accesibilidad) */
+.crumbs { align-items: center; }
+.crumbs > span { display: inline-flex; align-items: center; min-height: 44px; }

@@ -10,7 +10,7 @@
  {
   "path": "/calendario",
   "pantallas": 8.9,
-  "palabras": 1072,
+  "palabras": 1075,
   "maxS": 9,
   "maxW": 1400,
   "ok": true
@@ -50,7 +50,7 @@
  {
   "path": "/que-es-una-carrera-hibrida",
   "pantallas": 10,
-  "palabras": 748,
+  "palabras": 749,
   "maxS": null,
   "maxW": 900,
   "ok": true
@@ -58,7 +58,7 @@
  {
   "path": "/blog/que-es-hurbax",
   "pantallas": 9.3,
-  "palabras": 844,
+  "palabras": 839,
   "maxS": null,
   "maxW": 900,
   "ok": true
@@ -66,7 +66,7 @@
  {
   "path": "/blog/que-es-el-hyatlon",
   "pantallas": 9.9,
-  "palabras": 826,
+  "palabras": 820,
   "maxS": null,
   "maxW": 900,
   "ok": true
@@ -74,31 +74,31 @@
  {
   "path": "/blog/hyrox-vs-carrera-hibrida-diferencias",
   "pantallas": 8.1,
-  "palabras": 836,
+  "palabras": 844,
   "maxS": null,
   "maxW": 900,
   "ok": true
  },
  {
   "path": "/blog/que-es-hyrox",
-  "pantallas": 9.9,
-  "palabras": 927,
+  "pantallas": 9.6,
+  "palabras": 890,
   "maxS": null,
   "maxW": 900,
-  "ok": false
+  "ok": true
  },
  {
   "path": "/blog/carreras-hibridas-principiantes-primera-prueba",
-  "pantallas": 9.9,
-  "palabras": 950,
+  "pantallas": 9.5,
+  "palabras": 899,
   "maxS": null,
   "maxW": 900,
-  "ok": false
+  "ok": true
  },
  {
   "path": "/blog/material-hyrox-carreras-obstaculos",
   "pantallas": 8.2,
-  "palabras": 848,
+  "palabras": 844,
   "maxS": null,
   "maxW": 900,
   "ok": true

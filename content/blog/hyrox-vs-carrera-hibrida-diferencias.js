@@ -24,7 +24,7 @@ const article = {
 
 <h2>Tabla comparativa</h2>
 <div class="table-wrap"><table>
-  <thead><tr><th></th><th>Dónde</th><th>Formato</th><th>Recorrido</th><th>Lo que más pesa</th></tr></thead>
+  <thead><tr><th>Comparativa</th><th>Dónde</th><th>Formato</th><th>Recorrido</th><th>Lo que más pesa</th></tr></thead>
   <tbody>
     <tr><td><a href="/blog/que-es-hyrox">HYROX</a></td><td>Pabellón</td><td>8 × (1 km + estación)</td><td>Fijo</td><td>Trineo, wall balls, correr cargado</td></tr>
     <tr><td>Hybrid Day</td><td>Pabellón</td><td>8 × (1 km + estación)</td><td>Fijo</td><td>Igual que HYROX</td></tr>

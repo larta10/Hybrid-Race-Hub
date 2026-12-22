@@ -154,7 +154,7 @@ export default function Guia({ modTable = [], upcoming, total, priced, season })
           <h2 id="comparativa">HYROX vs OCR vs Spartan vs Hyatlón vs HURBAX: ¿en qué se diferencian?</h2>
           <div className="table-wrap">
             <table className="guide-table">
-              <thead><tr><th></th><th>Dónde</th><th>Formato</th><th>Recorrido</th><th>Clave</th></tr></thead>
+              <thead><tr><th>Comparativa</th><th>Dónde</th><th>Formato</th><th>Recorrido</th><th>Clave</th></tr></thead>
               <tbody>
                 <tr><td><Link href="/blog/que-es-hyrox">HYROX</Link></td><td>Pabellón</td><td>8 × (1 km + estación)</td><td>Siempre igual</td><td>Correr cargado</td></tr>
                 <tr><td>DEKA</td><td>Recinto</td><td>10 zonas; FIT con 500 m entre ellas</td><td>Fijo</td><td>Intensidad corta</td></tr>

@@ -236,7 +236,8 @@ export default function Calendario({ races = [], season, today, months = [], hub
           <h2>Por modalidad</h2>
           <ul>{hubs.map(h => <li key={h.href}><Link href={h.href}>{h.label}<span>{h.n}</span></Link></li>)}</ul>
           <h2>Por zona</h2>
-          <ul>{regions.sort((a, b) => b.n - a.n).map(r => <li key={r.slug}><Link href={`/carreras-hibridas/${r.slug}`}>{r.name}<span>{r.n}</span></Link></li>)}</ul>
+          <ul>{regions.sort((a, b) => b.n - a.n).map(r => <li key={r.slug}><Link href={`/carreras-hibridas/${r.slug}`}>{r.name}<span>{r.n}</span></Link></li>)}
+            <li><Link href="/carreras-hibridas">Todas las zonas</Link></li></ul>
         </nav>
       </main>
 

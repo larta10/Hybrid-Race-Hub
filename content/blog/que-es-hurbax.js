@@ -62,7 +62,7 @@ const article = {
 
 <h2>HURBAX frente a HYROX e Hyatlón</h2>
 <div class="table-wrap"><table>
-  <thead><tr><th></th><th>HURBAX</th><th>HYROX</th><th>Hyatlón</th></tr></thead>
+  <thead><tr><th>Comparativa</th><th>HURBAX</th><th>HYROX</th><th>Hyatlón</th></tr></thead>
   <tbody>
     <tr><td>Formato</td><td>6 × 1 km + 6 estaciones</td><td>8 × 1 km + 8 estaciones</td><td>H6 u H8</td></tr>
     <tr><td>Dónde</td><td>Al aire libre, en la ciudad</td><td>Pabellón</td><td>Recinto cerrado</td></tr>

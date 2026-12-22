@@ -5,13 +5,14 @@ import Head from "next/head";
 import PageShell, { Breadcrumbs } from "../../../components/PageShell";
 import RaceList from "../../../components/RaceList";
 import { SITE_URL, pageTitle, fitDesc, breadcrumbLd, ROBOTS_INDEX } from "../../../lib/site";
-import { fetchUpcomingRaces, todayISO, seasonLabel, raceEventSchema } from "../../../lib/races-server";
+import { fetchUpcomingRaces, fetchAllRaces, todayISO, seasonLabel, raceEventSchema } from "../../../lib/races-server";
 import { MODALITY_BY_SLUG, hubModalities } from "../../../lib/modalities";
 import { monthsWithCounts } from "../../../lib/calendar-months";
 import { HYBRID_CITIES, raceMatchesCity } from "../../../lib/hybrid-cities";
 import { fechaLarga } from "../../../lib/dates";
 
 import Link from "next/link";
+import RACE_REDIRECTS from "../../../lib/race-redirects.json";
 const hubSlugs = races => hubModalities(races).filter(m => !m.fixedHub).map(m => m.slug);
 
 export async function getStaticPaths() {
@@ -27,10 +28,13 @@ export async function getStaticProps({ params }) {
   const regions = HYBRID_CITIES.map(c => ({ slug: c.slug, name: c.name, en: c.en || `en ${c.name}`, n: races.filter(r => raceMatchesCity(r, c)).length }))
     .filter(c => c.n > 0).sort((a, b) => b.n - a.n);
   const today = todayISO();
+  // Ediciones ya celebradas de la modalidad (sus fichas siguen indexadas): las 8 más recientes
+  const past = (await fetchAllRaces()).filter(r => r.fecha_iso && r.fecha_iso < today && m.test(r) && !RACE_REDIRECTS[r.slug])
+    .sort((a, b) => b.fecha_iso.localeCompare(a.fecha_iso)).slice(0, 8).map(r => ({ slug: r.slug, nombre: r.nombre }));
   return {
     props: {
       mod: { slug: m.slug, name: m.name, about: m.about, guide: m.guide, ranking: m.ranking },
-      races, regions, season: seasonLabel(),
+      races, regions, past, season: seasonLabel(),
       months: monthsWithCounts(races, today).filter(x => x.count > 0).map(x => ({ key: x.key, href: x.href, label: x.label, n: x.count })),
       others: hubModalities(all).filter(x => x.slug !== m.slug).map(x => ({ href: x.hub, label: x.fixedHub ? x.hubLabel : `Carreras ${x.name} en España`, n: x.count })),
       generated: today,
@@ -39,7 +43,7 @@ export async function getStaticProps({ params }) {
   };
 }
 
-export default function Hub({ mod, races, regions, season, months, others, generated }) {
+export default function Hub({ mod, races, regions, past = [], season, months, others, generated }) {
   const path = `/calendario/${mod.slug}`;
   const url = `${SITE_URL}${path}`;
   const n = races.length;
@@ -80,6 +84,8 @@ export default function Hub({ mod, races, regions, season, months, others, gener
         <nav className="chip-nav" aria-label="Por zona y otras modalidades">
           {regions.length > 0 && <><h2 id="por-zona">{mod.name} por zona</h2>
             <ul>{regions.map(r => <li key={r.slug}><Link href={`/carreras-hibridas/${r.slug}`}>{r.name || r.en}<span>{r.n}</span></Link></li>)}</ul></>}
+          {past.length > 0 && <><h2 id="celebradas">Ya celebradas</h2>
+            <ul>{past.map(r => <li key={r.slug}><Link href={`/carreras/${r.slug}`}>{r.nombre}</Link></li>)}</ul></>}
           <h2 id="otras">Otras modalidades</h2>
           <ul>{others.map(o => <li key={o.href}><Link href={o.href}>{o.label}<span>{o.n}</span></Link></li>)}</ul>
         </nav>
