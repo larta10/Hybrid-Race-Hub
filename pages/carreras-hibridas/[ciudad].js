@@ -6,7 +6,7 @@ import RaceList from "../../components/RaceList";
 import { SITE_URL, SITE_NAME, pageTitle, fitDesc, ROBOTS_INDEX, ROBOTS_NOINDEX } from "../../lib/site";
 import { fechaLarga } from "../../lib/dates";
 import { track } from "../../lib/shared";
-import { fetchUpcomingRaces, fetchAllRaces, raceEndDate, seasonLabel, dateParts, raceEventSchema, todayISO } from "../../lib/races-server";
+import { fetchUpcomingRaces, fetchAllRaces, raceEndDate, seasonLabel, dateParts, raceEventSchema, todayISO, modalityLabel } from "../../lib/races-server";
 import RACE_REDIRECTS from "../../lib/race-redirects.json";
 
 const d365 = () => new Date(Date.now() - 365 * 864e5).toISOString().slice(0, 10);
@@ -41,8 +41,21 @@ export async function getStaticProps({ params }) {
     nearbyRaces.sort((a, b) => a.fecha_iso.localeCompare(b.fecha_iso));
     nearbyRaces = nearbyRaces.slice(0, 6);
   }
+  // Párrafo propio de la zona (22-12-2026): dónde se concentran las pruebas y cuál es su época fuerte,
+  // con las celebradas en el último año más las que quedan (un año completo de calendario)
+  const allRaces = await fetchAllRaces();
+  const year = allRaces.filter(r => raceMatchesCity(r, city) && r.fecha_iso && (raceEndDate(r) || "") >= d365());
+  const tally = fn => Object.entries(year.reduce((m, r) => { const k = fn(r); if (k) m[k] = (m[k] || 0) + 1; return m; }, {})).sort((a, b) => b[1] - a[1]);
+  const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+  const pattern = year.length >= 3 ? {
+    total: year.length,
+    places: tally(r => r.municipio).slice(0, 3),
+    months: tally(r => MESES[Number(r.fecha_iso.slice(5, 7)) - 1]).slice(0, 3),
+    mods: tally(r => modalityLabel(r)).slice(0, 3),
+  } : null;
   return {
     props: {
+      pattern,
       city: { slug: city.slug, name: city.name, en: city.en || `en ${city.name}`, kind: city.kind, ccaa: city.ccaa, intro: city.intro, titleExtra: city.titleExtra || null },
       races,
       centers: centers.slice(0, 18),
@@ -65,7 +78,19 @@ export async function getStaticProps({ params }) {
   };
 }
 
-function buildFaqs({ city, races, centers, centersTotal, nearby, months = [], centerCities = [] }) {
+/** "Dónde y cuándo" de la zona a partir de un año de calendario */
+function patternText(city, p) {
+  if (!p) return null;
+  const list = arr => arr.map(([k, n]) => `${k} (${n})`).join(arr.length > 2 ? ", " : " y ").replace(/, ([^,]*)$/, " y $1");
+  const months = p.months.map(([k]) => k);
+  const strong = p.months[0][1] + (p.months[1]?.[1] || 0);
+  return `En el último año y lo que queda de calendario suman ${p.total} pruebas ${city.en}.` +
+    (p.places.length > 1 ? ` Se concentran en ${list(p.places)}.` : p.places.length ? ` Casi todas son en ${p.places[0][0]}.` : "") +
+    ` La época fuerte es ${months.slice(0, 2).join(" y ")}: entre los dos meses reúnen ${strong} de las ${p.total}.` +
+    (p.mods.length ? ` Por modalidad, lo que más hay es ${list(p.mods)}.` : "");
+}
+
+function buildFaqs({ city, races, centers, centersTotal, nearby, months = [], centerCities = [], pattern = null }) {
   const where = city.kind === "comunidad" ? `en ${city.name}` : `en ${city.name}`;
   const faqs = [];
   faqs.push({
@@ -99,6 +124,12 @@ function buildFaqs({ city, races, centers, centersTotal, nearby, months = [], ce
       : `Todavía no tenemos centros registrados ${where}. Busca boxes de CrossFit o gimnasios funcionales con sled y remo, o consulta el directorio de centros de entrenamiento por código postal.`,
     link: mainCenter ? { href: `/centros-entrenamiento/${mainCenter.slug}`, label: `Dónde entrenar HYROX en ${mainCenter.name}` } : { href: "/centros-entrenamiento", label: "Directorio de centros" },
   });
+  if (pattern) {
+    faqs.push({
+      q: `¿Cuál es la mejor época para correr una carrera híbrida ${where}?`,
+      a: `Por número de pruebas, ${pattern.months.slice(0, 2).map(([m]) => m).join(" y ")}. En el último año y lo que queda de calendario hay ${pattern.total} ${where}, y en esos dos meses se juntan ${pattern.months[0][1] + (pattern.months[1]?.[1] || 0)}. Las de pabellón (HYROX, DEKA, Hyatlón) se reparten por todo el año; las OCR al aire libre se concentran en primavera y otoño.`,
+    });
+  }
   const withRaces = nearby.filter(n => n.count > 0);
   faqs.push({
     q: `¿Qué carreras híbridas hay cerca de ${city.name}?`,
@@ -110,7 +141,8 @@ function buildFaqs({ city, races, centers, centersTotal, nearby, months = [], ce
 }
 
 export default function CiudadPage(props) {
-  const { city, races, centers, centersTotal, nearby, nearbyRaces, season, totalSpain, generated, centerCities = [], months = [], pastRaces = [] } = props;
+  const { city, races, centers, centersTotal, nearby, nearbyRaces, season, totalSpain, generated, centerCities = [], months = [], pastRaces = [], pattern = null } = props;
+  const zoneText = patternText(city, pattern);
   const path = `/carreras-hibridas/${city.slug}`;
   const url = `${SITE_URL}${path}`;
   const indexable = races.length > 0;
@@ -192,6 +224,14 @@ export default function CiudadPage(props) {
 
         <div className="guide-body">
           {city.intro.map((p, i) => <p key={i} className={i === 0 ? "guide-lead" : undefined}>{p}</p>)}
+          {zoneText && <p>{zoneText}</p>}
+          {centerCities.length > 0 && (
+            <p>
+              Ciudades con centros para entrenar {city.en}:{" "}
+              {centerCities.map((cc, i) => <span key={cc.slug}>{i > 0 && " · "}<a href={`/centros-entrenamiento/${cc.slug}`}>{cc.name}</a> ({cc.count})</span>)}.
+              Y si ya tienes carrera, el <a href="/plan-entrenamiento-hyrox">plan de entrenamiento gratis</a> te da las semanas que faltan.
+            </p>
+          )}
 
           <h2 id="proximas">{races.length ? `Próximas carreras en ${city.name}` : `¿Hay carreras híbridas en ${city.name} ahora?`}</h2>
           {races.length ? (

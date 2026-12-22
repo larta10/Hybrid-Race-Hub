@@ -238,6 +238,11 @@ export default function ContactOrganizers() {
           .contact-hero { padding: 2rem 0; }
           .form-row { grid-template-columns: 1fr; }
         }
+        .contact-next { max-width: 720px; margin: 40px auto 0; color: var(--ink-2); line-height: 1.6; }
+        .contact-next h2 { color: var(--ink); margin-bottom: 12px; }
+        .contact-next ol { padding-left: 20px; display: grid; gap: 10px; }
+        .contact-next strong { color: var(--ink); }
+        .contact-next a { color: var(--ink); text-decoration: underline; }
       `}</style>
 
       <div className="contact-page">
@@ -346,6 +351,20 @@ export default function ContactOrganizers() {
             </button>
             <p className="form-privacy"><strong>Protección de datos.</strong> Responsable: Hybrid Race Hub. Finalidad: responder a tu mensaje y, si nos lo pides, publicar tu carrera o tu centro. Base legal: tu consentimiento. No cedemos tus datos. Puedes ejercer tus derechos en hola@hybridracehub.com. Más información en la <a href="/privacidad">política de privacidad</a>.</p>
           </form>
+        </section>
+
+        {/* Qué pasa después de escribir (22-12-2026): resuelve dudas antes de que lleguen por correo */}
+        <section className="contact-next" aria-labelledby="que-pasa">
+          <h2 id="que-pasa">Qué pasa después</h2>
+          <ol>
+            <li><strong>Lo comprobamos en tu web.</strong> Fecha, sede, precio y enlace de inscripción tienen que estar publicados por la organización; si algo no cuadra, te escribimos antes de publicar.</li>
+            <li><strong>Creamos la ficha.</strong> Sale en el calendario, en la página de su mes, en la de su comunidad y en la de su modalidad, con plan de entrenamiento gratis hasta la fecha.</li>
+            <li><strong>Te mandamos el enlace.</strong> Si cambias algo (fecha, precio, plazas), avísanos y lo actualizamos el mismo día.</li>
+          </ol>
+          <p>
+            Para centros: necesitamos nombre, dirección, web o Instagram y qué material tenéis (trineo, SkiErg, remo, wall balls).
+            Aparecéis en el <a href="/centros-entrenamiento">directorio de centros</a> y en la página de vuestra ciudad, también gratis.
+          </p>
         </section>
       </div>
     </>

@@ -9,13 +9,14 @@ import { Breadcrumbs } from "../components/PageShell";
 import { trackSearch } from "../lib/track";
 import { SITE_URL, breadcrumbLd, pageTitle, ROBOTS_INDEX } from "../lib/site";
 import { track, SiteFooter } from "../lib/shared";
-import { fetchUpcomingRaces, fetchAllRaces, raceEndDate, seasonLabel, modalityLabel, todayISO } from "../lib/races-server";
+import { fetchUpcomingRaces, fetchAllRaces, raceEndDate, seasonLabel, modalityLabel, todayISO, priceNumber } from "../lib/races-server";
 import { monthsWithCounts } from "../lib/calendar-months";
 import { hubModalities } from "../lib/modalities";
 import { HYBRID_CITIES, raceMatchesCity } from "../lib/hybrid-cities";
 import { fechaLarga } from "../lib/dates";
 import { withOfficialUrl } from "../lib/race-links";
 import RACE_REDIRECTS from "../lib/race-redirects.json";
+import FaqBlock, { faqLd } from "../components/FaqBlock";
 
 // El HTML sale ya con todas las carreras futuras (ISR cada hora): Google ve el calendario
 // sin ejecutar JS y los filtros trabajan en el navegador sobre estos datos, sin más consultas.
@@ -28,9 +29,25 @@ export async function getStaticProps() {
   const recent = (await fetchAllRaces()).filter(r => { const e = raceEndDate(r) || ""; return e < today && e >= d365 && !RACE_REDIRECTS[r.slug]; })
     .sort((a, b) => b.fecha_iso.localeCompare(a.fecha_iso))
     .map(r => ({ slug: r.slug, nombre: r.nombre, fecha_iso: r.fecha_iso, municipio: r.municipio || null }));
+  // Página pilar (22-12-2026): resumen del año, tabla por meses y FAQ con datos reales
+  const season = seasonLabel();
+  const inSeason = races.filter(r => (r.fecha_iso || "").startsWith(season));
+  const byMod = Object.entries(counts(inSeason, r => modalityLabel(r))).sort((a, b) => b[1] - a[1]);
+  const byCcaa = Object.entries(counts(inSeason, r => r.comunidad)).sort((a, b) => b[1] - a[1]);
+  const monthTable = monthsWithCounts(races, today).filter(m => m.count > 0).map(m => ({
+    key: m.key, href: m.href, label: m.label, n: m.count,
+    names: races.filter(r => (r.fecha_iso || "").startsWith(m.key)).slice(0, 3).map(r => ({ slug: r.slug, nombre: r.nombre })),
+  }));
+  const topMonth = [...monthTable].filter(m => m.key.startsWith(season)).sort((a, b) => b.n - a.n)[0] || null;
+  const prices = races.map(r => priceNumber(r.precio)).filter(n => n != null && n > 0).sort((a, b) => a - b);
+  const summary = {
+    total: inSeason.length, mods: byMod.length, modList: byMod.slice(0, 6).map(([k, n]) => `${k} (${n})`), ccaas: byCcaa.length,
+    topCcaa: byCcaa.slice(0, 3).map(([k, n]) => `${k} (${n})`), topMonth: topMonth ? { label: topMonth.label, n: topMonth.n } : null,
+    minPrice: prices[0] ?? null, medianPrice: prices.length ? prices[Math.floor(prices.length / 2)] : null, withPrice: prices.length,
+  };
   return {
     props: {
-      races, season: seasonLabel(), today, recent,
+      races, season, today, recent, summary, monthTable,
       months: monthsWithCounts(races, today).map(m => ({ key: m.key, href: m.href, label: m.label, n: m.count })),
       hubs: hubModalities(races).map(m => ({ href: m.hub, label: m.fixedHub ? m.hubLabel : `Carreras ${m.name} en España`, n: m.count })),
       regions: HYBRID_CITIES.map(c => ({ slug: c.slug, en: c.en || `en ${c.name}`, kind: c.kind, n: races.filter(r => raceMatchesCity(r, c)).length })),
@@ -103,7 +120,26 @@ function Chips({ label, options, value, onChange, limit = 0 }) {
 
 const counts = (races, fn) => races.reduce((m, r) => { const k = fn(r); if (k) m[k] = (m[k] || 0) + 1; return m; }, {});
 
-export default function Calendario({ races = [], season, today, recent = [], months = [], hubs = [], regions = [] }) {
+/** FAQ del calendario con datos del momento (mismo texto en la página y en el FAQPage) */
+function calendarFaq({ races, season, summary }) {
+  const next = races[0];
+  const faq = [];
+  faq.push({ q: `¿Cuántas carreras híbridas hay en España en ${season}?`,
+    a: `Ahora mismo hay ${summary.total} con fecha publicada en ${season}, de ${summary.mods} modalidades: ${summary.modList.join(", ")}. La lista crece cada semana, porque muchos organizadores anuncian la fecha con pocos meses de margen.` });
+  if (next) faq.push({ q: "¿Cuál es la próxima carrera híbrida en España?",
+    a: `${next.nombre}, el ${fechaLarga(next.fecha_iso)}${next.municipio ? ` en ${next.municipio}` : ""}. Después vienen ${races.slice(1, 3).map(r => `${r.nombre} (${fechaLarga(r.fecha_iso)})`).join(" y ")}.` });
+  if (summary.topMonth) faq.push({ q: `¿Qué mes de ${season} tiene más carreras híbridas?`,
+    a: `${summary.topMonth.label.charAt(0).toUpperCase() + summary.topMonth.label.slice(1)}, con ${summary.topMonth.n} pruebas. La primavera, de marzo a junio, es la época fuerte: coinciden las grandes sedes de HYROX y DEKA con el inicio de la temporada de obstáculos al aire libre.` });
+  if (summary.topCcaa.length) faq.push({ q: "¿Qué comunidades tienen más carreras híbridas?",
+    a: `En ${season}, ${summary.topCcaa.join(", ")}. Hay pruebas en ${summary.ccaas} comunidades y cada una tiene su página con las fechas y los centros donde entrenar.` });
+  if (summary.minPrice != null) faq.push({ q: "¿Cuánto cuesta inscribirse en una carrera híbrida?",
+    a: `Desde ${summary.minPrice} €, y la mitad de las ${summary.withPrice} pruebas que publican precio no pasa de ${summary.medianPrice} € (los precios por equipo cuentan como uno). Las de box y las OCR locales rondan los 30-60 €; DEKA empieza en 50 €, y HYROX solo muestra el precio en su tienda oficial, al elegir categoría. Casi todas suben de precio por tramos según se acerca la fecha.` });
+  faq.push({ q: "¿Qué carrera híbrida elegir si es la primera?",
+    a: "Una con poca carrera y estaciones asequibles: un DEKA MILE o DEKA FIT, un Hyatlón H4 o H6, o una HYROX en parejas, donde repartes el trabajo de las estaciones. Con dos o tres meses de preparación llegas bien si ya corres 5 km seguidos." });
+  return faq;
+}
+
+export default function Calendario({ races = [], season, today, recent = [], months = [], hubs = [], regions = [], summary = null, monthTable = [] }) {
   const router = useRouter();
   const [region, setRegion] = useState("");
   const [mod, setMod] = useState("");
@@ -142,14 +178,27 @@ export default function Calendario({ races = [], season, today, recent = [], mon
 
   useEffect(() => { if (q.trim().length >= 2) trackSearch(q, "calendario"); }, [q]);
 
-  const filtered = useMemo(() => {
-    const t = norm(q.trim());
-    return races.filter(r =>
-      (!region || r.comunidad === region) &&
-      (!mod || (LEGACY_MOD[mod] ? LEGACY_MOD[mod].test(`${r.nombre} ${r.modalidad}`) : modalityLabel(r) === mod)) &&
-      (!mes || (r.fecha_iso || "").startsWith(mes)) &&
-      (!t || norm(`${r.nombre} ${r.ubicacion} ${r.municipio} ${r.provincia} ${r.comunidad} ${r.modalidad}`).includes(t)));
-  }, [races, region, mod, mes, q]);
+  // Búsqueda por palabras, en cualquier orden ("madrid hyrox" = "hyrox madrid"); sin tildes ni mayúsculas
+  const match = (r, f) => {
+    const words = norm(f.q.trim()).split(/\s+/).filter(w => w.length > 1 && !["de", "del", "en", "la", "el", "carrera", "carreras"].includes(w));
+    const hay = norm(`${r.nombre} ${r.ubicacion} ${r.municipio} ${r.provincia} ${r.comunidad} ${r.modalidad} ${modalityLabel(r)}`);
+    return (!f.region || r.comunidad === f.region) &&
+      (!f.mod || (LEGACY_MOD[f.mod] ? LEGACY_MOD[f.mod].test(`${r.nombre} ${r.modalidad}`) : modalityLabel(r) === f.mod)) &&
+      (!f.mes || (r.fecha_iso || "").startsWith(f.mes)) &&
+      words.every(w => hay.includes(w));
+  };
+  const filtered = useMemo(() => races.filter(r => match(r, { region, mod, mes, q })), [races, region, mod, mes, q]); // eslint-disable-line react-hooks/exhaustive-deps
+  // Sin resultados: cuántas habría quitando cada filtro, para ofrecer la salida más útil
+  const escapes = useMemo(() => {
+    if (filtered.length) return [];
+    const f = { region, mod, mes, q };
+    return [
+      q.trim() && { key: "q", label: `Quitar la búsqueda «${q.trim()}»`, run: () => setQ("") },
+      mes && { key: "mes", label: "Quitar el mes", run: () => setMes("") },
+      region && { key: "region", label: `Quitar ${region}`, run: () => setRegion("") },
+      mod && { key: "mod", label: "Quitar la modalidad", run: () => setMod("") },
+    ].filter(Boolean).map(e => ({ ...e, n: races.filter(r => match(r, { ...f, [e.key]: "" })).length })).filter(e => e.n > 0);
+  }, [filtered.length, races, region, mod, mes, q]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const anyFilter = region || mod || mes || q.trim();
   const set = (fn, type) => v => { if (v) track("calendar_filter", { filter_type: type, filter_value: v }); fn(v); };
@@ -183,6 +232,7 @@ export default function Calendario({ races = [], season, today, recent = [], mon
           "numberOfItems": races.length,
           "itemListElement": races.slice(0, 30).map((r, i) => ({ "@type": "ListItem", "position": i + 1, "url": `${SITE_URL}/carreras/${r.slug}`, "name": r.nombre })),
         }) }} />
+        {summary && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd(calendarFaq({ races, season, summary }))) }} />}
       </Head>
 
       <SiteHeader activePath="/calendario" />
@@ -192,16 +242,8 @@ export default function Calendario({ races = [], season, today, recent = [], mon
         <h1 className="cal-h1">Calendario de carreras híbridas {season} en España</h1>
         <div className="cal-intro">
           <p>
-            Aquí están las {races.length} carreras híbridas con fecha que quedan en España, de la más próxima a la más lejana: HYROX, DEKA,
-            Hyatlón, HURBAX, ATHX, Spartan y carreras de obstáculos. Cada una lleva a su ficha, con la sede, el precio que publica el
-            organizador, el estado de la inscripción y el enlace a la web oficial, que es donde se paga.
-          </p>
-          <p>
-            Filtra por comunidad, modalidad o mes, o busca tu ciudad. Si es tu primera, mira primero el formato: un DEKA FIT o una OCR corta
-            se preparan en dos o tres meses; una HYROX individual pide más. Las fechas de HYROX tienen su propia página, el{" "}
-            <a href="/blog/calendario-hyrox-espana-2027">calendario HYROX España 2027</a>, y cuando elijas carrera, el{" "}
-            <a href="/plan-entrenamiento-hyrox">plan de entrenamiento gratis</a> te cuenta las semanas que faltan. Debajo del listado tienes
-            todas las comunidades y todos los meses de {season}.
+            {summary ? <><strong>{summary.total} pruebas en {season}</strong> de {summary.mods} modalidades y en {summary.ccaas} comunidades, </> : null}
+            de la más próxima a la más lejana. Cada una lleva a su ficha con sede, precio, inscripción oficial y plan de entrenamiento gratis.
           </p>
         </div>
 
@@ -226,8 +268,11 @@ export default function Calendario({ races = [], season, today, recent = [], mon
           : (
             <div className="cal-empty">
               <p className="cal-empty-title">Ninguna carrera con esos filtros</p>
-              <p>Quita la región o el mes. En invierno hay menos carreras de obstáculos y más pruebas en pabellón.</p>
-              <button type="button" className="btn-solid" onClick={clear}>Ver todas las carreras</button>
+              <p>En invierno hay menos carreras de obstáculos y más pruebas en pabellón. Prueba a quitar un filtro:</p>
+              <div className="cal-escapes">
+                {escapes.map(e => <button key={e.key} type="button" className="btn-line" onClick={e.run}>{e.label} ({e.n})</button>)}
+                <button type="button" className="btn-solid" onClick={clear}>Ver las {races.length} carreras</button>
+              </div>
             </div>
           )}
 
@@ -235,8 +280,65 @@ export default function Calendario({ races = [], season, today, recent = [], mon
 
         <PartnerBuscarPareja variant="destacada" placement="calendario" />
 
-        <section className="cal-more" aria-labelledby="por-mes">
+        <section className="cal-more cal-pillar" aria-labelledby="resumen">
+          <h2 id="resumen">El calendario de {season} en cifras</h2>
+          {summary && (
+            <p>
+              Hay {summary.total} carreras híbridas con fecha en España en {season}. Por modalidad: {summary.modList.join(", ")}.
+              Las comunidades con más pruebas son {summary.topCcaa.join(", ")}{summary.topMonth ? <>, y el mes más cargado es {summary.topMonth.label}, con {summary.topMonth.n}</> : null}.
+              {summary.minPrice != null && <> La inscripción más barata cuesta {summary.minPrice} € y la mitad de las que publican precio no pasa de {summary.medianPrice} €.</>}
+            </p>
+          )}
+
+          <h2 id="proximas-10">Las 10 próximas</h2>
+          <div className="table-wrap">
+            <table className="cal-table">
+              <thead><tr><th>Fecha</th><th>Prueba</th><th>Lugar</th><th>Modalidad</th></tr></thead>
+              <tbody>
+                {races.slice(0, 10).map(r => (
+                  <tr key={r.slug}>
+                    <td><time dateTime={r.fecha_iso}>{fechaLarga(r.fecha_iso).replace(/ de \d{4}$/, "")}</time></td>
+                    <td><a href={`/carreras/${r.slug}`}>{r.nombre}</a></td>
+                    <td>{r.municipio || r.ubicacion || "—"}</td>
+                    <td>{modalityLabel(r)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
           <h2 id="por-mes">Carreras por mes</h2>
+          <div className="table-wrap">
+            <table className="cal-table">
+              <thead><tr><th>Mes</th><th>Pruebas</th><th>Algunas de ellas</th></tr></thead>
+              <tbody>
+                {monthTable.map(m => (
+                  <tr key={m.key}>
+                    <td><a href={m.href}>{m.label.charAt(0).toUpperCase() + m.label.slice(1)}</a></td>
+                    <td>{m.n}</td>
+                    <td>{m.names.map((x, i) => <span key={x.slug}>{i > 0 && ", "}<a href={`/carreras/${x.slug}`}>{x.nombre}</a></span>)}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <h2 id="elegir">Cómo elegir tu prueba</h2>
+          <ul className="cal-guide">
+            <li><strong>Si vienes de correr:</strong> HYROX o el <a href="/blog/que-es-el-hyatlon">Hyatlón</a>. Hay 1 km de carrera entre estación y estación, así que tu fondo cuenta mucho; lo que tendrás que entrenar son el trineo y los wall balls.</li>
+            <li><strong>Si vienes del box o del gimnasio:</strong> DEKA (menos carrera y más estaciones) o una competición por parejas. El tramo de carrera es corto y gana quien no se para.</li>
+            <li><strong>Si prefieres el monte:</strong> una OCR o una Spartan Sprint. Barro, desnivel y obstáculos, y cada recorrido es distinto.</li>
+            <li><strong>Si quieres algo diferente:</strong> <a href="/blog/que-es-hurbax">HURBAX</a>, que se corre por el centro de la ciudad, o ATHX, que mezcla fuerza máxima, motor y metcon.</li>
+          </ul>
+          <p>
+            Antes de pagar, mira tres cosas en la ficha: el formato (individual, parejas o relevos), las semanas que faltan y si la inscripción está abierta.
+            Las fechas de HYROX tienen su propia página, el <a href="/blog/calendario-hyrox-espana-2027">calendario HYROX España 2027</a>. Cuando elijas,
+            el <a href="/plan-entrenamiento-hyrox">plan de entrenamiento gratis</a> te da las semanas que faltan, y en los <a href="/centros-entrenamiento">centros de entrenamiento</a> tienes dónde preparar las estaciones.
+          </p>
+
+          {summary && <FaqBlock faq={calendarFaq({ races, season, summary })} id="faq" />}
+
+          <h2 id="todos-los-meses">Todos los meses</h2>
           <nav className="month-nav" aria-label="Calendario por meses">
             {months.map(m => <a key={m.key} href={m.href}>{m.label} ({m.n})</a>)}
           </nav>

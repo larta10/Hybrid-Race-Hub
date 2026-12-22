@@ -6,7 +6,7 @@ import { fetchUpcomingRaces, seasonLabel, modalityLabel, priceNumber, dateParts,
 import { CITY_BY_SLUG, raceMatchesCity } from "../lib/hybrid-cities";
 
 // Fecha de la última revisión del texto (no del calendario, que se actualiza a diario)
-const CONTENT_UPDATED = "2026-11-12";
+const CONTENT_UPDATED = "2026-12-22";
 import { hubModalities } from "../lib/modalities";
 
 const PATH = "/que-es-una-carrera-hibrida";
@@ -19,8 +19,17 @@ export async function getStaticProps() {
   const priced = races
     .map(r => ({ nombre: r.nombre, precio: r.precio, n: priceNumber(r.precio), mod: modalityLabel(r) }))
     .filter(r => r.n != null);
+  // Tabla por modalidad (22-12-2026): cuántas hay, desde cuánto y cuál es la próxima, con datos del calendario
+  const byMod = {};
+  races.forEach(r => { const k = modalityLabel(r); (byMod[k] ||= []).push(r); });
+  const modTable = Object.entries(byMod).sort((a, b) => b[1].length - a[1].length).map(([mod, list]) => {
+    const ps = list.map(r => priceNumber(r.precio)).filter(n => n != null && n > 0);
+    const next = list[0];
+    return { mod, n: list.length, from: ps.length ? Math.min(...ps) : null, next: { slug: next.slug, nombre: next.nombre, fecha_iso: next.fecha_iso } };
+  });
   return {
     props: {
+      modTable,
       upcoming: races.slice(0, 8),
       total: races.length,
       madrid,
@@ -74,7 +83,7 @@ function faqData({ madrid, priced, total }) {
   faqs.push(
     {
       q: "¿Cuánto se tarda en terminar una HYROX?",
-      a: "Como referencia, la mayoría de participantes de la categoría Open termina entre 1 hora y 1 hora y media; por debajo de 1 hora ya es un tiempo muy sólido. Con nuestra calculadora HYROX puedes estimar tu tiempo según tu ritmo por kilómetro y por estación.",
+      a: "Como referencia, un atleta popular que entrena con regularidad termina la categoría Open entre 1 h 15 min y 1 h 45 min, y en la primera es normal pasar de las 2 horas; por debajo de 1 hora ya es un tiempo de élite. Con nuestra calculadora HYROX puedes estimar tu tiempo según tu ritmo por kilómetro y por estación.",
     },
     {
       q: "¿Se puede hacer HYROX por parejas o en equipo?",
@@ -95,12 +104,13 @@ function Dates({ hubs, slug, label }) {
     : null;
 }
 
-export default function Guia({ upcoming, total, madrid, counts, priced, season, hubs = {} }) {
+export default function Guia({ modTable = [], upcoming, total, madrid, counts, priced, season, hubs = {} }) {
   const url = `${SITE_URL}${PATH}`;
   const faqs = faqData({ madrid, priced, total });
   // Auditoría 12/2026 (6.660 impresiones, CTR 1 %): title más corto con el año y meta con beneficio concreto
-  const title = `Carrera híbrida: qué es, tipos y cuál hacer en ${season}`;
-  const desc = `Una carrera híbrida mezcla correr con estaciones de fuerza. HYROX, DEKA, Hyatlón y OCR explicados, y qué prueba elegir en ${season} según tu nivel.`;
+  // 22-12-2026: title con la pregunta literal y meta con lo que la página tiene y las demás no (precios y fechas del año)
+  const title = `Qué es una carrera híbrida: tipos, precios y pruebas ${season}`;
+  const desc = `Una carrera híbrida alterna correr con estaciones de fuerza u obstáculos. HYROX, DEKA, Hyatlón, HURBAX y OCR comparadas, con precios y fechas de ${season}.`;
   const updated = dateParts(CONTENT_UPDATED);
   const otherMods = Object.entries(counts).filter(([k]) => !["HYROX", "OCR", "Spartan", "DEKA", "DEKA FIT", "Hyatlón", "HURBAX"].includes(k));
 
@@ -184,6 +194,28 @@ export default function Guia({ upcoming, total, madrid, counts, priced, season, 
             y casi cada fin de semana hay alguna. Esta guía explica los formatos, cómo es una HYROX por dentro, qué categoría elegir y cómo prepararla sin lesionarte.
           </p>
 
+          {modTable.length > 0 && (
+            <>
+              <h2 id="en-cifras">Las carreras híbridas de {season} en una tabla</h2>
+              <p>Lo que hay ahora mismo en el calendario, por modalidad: cuántas pruebas quedan, desde qué precio y cuál es la siguiente.</p>
+              <div className="table-wrap">
+                <table className="guide-table">
+                  <thead><tr><th>Modalidad</th><th>Pruebas</th><th>Precio desde</th><th>La próxima</th></tr></thead>
+                  <tbody>
+                    {modTable.map(m => (
+                      <tr key={m.mod}>
+                        <td>{m.mod}</td>
+                        <td>{m.n}</td>
+                        <td>{m.from != null ? `${m.from} €` : "No publicado"}</td>
+                        <td><a href={`/carreras/${m.next.slug}`}>{m.next.nombre}</a> ({dateParts(m.next.fecha_iso)?.long})</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </>
+          )}
+
           <nav className="guide-toc" aria-label="Contenido de la guía">
             <p className="section-label">En esta guía</p>
             <ol>
@@ -236,14 +268,15 @@ export default function Guia({ upcoming, total, madrid, counts, priced, season, 
           <h3>Hyatlón</h3>
           <p>
             La carrera híbrida oficial de la Federación Española de Triatlón, aprobada en 2026 y desarrollada junto a World Triathlon. Alterna tramos de 1 km con estaciones
-            en recinto cerrado, en dos formatos: H6 (6 estaciones) y H8 (las mismas 8 que HYROX). Tiene modalidad individual, dobles, relevos y ParaHyatlón.
+            en recinto cerrado, en dos formatos: H6 (6 estaciones) y H8 (las mismas 8 que HYROX), más un H4 de iniciación en algunas sedes. Tiene modalidad individual, dobles, relevos y ParaHyatlón,
+            y en 2027 seis sedes, de Sevilla en febrero a Zaragoza en noviembre, con el individual desde 69 €.
             Te lo explicamos en <a href="/blog/que-es-el-hyatlon">qué es el Hyatlón</a>.
           </p>
 
           <h3>HURBAX</h3>
           <p>
-            Circuito español al aire libre con 5 km de carrera y 5 estaciones, en individual, parejas o equipos de cuatro. Funciona como una liga por puntos con ranking
-            nacional, clasificación de clubes y una final en Madrid. Más detalles en <a href="/blog/que-es-hurbax">qué es HURBAX</a>.
+            Circuito español que se corre al aire libre, por el centro de la ciudad: 6 km de carrera y 6 estaciones en 2027 (5 y 5 en 2026), en individual, parejas o equipos de cuatro.
+            Funciona como una liga por puntos con ranking nacional y clasificación de clubes; en 2027 tiene cinco sedes, de Santander en marzo a Oviedo en junio, desde 50 €. Más detalles en <a href="/blog/que-es-hurbax">qué es HURBAX</a>.
           </p>
 
           <h3>Hybrid Day</h3>
@@ -311,8 +344,8 @@ export default function Guia({ upcoming, total, madrid, counts, priced, season, 
               <thead><tr><th></th><th>HYROX</th><th>OCR</th><th>Spartan Race</th><th>Hyatlón</th><th>HURBAX</th></tr></thead>
               <tbody>
                 <tr><td>Dónde</td><td>Recinto cubierto</td><td>Al aire libre</td><td>Al aire libre, montaña o circuito</td><td>Recinto cerrado</td><td>Al aire libre</td></tr>
-                <tr><td>Recorrido</td><td>Siempre igual</td><td>Cambia en cada prueba</td><td>Cambia, con obstáculos de la marca</td><td>Fijo según formato (H6 u H8)</td><td>5 tramos de 1 km + 5 estaciones</td></tr>
-                <tr><td>Distancia</td><td>8 km + 8 estaciones</td><td>De 3 a más de 20 km</td><td>Sprint ~5 km, Super ~10 km, Beast ~21 km</td><td>6 u 8 tramos de 1 km + tramo final</td><td>5 km + 5 estaciones</td></tr>
+                <tr><td>Recorrido</td><td>Siempre igual</td><td>Cambia en cada prueba</td><td>Cambia, con obstáculos de la marca</td><td>Fijo según formato (H6 u H8)</td><td>6 tramos de 1 km + 6 estaciones (2027)</td></tr>
+                <tr><td>Distancia</td><td>8 km + 8 estaciones</td><td>De 3 a más de 20 km</td><td>Sprint ~5 km, Super ~10 km, Beast ~21 km</td><td>6 u 8 tramos de 1 km + tramo final</td><td>6 km + 6 estaciones</td></tr>
                 <tr><td>Clave</td><td>Ritmo y fuerza resistencia</td><td>Agarre, técnica y terreno</td><td>Agarre, trepa y gestión de burpees</td><td>Ritmo y fuerza resistencia</td><td>Intensidad y regularidad en la liga</td></tr>
                 <tr><td>Penalización</td><td>Repeticiones no válidas</td><td>Según organizador</td><td>30 burpees por obstáculo fallado</td><td>Según reglamento FETRI</td><td>Según reglamento HURBAX</td></tr>
                 <tr><td>Zapatilla</td><td>Estable, de asfalto o gym</td><td>Trail con tacos</td><td>Trail con tacos y buen drenaje</td><td>Estable, de asfalto o gym</td><td>Estable, con algo de agarre</td></tr>

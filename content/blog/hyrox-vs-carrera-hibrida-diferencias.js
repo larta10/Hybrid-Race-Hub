@@ -1,6 +1,7 @@
 // Artículo: HYROX frente a "carrera híbrida" y frente a Spartan, HURBAX, Hyatlón, Hybrid Day y OCR.
 // Formatos tomados de las guías ya verificadas del sitio (que-es-hyrox, que-es-hurbax, que-es-el-hyatlon)
-// y de las webs oficiales hurbax.com, hyatlon.org y hybrid-day.com (consultadas el 27-10-2026).
+// y de las webs oficiales hurbax.com, hyatlon.org y hybrid-day.com (consultadas el 27-10-2026). Fechas y precios de 2027
+// actualizados el 22-12-2026 con la tabla races (verificada en las webs oficiales).
 export default {
   slug: "hyrox-vs-carrera-hibrida-diferencias",
   title: "HYROX vs carrera híbrida: ¿es lo mismo? Diferencias con DEKA, Spartan y OCR",
@@ -8,7 +9,7 @@ export default {
   h1: "HYROX vs carrera híbrida: ¿es lo mismo? Diferencias con DEKA, Spartan y OCR",
   category: "Guías",
   date: "2026-10-27",
-  updated: "2026-11-03",
+  updated: "2026-12-22",
   cover: "https://images.unsplash.com/photo-1741562238447-d7c44397f7e0?w=1200&q=80",
   imageAlt: "Corredores con camiseta negra recorriendo el pasillo de un pabellón durante una competición híbrida",
   excerpt: "HYROX es una carrera híbrida, pero no todas las carreras híbridas son HYROX. Te explicamos qué tienen en común y en qué se diferencian HYROX, DEKA, Hyatlón, HURBAX, Hybrid Day, Spartan y el resto de carreras de obstáculos.",
@@ -22,6 +23,8 @@ export default {
   ],
   content: `
 <p><strong>No, HYROX no es lo mismo que una carrera híbrida: HYROX es una carrera híbrida concreta, la más conocida. "Carrera híbrida" (en inglés, <em>hybrid race</em>) es el término general para cualquier prueba que mezcle correr con ejercicios de fuerza u obstáculos.</strong> Dentro de esa familia están HYROX, DEKA, el Hyatlón, HURBAX, Hybrid Day y las carreras de obstáculos como Spartan Race.</p>
+
+<p><strong>En 2027, en España:</strong> HYROX tiene tres sedes con fecha (<a href="/carreras/hyrox-bilbao-barakaldo-2027">Bilbao</a>, <a href="/carreras/hyrox-madrid-2027">Madrid</a> y <a href="/carreras/hyrox-malaga-2027">Málaga</a>); DEKA, doce, desde 50 €; el Hyatlón, seis, desde 69 €; HURBAX, cinco puntuables y una especial, desde 50 €, y Spartan, sus fines de semana de Madrid y Santa Susanna. Las fechas de todas están en la tabla de abajo y en el <a href="/calendario">calendario de carreras híbridas</a>.</p>
 
 <p>La confusión es lógica. HYROX ha crecido tanto que mucha gente usa su nombre para referirse a cualquier prueba de este tipo, igual que se dice "kleenex" por cualquier pañuelo de papel. Pero si te apuntas a una carrera pensando que es "una HYROX" y resulta que es una OCR de montaña, vas a llevarte una sorpresa en el primer muro. Abajo tienes las diferencias reales, una tabla para compararlas de un vistazo y qué conviene según tu perfil. Si quieres la explicación desde cero, empieza por <a href="/que-es-una-carrera-hibrida">qué es una carrera híbrida</a>.</p>
 
@@ -50,18 +53,18 @@ export default {
 <p>Quien viene del box suele sentirse más cómodo en HYROX; quien viene del trail, en Spartan. Lo bueno es que la base es compartida y muchos atletas hacen las dos en la misma temporada. Lo explicamos con más detalle en <a href="/blog/hyrox-vs-ocr-diferencias">HYROX vs OCR</a>.</p>
 
 <h2>HURBAX: carrera híbrida al aire libre y en liga</h2>
-<p>HURBAX es un circuito español que se corre en la calle: 1 km de carrera y un ejercicio, cinco veces. En la prueba de Gijón de 2026 las estaciones fueron remo, wall balls, sandbag lunges, farmers carry y burpee broad jumps. Hay modalidad individual, por parejas y por equipos de cuatro, y cada prueba suma puntos para un ranking nacional que termina en una final.</p>
-<p>Frente a HYROX es más corto (5 km y 5 estaciones frente a 8 y 8) y se corre fuera de los pabellones. Para la temporada 2027, la web oficial ya ha abierto el acceso prioritario, pero todavía no ha publicado sedes. Tienes el detalle en <a href="/blog/que-es-hurbax">qué es HURBAX</a>.</p>
+<p>HURBAX es un circuito español que se corre en la calle: 1 km de carrera y un ejercicio, seis veces en 2027 (cinco en 2026). En Gijón 2026 las estaciones fueron remo, wall balls, sandbag lunges, farmers carry y burpee broad jumps. Hay modalidad individual, por parejas y por equipos de cuatro, y cada prueba suma puntos para un ranking nacional que termina en una final.</p>
+<p>Frente a HYROX es más corto (6 km y 6 estaciones frente a 8 y 8) y se corre fuera de los pabellones. En 2027 empieza el 2 de enero con la <a href="/carreras/hurbax-aviles-christmas-night-2027">Christmas Night de Avilés</a> y sigue en <a href="/carreras/hurbax-santander-2027">Santander</a> (13 de marzo), Salamanca, Pontevedra, Valladolid y Oviedo. Tienes el detalle en <a href="/blog/que-es-hurbax">qué es HURBAX</a>.</p>
 
 <h2>Hyatlón: la carrera híbrida de la federación</h2>
-<p>El Hyatlón es la carrera híbrida oficial de la Federación Española de Triatlón. Tiene dos formatos: H8, con las mismas ocho estaciones que HYROX, y H6, con seis estaciones y dos kilómetros menos. Se compite en individual, dobles, relevos y ParaHyatlón, para deportistas con discapacidad. Según su web oficial, las próximas pruebas son Gran Canaria (H6, 14 de noviembre de 2026) y Zaragoza (H8, 28 de noviembre de 2026). Más en <a href="/blog/que-es-el-hyatlon">qué es el Hyatlón</a>.</p>
+<p>El Hyatlón es la carrera híbrida oficial de la Federación Española de Triatlón. Tiene dos formatos: H8, con las mismas ocho estaciones que HYROX, y H6, con seis estaciones y dos kilómetros menos. Se compite en individual, dobles, relevos y ParaHyatlón, para deportistas con discapacidad. En 2027 hay seis sedes: <a href="/carreras/hyatlon-h8-sevilla-2027">Sevilla</a> (H8, 12-14 de febrero), Badajoz y Logroño (H6, abril), Tenerife (H8, octubre), Madrid (H6, octubre) y Zaragoza (H8, noviembre), con el individual desde 69 € en H6 y 79 € en H8. Más en <a href="/blog/que-es-el-hyatlon">qué es el Hyatlón</a>.</p>
 
 <h2>Hybrid Day: mismo esquema, otra organización</h2>
-<p>Hybrid Day es una competición organizada desde Portugal que se celebra en Portugal y en España con el esquema de 8 km de carrera y 8 estaciones: SkiErg, sled push, sled pull, burpee broad jumps, remo, farmers carry, sandbag lunges y wall balls. Hay categorías individuales, por parejas y relevos. En 2026 ha pasado por Valencia y Torremolinos, y la próxima sede que anuncia su web es Vigo, en el IFEVI, el 12 y 13 de diciembre de 2026. Las sedes de 2027 todavía no están publicadas.</p>
+<p>Hybrid Day es una competición organizada desde Portugal que se celebra en Portugal y en España con el esquema de 8 km de carrera y 8 estaciones: SkiErg, sled push, sled pull, burpee broad jumps, remo, farmers carry, sandbag lunges y wall balls. Hay categorías individuales, por parejas y relevos. En 2026 pasó por Valencia, Torremolinos y Vigo. Las sedes de 2027 que ha publicado son en Portugal; ninguna en España por ahora.</p>
 <p>Si ya has preparado una HYROX, estás preparado para un Hybrid Day, y al revés.</p>
 
 <h2>DEKA: más corto e intenso</h2>
-<p>DEKA es un formato de la organización Spartan con 10 zonas de trabajo funcional. En DEKA FIT se corren 500 metros entre zona y zona; DEKA MILE es más corto e intenso y DEKA STRONG elimina la carrera. Es una buena opción si te gusta el estilo HYROX pero prefieres un esfuerzo más corto, y en el calendario hay DEKA repartidos por media España en 2027: Toledo, Barcelona, Valencia, Ibiza, Vigo y Madrid, entre otros.</p>
+<p>DEKA es un formato de la organización Spartan con 10 zonas de trabajo funcional. En DEKA FIT se corren 500 metros entre zona y zona; DEKA MILE es más corto e intenso y DEKA STRONG elimina la carrera. Es una buena opción si te gusta el estilo HYROX pero prefieres un esfuerzo más corto, y en 2027 hay doce DEKA con fecha en España, de <a href="/carreras/deka-torremolinos-2027">Torremolinos</a> (27 de febrero) a Tenerife (20 de noviembre), desde 50 € el DEKA MILE por equipos y 89 € el DEKA FIT individual.</p>
 
 <h2>OCR: el resto de carreras de obstáculos</h2>
 <p>OCR (<em>Obstacle Course Racing</em>) engloba todas las carreras de obstáculos, no solo Spartan: hay series nacionales y muchas pruebas locales organizadas por ayuntamientos y clubes. Distancias de 3 a más de 20 km, recorridos que cambian cada año y obstáculos de todo tipo. En España se corren sobre todo de otoño a primavera, porque en verano el calor complica las pruebas en monte.</p>
@@ -74,7 +77,7 @@ export default {
     <tr><td>Hybrid Day</td><td>Pabellón</td><td>8 × (1 km + estación)</td><td>Fijo</td><td>Igual que HYROX</td></tr>
     <tr><td>Hyatlón</td><td>Recinto cerrado</td><td>H6 o H8</td><td>Fijo por formato</td><td>Ritmo y fuerza resistencia</td></tr>
     <tr><td>DEKA FIT</td><td>Recinto</td><td>10 zonas + 500 m entre ellas</td><td>Fijo</td><td>Intensidad alta y corta</td></tr>
-    <tr><td>HURBAX</td><td>Al aire libre, en ciudad</td><td>5 × (1 km + estación)</td><td>Según sede</td><td>Intensidad y regularidad en la liga</td></tr>
+    <tr><td>HURBAX</td><td>Al aire libre, en ciudad</td><td>6 × (1 km + estación) en 2027</td><td>Según sede</td><td>Intensidad y regularidad en la liga</td></tr>
     <tr><td>Spartan</td><td>Montaña o circuito</td><td>Sprint, Super, Beast</td><td>Cambia</td><td>Agarre, desnivel, burpees de penalización</td></tr>
     <tr><td>OCR</td><td>Al aire libre</td><td>3 a más de 20 km</td><td>Cambia</td><td>Agarre, terreno, barro y agua</td></tr>
   </tbody>

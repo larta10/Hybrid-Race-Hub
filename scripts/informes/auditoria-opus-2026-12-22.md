@@ -32,7 +32,7 @@ Build de producción en local (`npm run build && npm run start`), rastreo de tod
 - No hace falta tocarlos: HYROX Madrid 2026 (429: hyrox.com limita a los robots) y Animal Conquest 2026 (la web del ayuntamiento tardó más de 15 s).
 
 ### Calidad de datos de `races` (copia previa en `backups/races-backup-2026-12-22-1.json`)
-- **Estado incoherente**: 160 carreras ya celebradas seguían como "Abierta", "inscripciones abiertas" o "Próximamente", y salía "Inscripción abierta" en la ficha de una prueba que ya pasó. **Pasadas a "Cerrada".** Quedan 4 pasadas con "Pendiente verificar" o "fecha pendiente", que es coherente.
+- **Estado incoherente**: 167 carreras ya celebradas seguían como "Abierta", "inscripciones abiertas" o "Próximamente", y salía "Inscripción abierta" en la ficha de una prueba que ya pasó. **Pasadas a "Cerrada".** Quedan 4 pasadas con "Pendiente verificar" o "fecha pendiente", que es coherente.
 - **Precio**: había 40 futuras sin precio. Se han rellenado 17 con el precio que publica la web oficial hoy:
   - Hybrid League febrero: desde 64 €
   - ACRON10 Murcia: desde 110,90 € (parejas)
@@ -48,3 +48,86 @@ Build de producción en local (`npm run build && npm run start`), rastreo de tod
 - **Sin ubicación**: ninguna futura.
 - **Duplicados**: Spartan Madrid 2026 tiene 4 filas (ids 3, 66, 145, 146); las 145-147 son las distancias (Sprint, Super, Beast) y las 3 y 66 son genéricas. Ya pasó y no se borra nada (regla del proyecto). Spartan Madrid 2027 Beast y Sprint son distancias distintas: correcto.
 - **Fechas imposibles**: ninguna. 6 filas sin fecha (Hybrid Day Málaga, Madrid, Valencia y Sevilla 2026, Bestial Race Lanzarote y HybridZone 2026): no generan ficha ni salen en el sitemap.
+
+## Fase 2: revisión visual en móvil y escritorio
+
+Capturas de las 12 URLs a 390×844 y 1440×900 en `qa-screenshots/2026-12-22/antes` y `/despues` (carpeta ignorada por git; se generan con `node scripts/qa/shots-2026-12-22.mjs <antes|despues>`).
+
+**Lo que había.** El rediseño de octubre había dejado la web en tema claro con acentos verdes. Ya no era la marca (oscura, industrial, poco naranja, Barlow Condensed). Además:
+- en la ficha, migas en dos líneas y el botón «Añadir al calendario» partido en dos;
+- dos bloques de plan repetidos y huecos grandes entre secciones;
+- el texto del hero de la home sobre una foto muy cargada;
+- un mes con 0 carreras enlazado desde la home;
+- etiquetas de modalidad incoherentes («Functional Fitness» frente a «Fitness Funcional»);
+- el enlace «plan» de las tarjetas medía 36 px de alto.
+
+**Lo que se ha cambiado:**
+- Tema oscuro por defecto (`#0F1011`/`#17191B`, texto `#EDECE8`). El claro sigue disponible con el botón de la cabecera.
+- El naranja (`--cta #FF6B1A`) queda solo para el botón principal de cada pantalla. Todo lo demás es neutro, con contraste AA comprobado.
+- Titulares en Barlow Condensed 700 servida con `next/font`, sin variación de ancho.
+- Zonas táctiles de 44 px como mínimo (48 en los botones), sin desbordamiento horizontal en ninguna de las 12 URLs. Los enlaces de las tablas se han agrandado.
+- Ficha reordenada: «Lo que tienes que saber» primero, un solo bloque de plan, «Guardar fecha», y la última miga oculta en móvil.
+- Etiquetas de modalidad unificadas en `modalityLabel` (Spartan, DEKA, HYROX, HURBAX, Hyatlón, ATHX, CrossFit, OCR y «Carrera híbrida»).
+
+**Buscador y filtros del calendario** (`node scripts/qa/calendar-filters.mjs`, en móvil):
+- «hyrox madrid» y «madrid hyrox» → 1 resultado (HYROX Madrid 2027). Antes la búsqueda exigía la frase literal.
+- Región Andalucía → 13; con DEKA → 2; con febrero → 1. Todo queda en la URL: `?region=…&modalidad=…&mes=…`.
+- Al volver atrás desde una ficha se conservan la URL, los filtros y el scroll.
+- La canónica sigue siendo `https://hybridracehub.com/calendario` aunque haya filtros.
+- Con 0 resultados aparecen salidas concretas: «Quitar Asturias (12)», «Quitar la modalidad (2)», «Ver las 69 carreras».
+- `?q=` (la SearchAction del schema) y las URLs compartidas con filtros abren ya filtradas.
+
+## Fase 3: contenido
+
+**Pilares**
+- /calendario (keyword «calendario carreras híbridas 2027»):
+  - resumen del año con datos reales: 69 pruebas, 9 modalidades, 17 comunidades, mes más cargado y precio mínimo y mediano;
+  - tabla de las 10 próximas y tabla por meses;
+  - «Cómo elegir tu prueba», 6 preguntas frecuentes con FAQPage y un ItemList de 30 carreras.
+- /centros-entrenamiento (keyword «gimnasios / centros HYROX»):
+  - H1 «Gimnasios y centros HYROX en España», con title y meta nuevos;
+  - centros por comunidad, qué es un training club oficial de HYROX, cómo elegir gimnasio y 4 preguntas frecuentes;
+  - comunidades de los centros normalizadas: 33 cambios, 3 centros sin comunidad completados, 17 comunidades en total.
+- La home mantiene su keyword, «carreras híbridas España 2027».
+
+**Guías.** Todas responden a la pregunta en las 2 primeras líneas y ahora tienen datos de 2027 comprobados en la web oficial, tabla, enlaces a fichas y preguntas frecuentes:
+- que-es-hyrox: sedes de Bilbao, Madrid y Málaga 2027. El precio se remite a la tienda oficial, porque no es público.
+- que-es-hurbax: 6 km + 6 estaciones y las 6 fechas de 2027, desde 50 €.
+- que-es-el-hyatlon: 6 sedes, H4 29 €, H6 desde 69 € y H8 desde 79 €, con los tramos de precio.
+- hyrox-vs-carrera-hibrida-diferencias.
+- que-es-una-carrera-hibrida: tabla por modalidad con cuántas pruebas hay, precio desde y la próxima.
+
+| Página | Title antes | Title después |
+|---|---|---|
+| que-es-una-carrera-hibrida | Carrera híbrida: qué es, tipos y cuál hacer en 2027 | Qué es una carrera híbrida: tipos, precios y pruebas 2027 |
+| blog/que-es-hyrox | Qué es HYROX: pruebas, pesos y sedes en España 2027 | Qué es HYROX: estaciones, pesos y sedes en España 2027 |
+| blog/que-es-hurbax | HURBAX 2027: qué es, formato y sedes del circuito | HURBAX 2027: qué es, sedes, fechas y precios |
+| blog/que-es-el-hyatlon | Hyatlón 2027: qué es, formatos H6 y H8 y sedes | Hyatlón 2027: qué es, sedes, fechas y precios |
+| blog/hyrox-vs-carrera-hibrida-diferencias | HYROX o carrera híbrida: diferencias y cuál elegir | ¿HYROX es una carrera híbrida? Diferencias con DEKA y OCR |
+| centros-entrenamiento | Centros para entrenar HYROX y carreras híbridas en España | Gimnasios para entrenar HYROX en España: 470 centros |
+
+Las metas nuevas ponen un dato que no da el resto de resultados (precio desde, número de sedes, rango de fechas) y miden 145-155 caracteres.
+
+**Fichas** (`lib/race-copy.js`, nuevo). Cada ficha tiene ahora:
+- «Lo que tienes que saber»: tabla con fecha, lugar, modalidad, categorías, formato, precio, inscripción y cierre;
+- «Sobre…»: 3 párrafos generados con los datos de la carrera (día de la semana, semanas que faltan, cuántas hay ese mes y en su comunidad, la siguiente de su modalidad);
+- «Cómo llegar», según el tipo de sede (pabellón, aire libre, calle), con mapa y enlace a la comunidad;
+- «Pruebas parecidas», el plan gratis y los centros de la zona.
+
+Medido con `node scripts/qa/ficha-words.mjs`: las 69 fichas futuras tienen 380 palabras útiles como mínimo y 522 de mediana. Solo 3 frases se repiten en más de la mitad de las fichas, y son avisos legales o del plan.
+
+**Comunidades** (/carreras-hibridas/…): cada una tiene ahora
+- un párrafo propio calculado con un año de calendario: dónde se concentran las pruebas, los dos meses fuertes y las modalidades que más hay;
+- la línea de ciudades con centros, con su número de centros;
+- una pregunta frecuente nueva sobre la mejor época, que se suma a las 4-5 que ya había.
+
+**Páginas finas**
+- /calculadora-hyrox: bloque «Cómo sacarle partido». Además se ha corregido el peso de los wall balls, que decía 9/6 kg cuando en Open son 6/4 kg.
+- /contacto-organizadores: bloque «Qué pasa después».
+
+**Enlazado.** El mapa está en `scripts/informes/enlazado-2026-12-22.md`. Plan, calendario y centros reciben enlaces desde todas las plantillas indexables.
+
+Re-rastreo tras la fase 3:
+- 333 URLs, 330 indexables;
+- 0 errores, 0 títulos o H1 duplicados, 0 huérfanas;
+- única página fina: /contacto-organizadores (177 palabras, ya ampliada).

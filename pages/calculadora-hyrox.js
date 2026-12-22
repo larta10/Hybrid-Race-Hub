@@ -366,12 +366,32 @@ export default function CalculadoraHyrox() {
             <div className="tip-item"><strong>Sled Pull:</strong> 103kg H / 78kg M</div>
             <div className="tip-item"><strong>Farmer&apos;s Carry:</strong> 2×24kg H / 2×16kg M</div>
             <div className="tip-item"><strong>Sandbag Lunges:</strong> 20kg H / 10kg M</div>
-            <div className="tip-item"><strong>Wall Balls:</strong> 9kg (3m) H / 6kg (2.7m) M</div>
+            <div className="tip-item"><strong>Wall Balls:</strong> 6kg (3m) H / 4kg (2,7m) M</div>
           </div>
 
           <button className="reset-btn" onClick={reset}>Reiniciar calculadora</button>
         </div>
       </div>
+
+      {/* Texto de apoyo (22-12-2026): cómo usarla y qué hacer con el resultado */}
+      <section className="guide-body calc-guide" aria-labelledby="como-usarla">
+        <h2 id="como-usarla">Cómo sacarle partido</h2>
+        <p>
+          Mete los tiempos de un entrenamiento reciente, no los que te gustaría hacer. Si nunca has encadenado las ocho estaciones, haz una simulación
+          en dos días: el primero, los cuatro primeros kilómetros con SkiErg, trineos y burpees; el segundo, el resto. Suma un 10 % al total, porque
+          el día de la carrera el cansancio se acumula y la Roxzone, la zona de paso entre carrera y estación, también cuenta.
+        </p>
+        <p>
+          Lo útil no es el total, sino ver dónde se te va el tiempo. Si tus kilómetros 5 a 8 son más de 30 segundos más lentos que los primeros, te falta
+          correr cansado; si una estación se come más del doble que las demás, es la que toca entrenar. Los pesos de la tabla son los de la categoría Open;
+          en Pro suben, y los tienes todos en <a href="/blog/que-es-hyrox">qué es HYROX</a>.
+        </p>
+        <p>
+          Con el tiempo objetivo claro, elige sede en el <a href="/blog/calendario-hyrox-espana-2027">calendario HYROX España 2027</a> y deja que el
+          <a href="/plan-entrenamiento-hyrox"> plan de entrenamiento gratis</a> reparta las semanas que faltan. Para el trineo y el SkiErg, busca
+          un <a href="/centros-entrenamiento">gimnasio o centro HYROX</a> cerca de casa.
+        </p>
+      </section>
     </>
   );
 }

@@ -10,6 +10,7 @@ import centrosJson from "../lib/centros-entrenamiento.json";
 import { CookieBanner} from "../lib/shared";
 
 import { SITE_URL, breadcrumbLd, ROBOTS_INDEX } from "../lib/site";
+import FaqBlock, { faqLd } from "../components/FaqBlock";
 /* ── Data helpers ────────────────────────────────────────────────────────── */
 const CCAA_LIST = [...new Set(centrosJson.map((c) => c.ccaa).filter(Boolean))].sort();
 const TIPO_LIST = [...new Set(centrosJson.map((c) => c.tipo).filter(Boolean))].sort();
@@ -17,6 +18,23 @@ const TOTAL = centrosJson.length;
 
 // haversine helper moved to lib/distance.js
 const CIUDADES = [...new Set(centrosJson.map((c) => c.ciudad).filter(Boolean))].length;
+const HYROX_CLUBS = centrosJson.filter((c) => c.tipo === "HYROX");
+// Ciudades con página agrupadas por comunidad (página pilar, 22-12-2026)
+const CITIES_BY_CCAA = Object.entries(CENTER_CITIES.reduce((m, c) => { const k = c.ccaa || "Otras"; (m[k] ||= []).push(c); return m; }, {}))
+  .map(([ccaa, cities]) => ({ ccaa, cities, n: centrosJson.filter((c) => c.ccaa === ccaa).length }))
+  .sort((a, b) => b.n - a.n);
+const TOP_CCAA = [...new Set(centrosJson.map((c) => c.ccaa).filter(Boolean))]
+  .map((k) => [k, centrosJson.filter((c) => c.ccaa === k).length]).sort((a, b) => b[1] - a[1]);
+const CENTROS_FAQ = [
+  { q: "¿Dónde puedo entrenar HYROX en España?",
+    a: `En cualquier box de CrossFit o gimnasio funcional con trineo, SkiErg, remo y espacio para wall balls. En este directorio hay ${TOTAL} en ${CIUDADES} localidades, ${HYROX_CLUBS.length} de ellos training clubs oficiales de HYROX. Las comunidades con más centros son ${TOP_CCAA.slice(0, 3).map(([k, n]) => `${k} (${n})`).join(", ")}.` },
+  { q: "¿Qué es un training club oficial de HYROX?",
+    a: "Es un gimnasio con acuerdo de afiliación con HYROX: tiene el material de las ocho estaciones, entrenadores con la formación de HYROX y clases con el formato de la competición. No es obligatorio entrenar en uno para competir, pero facilita ensayar el trineo y los wall balls con los pesos reales." },
+  { q: "¿Hace falta un gimnasio especial para preparar una carrera híbrida?",
+    a: "No. La carrera la entrenas en la calle y la fuerza en cualquier gimnasio. Lo difícil de encontrar es el trineo (sled push y pull) y el SkiErg: si tu gimnasio no los tiene, basta con ir una o dos veces por semana a un box que sí los tenga en las últimas semanas antes de la prueba." },
+  { q: "¿Cuánto cuesta entrenar en un box o centro HYROX?",
+    a: "La cuota mensual de un box suele estar entre 60 y 110 euros, según la ciudad y las sesiones por semana. Muchos venden bonos de clases sueltas o drop-in para quien solo quiere usar el material antes de una carrera: pregúntalo antes de ir." },
+];
 
 const TIPO_COLOR = {
   CrossFit:        { color: "var(--text)", bg: "rgba(20,22,26,0.07)" },
@@ -200,25 +218,26 @@ export default function CentrosEntrenamiento() {
   return (
     <>
       <Head>
-        <title>Centros para entrenar HYROX y carreras híbridas en España</title>
+        <title>{`Gimnasios para entrenar HYROX en España: ${TOTAL} centros`}</title>
         <meta
           name="description"
-          content={`${TOTAL} boxes y gimnasios para entrenar HYROX y carreras híbridas en ${CENTER_CITIES.length} ciudades de España, con trineo, SkiErg y remo. Busca el tuyo por ciudad.`}
+          content={`${TOTAL} gimnasios y boxes para entrenar HYROX en España, ${HYROX_CLUBS.length} de ellos training clubs oficiales. Con trineo, SkiErg y remo. Busca el tuyo por ciudad.`}
         />
         <meta name="robots" content={ROBOTS_INDEX} />
         <link rel="canonical" href={`${SITE_URL}/centros-entrenamiento`} />
         <meta property="og:type" content="website" />
         <meta property="og:url" content={`${SITE_URL}/centros-entrenamiento`} />
-        <meta property="og:title" content="Centros para entrenar HYROX y carreras híbridas en España" />
+        <meta property="og:title" content="Gimnasios y centros HYROX en España" />
         <meta property="og:description" content={`Directorio de ${TOTAL}+ centros de entrenamiento funcional, HYROX, OCR y CrossFit en España.`} />
         <meta property="og:image" content={`${SITE_URL}/og-image.png`} />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Centros para entrenar HYROX y carreras híbridas en España" />
+        <meta name="twitter:title" content="Gimnasios y centros HYROX en España" />
         <meta name="twitter:description" content={`Directorio de ${TOTAL}+ centros de entrenamiento funcional en España.`} />
         <meta name="twitter:image" content={`${SITE_URL}/og-image.png`} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd(CENTROS_FAQ)) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd([{ name: "Inicio", href: "/" }, { name: "Centros de entrenamiento" }], `${SITE_URL}/centros-entrenamiento`)) }} />
       </Head>
 
@@ -339,10 +358,10 @@ export default function CentrosEntrenamiento() {
         <div className="page-hero-inner">
           <Breadcrumbs items={[{ name: "Inicio", href: "/" }, { name: "Centros de entrenamiento" }]} />
           <h1 className="page-title">
-            Centros de entrenamiento HYROX e híbrido en España
+            Gimnasios y centros HYROX en España
           </h1>
           <p className="page-sub">
-            {TOTAL} boxes de CrossFit y gimnasios funcionales con material para preparar una HYROX, un DEKA o una carrera de obstáculos:
+            {TOTAL} boxes de CrossFit y gimnasios funcionales, {HYROX_CLUBS.length} de ellos training clubs oficiales de HYROX, con material para preparar una HYROX, un DEKA o una carrera de obstáculos:
             trineo, SkiErg, remo, rig para colgarse y espacio para wall balls. Busca por ciudad o código postal y llama antes de ir,
             porque no todos tienen trineo y los horarios de sala libre cambian.
           </p>
@@ -529,10 +548,49 @@ export default function CentrosEntrenamiento() {
             Si gestionas un centro de entrenamiento funcional, CrossFit, HYROX u OCR
             y quieres aparecer en el directorio, escríbenos. El listado es gratuito.
           </p>
-          <a href="/contacto-organizadores" className="cta-btn">
-            Añadir mi centro →
+          <a href="/contacto-organizadores" className="btn-line cta-line">
+            Añadir mi centro
           </a>
         </div>
+
+        {/* Contenido pilar (22-12-2026): comunidades, training clubs, cómo elegir y FAQ */}
+        <section className="guide-body centros-pillar" aria-labelledby="por-comunidad">
+          <h2 id="por-comunidad">Centros por comunidad</h2>
+          <ul className="centros-ccaa">
+            {CITIES_BY_CCAA.map(({ ccaa, cities, n }) => (
+              <li key={ccaa}>
+                <strong>{ccaa}</strong> <span className="centros-ccaa-n">{n} centros</span>
+                <span className="centros-ccaa-cities">{cities.map((c, i) => <span key={c.slug}>{i > 0 && " · "}<a href={`/centros-entrenamiento/${c.slug}`}>{c.name}</a></span>)}</span>
+              </li>
+            ))}
+          </ul>
+
+          <h2 id="training-club">Qué es un training club oficial de HYROX</h2>
+          <p>
+            Es un gimnasio afiliado a HYROX. Tiene el material de las ocho estaciones (SkiErg, trineo para empujar y arrastrar, remo, kettlebells
+            para el farmers carry, saco para las zancadas y balón de wall balls), entrenadores formados por HYROX y clases con el formato de la competición.
+            En el directorio hay {HYROX_CLUBS.length}, marcados como «HYROX»: {HYROX_CLUBS.slice(0, 6).map(c => `${c.nombre} (${c.ciudad})`).join(", ")}{HYROX_CLUBS.length > 6 ? " y más" : ""}.
+          </p>
+          <p>
+            No hace falta entrenar en uno para competir. La diferencia está en el trineo y en los pesos: en un training club los ensayas con la carga
+            de tu categoría, que es lo que más sorprende el día de la carrera a quien viene solo de correr.
+          </p>
+
+          <h2 id="elegir-gimnasio">Cómo elegir gimnasio para preparar una carrera híbrida</h2>
+          <ul>
+            <li><strong>Trineo y espacio para moverlo:</strong> es la estación que más diferencia marca y la que menos gimnasios tienen. Pregunta cuántos metros de pista hay.</li>
+            <li><strong>SkiErg y remo:</strong> mejor si hay varios, para no esperar en las horas punta.</li>
+            <li><strong>Horario de sala libre:</strong> las clases dirigidas ayudan, pero necesitarás tiempo para tus propias series.</li>
+            <li><strong>Cerca de donde corres:</strong> la mitad del plan es carrera. Un box a 5 minutos de tu ruta habitual te ahorra días perdidos.</li>
+            <li><strong>Bono o drop-in:</strong> si ya pagas un gimnasio, busca un box que venda clases sueltas para las sesiones específicas.</li>
+          </ul>
+          <p>
+            Cuando tengas fecha, el <a href="/plan-entrenamiento-hyrox">plan de entrenamiento gratis</a> te dice qué sesiones hacer en el gimnasio y cuáles en la calle,
+            y en el <a href="/calendario">calendario de carreras híbridas</a> ves qué pruebas tienes cerca.
+          </p>
+
+          <FaqBlock faq={CENTROS_FAQ} id="faq" />
+        </section>
 
         <div className="bottom-links">
           <Link href="/calendario" className="bottom-link bottom-link--accent">
