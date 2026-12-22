@@ -355,7 +355,7 @@ export default function Home({ nextRaces = [], upcomingCount = 0, season, madrid
               {`Carreras híbridas en España ${season}`}
             </h1>
             <p className="hero-sub" style={{ maxWidth: 640 }}>
-              El calendario de carreras híbridas (<em>hybrid races</em> en inglés) de España: HYROX, Spartan, OCR y DEKA en un solo sitio.
+              Todas las carreras híbridas de España en un solo calendario: HYROX, DEKA, Hyatlón, HURBAX, Spartan y OCR.
               Elige fecha y ciudad, prepara la carrera y busca dónde entrenar.
             </p>
             <div className="hero-actions">
@@ -383,15 +383,15 @@ export default function Home({ nextRaces = [], upcomingCount = 0, season, madrid
               {generated && <> Actualizado: <time dateTime={generated}>{fechaLarga(generated)}</time>.</>}
             </p>
           )}
-          {months.length > 0 && (
+          {months.some(m => m.count > 0) && (
             <p className="home-next-sub">
-              {months.map((m, i) => (
+              {months.filter(m => m.count > 0).map((m, i) => (
                 <span key={m.key}>{i > 0 && " · "}<a href={m.href}>{i === 0 ? "Este mes" : "Próximo mes"}: carreras en {m.label}</a> ({m.count})</span>
               ))}
             </p>
           )}
           <div className="home-next-more">
-            <a href="/calendario" className="btn-solid">Ver todo el calendario</a>
+            <a href="/calendario" className="btn-line">Ver todo el calendario</a>
             <a href="/que-es-una-carrera-hibrida" className="btn-line">Qué es una carrera híbrida</a>
           </div>
           <p className="home-next-sub"><a href="/calendario#celebradas">Ver pruebas ya celebradas</a>.</p>

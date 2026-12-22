@@ -7,12 +7,14 @@ export default function PlanCta({
   href = "/plan-entrenamiento-hyrox",
   cta = "Crear mi plan",
   as: Tag = "aside",
+  primary = false,
 }) {
   return (
     <Tag className={s.cta} aria-label="Plan de entrenamiento gratis">
       <p className={s.ctaTitle}>{title}</p>
       <p className={s.ctaText}>{text}</p>
-      <a className="btn-solid" href={href}>{cta}</a>
+      {/* Naranja solo si el plan es la acción principal de la pantalla; si no, botón de línea */}
+      <a className={primary ? "btn-solid" : "btn-line"} href={href}>{cta}</a>
     </Tag>
   );
 }

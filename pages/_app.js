@@ -3,8 +3,7 @@ import Script from "next/script";
 import Head from "next/head";
 import dynamic from "next/dynamic";
 import { useRouter } from "next/router";
-import { Source_Sans_3 } from "next/font/google";
-import localFont from "next/font/local";
+import { Source_Sans_3, Barlow_Condensed } from "next/font/google";
 import "../styles/global.css";
 
 // Tipografía (rediseño 10/2026): Archivo variable con eje de anchura para titulares
@@ -12,7 +11,8 @@ import "../styles/global.css";
 // display "optional" (11/2026): con swap, el repintado al llegar la fuente ocurría después del JS y retrasaba el LCP
 // móvil a más de 3 s; con optional la primera pintura es la definitiva. Al estar precargadas, casi siempre llegan a tiempo.
 // Archivo: solo la instancia que se usa (anchura 112 %, peso 800, latín), 37 KB en vez de 88 KB de la variable completa
-const display = localFont({ src: "../assets/fonts/archivo-112-800-latin.woff2", weight: "800", style: "normal", display: "optional", adjustFontFallback: "Arial", variable: "--ff-archivo" });
+// Titulares (22-12-2026): Barlow Condensed 700, la tipografía de la marca (estrecha, industrial)
+const display = Barlow_Condensed({ subsets: ["latin"], weight: ["700"], display: "optional", adjustFontFallback: true });
 const body = Source_Sans_3({ subsets: ["latin"], weight: ["400", "600"], display: "optional", adjustFontFallback: true });
 
 const GTM_ID = "GTM-5D5D2CH9";

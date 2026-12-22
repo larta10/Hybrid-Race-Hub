@@ -30,15 +30,15 @@ const CloseIcon = () => (
   <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
 );
 
-// Modo claro/oscuro: por defecto el del sistema; la elección se guarda en este navegador
+// Modo claro/oscuro: por defecto oscuro (la marca); la elección se guarda en este navegador
 function toggleTheme() {
   const root = document.documentElement;
-  const current = root.dataset.theme || (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  const current = root.dataset.theme === "light" ? "light" : "dark";
   const next = current === "dark" ? "light" : "dark";
   root.dataset.theme = next;
   try { localStorage.setItem("hrh_theme", next); } catch {}
   const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.setAttribute("content", next === "dark" ? "#121416" : "#F5F4F0");
+  if (meta) meta.setAttribute("content", next === "dark" ? "#0F1011" : "#F5F4F0");
 }
 
 export default function SiteHeader({ activePath }) {
@@ -60,8 +60,8 @@ export default function SiteHeader({ activePath }) {
     <header className="sh">
       <div className="sh-inner">
         <a href="/" className="sh-brand" aria-label="Hybrid Race Hub, inicio">
-          <Image src="/logo-icon.svg" alt="" width={30} height={30} loading="eager" className="logo-light" />
-          <Image src="/logo-icon-light.svg" alt="" width={30} height={30} className="logo-dark" />
+          <Image src="/logo-icon.svg" alt="" width={30} height={30} className="logo-light" />
+          <Image src="/logo-icon-light.svg" alt="" width={30} height={30} loading="eager" className="logo-dark" />
           <span className="sh-name">Hybrid Race Hub</span>
         </a>
         <nav className="sh-nav" aria-label="Navegación principal">
