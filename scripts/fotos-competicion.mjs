@@ -5,6 +5,9 @@
  *
  *   public/fotos/<key>-m.webp  800 × 1000 (vertical, móvil)
  *   public/fotos/<key>-d.webp  1600 × 840 (horizontal, escritorio y portadas)
+ *   public/fotos/<key>-h.webp  2400 × 1000 (solo las que llevan `h`: portada de la home en escritorio, máx. 300 KB).
+ *                              La foto real (1920 × 1000, mismo tratamiento) va a la derecha sobre fondo #0A0B0C, fundida
+ *                              en su borde izquierdo: deja sitio al texto sin tapar al atleta ni las barras del trineo.
  *
  * Uso: node scripts/fotos-competicion.mjs [key ...]   (sin argumentos, todas)
  * Fuentes permitidas: Unsplash (licencia Unsplash, nada de Unsplash+), Pexels (licencia Pexels) y Wikimedia Commons.
@@ -19,13 +22,12 @@ const commons = file => `https://commons.wikimedia.org/wiki/Special:FilePath/${e
 
 export const FOTOS = [
   // m / d: centro del encuadre (fx, fy de 0 a 1 sobre el original) y zoom (1 = el máximo recorte que cabe)
-  { key: "trineo-frontal-pabellon", url: "https://images.unsplash.com/photo-1739283180408-e64cfd394c5e?w=2400&q=90", m: { fx: 0.5, fy: 0.55, z: 1 }, d: { fx: 0.5, fy: 0.5, z: 1 } },
+  { key: "trineo-frontal-pabellon", url: "https://images.unsplash.com/photo-1739283180408-e64cfd394c5e?w=2400&q=90", m: { fx: 0.5, fy: 0.55, z: 1 }, d: { fx: 0.5, fy: 0.5, z: 1 }, h: { fx: 0.5, fy: 0.55, z: 1 } },
   { key: "zancadas-saco-estocolmo", url: commons("Stockholm HYROX lunges.jpg"), m: { fx: 0.6, fy: 0.5, z: 1 }, d: { fx: 0.6, fy: 0.45, z: 1.2 } },
   { key: "zancadas-saco-competicion", url: "https://images.unsplash.com/photo-1780398633323-6a110a014fd0?w=2400&q=90", m: { fx: 0.5, fy: 0.45, z: 1 }, d: { fx: 0.5, fy: 0.3, z: 1 } },
   { key: "burpees-pabellon", url: "https://images.unsplash.com/photo-1739283180407-21e27d5c0735?w=2400&q=90", m: { fx: 0.56, fy: 0.6, z: 1.4 }, d: { fx: 0.47, fy: 0.6, z: 1.5 } },
   { key: "remo-campeonato", url: commons("Lauren Rowing 2021 World Championships.jpg"), m: { fx: 0.62, fy: 0.55, z: 1.2 }, d: { fx: 0.58, fy: 0.55, z: 1.3 } },
   { key: "salida-carrera-pabellon", url: commons("Stockholm HYROX run out.jpg"), m: { fx: 0.5, fy: 0.45, z: 1.1 }, d: { fx: 0.5, fy: 0.3, z: 1 } },
-  { key: "meta-estambul", url: commons("HYROX Istanbul 2026 Pro Men Division.jpg\u2060.jpg"), m: { fx: 0.62, fy: 0.45, z: 1 }, d: { fx: 0.55, fy: 0.4, z: 1 } },
   { key: "ocr-barro-arrastre", url: "https://images.pexels.com/photos/37926868/pexels-photo-37926868.jpeg?auto=compress&w=2400", m: { fx: 0.55, fy: 0.55, z: 1 }, d: { fx: 0.55, fy: 0.5, z: 1 } },
   { key: "ocr-barro-salida", url: "https://images.pexels.com/photos/37926830/pexels-photo-37926830.jpeg?auto=compress&w=2400", m: { fx: 0.5, fy: 0.5, z: 1 }, d: { fx: 0.5, fy: 0.45, z: 1 } },
 ];
@@ -55,6 +57,16 @@ async function grade(input, w, h, { fx = 0.5, fy = 0.5, z = 1 } = {}) {
   return sharp(base).composite([{ input: vignette(w, h), blend: "multiply" }]);
 }
 
+/** Portada de escritorio: foto de 1920 × 1000 a la derecha de un lienzo de 2400 × 1000, fundida con el fondo */
+async function portada(input, encuadre) {
+  const W = 2400, H = 1000, w = 1920, fundido = 360;
+  const foto = await (await grade(input, w, H, encuadre)).toBuffer();
+  const borde = Buffer.from(`<svg width="${w}" height="${H}"><defs><linearGradient id="f" x1="0" x2="1"><stop offset="0" stop-color="#0A0B0C"/>` +
+    `<stop offset="${fundido / w}" stop-color="#0A0B0C" stop-opacity="0"/></linearGradient></defs><rect width="100%" height="100%" fill="url(#f)"/></svg>`);
+  const fundida = await sharp(foto).composite([{ input: borde }]).toBuffer();
+  return sharp({ create: { width: W, height: H, channels: 3, background: "#0A0B0C" } }).composite([{ input: fundida, left: W - w, top: 0 }]);
+}
+
 async function save(pipe, file, maxKB) {
   for (const q of [72, 64, 56, 48]) {
     const buf = await pipe.clone().webp({ quality: q, effort: 5 }).toBuffer();
@@ -71,5 +83,6 @@ for (const f of FOTOS.filter(f => !only.length || only.includes(f.key))) {
   const meta = await sharp(src).metadata();
   const m = await save(await grade(src, 800, 1000, f.m), path.join(OUT, `${f.key}-m.webp`), 180);
   const d = await save(await grade(src, 1600, 840, f.d), path.join(OUT, `${f.key}-d.webp`), 260);
-  console.log("✓", f.key, `${meta.width}×${meta.height}`, `m ${m} KB`, `d ${d} KB`);
+  const h = f.h ? await save(await portada(src, f.h), path.join(OUT, `${f.key}-h.webp`), 300) : null;
+  console.log("✓", f.key, `${meta.width}×${meta.height}`, `m ${m} KB`, `d ${d} KB`, h ? `h ${h} KB` : "");
 }

@@ -96,8 +96,8 @@ export default function Home({ nextRaces = [], upcomingCount = 0, season, today,
       <main id="contenido">
         <section className="hh" aria-labelledby="hh-title">
           <div className="hh-photo">
-            <Image src={hero.d} alt={hero.alt} fill priority fetchPriority="high" quality={60} sizes="(max-width: 720px) 1px, 100vw" className="hh-img hh-img--d" />
-            <Image src={hero.m} alt="" fill priority quality={60} sizes="(max-width: 720px) 100vw, 1px" className="hh-img hh-img--m" />
+            <Image src={hero.h} alt={hero.alt} fill priority fetchPriority="high" quality={60} sizes="(max-width: 1279px) 1px, 100vw" className="hh-img hh-img--d" />
+            <Image src={hero.m} alt="" fill priority quality={60} sizes="(max-width: 1279px) 100vw, 1px" className="hh-img hh-img--m" />
           </div>
           <div className="hh-body">
             <h1 id="hh-title" className="hh-title">Carreras híbridas en España {season}</h1>
