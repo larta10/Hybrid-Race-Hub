@@ -1,0 +1,29 @@
+name: Calendario vigilancia mensual
+
+# El día 1 de cada mes revisa las webs de Farinato, HYROX, Spartan/DEKA, HURBAX, Hyatlón, Survivor y Desafío de Guerreros
+# y manda un email a hola@hybridracehub.com si publican fechas que no están en la tabla races. Solo avisa: no inserta.
+on:
+  schedule:
+    - cron: "0 8 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  vigilar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+      - run: npm ci
+      - name: Buscar fechas nuevas
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+        run: node scripts/calendario/vigilar-fechas.mjs

@@ -38,7 +38,7 @@
       },
       "texto": [
         "16 ene · Heart Fit, Sevilla",
-        "23 ene · KGM Hybrid Race, Elda"
+        "17 ene · Hybrid Manchego, Toledo"
       ],
       "foto": {
         "plano": "zancadas-saco-competicion-medio"
@@ -50,7 +50,8 @@
         "sin_clip": true
       },
       "texto": [
-        "23 ene · HZ Series, Zamudio"
+        "23 ene · Liga Híbrida Andalucía, Sevilla",
+        "23 ene · KGM Elda · HZ Zamudio"
       ],
       "foto": {
         "plano": "zancadas-saco-competicion-cerrado"
@@ -68,10 +69,10 @@
   ],
   "narracion": {
     "escenas": [
-      "¿Quieres competir en enero? Apunta.",
+      "Enero: apunta.",
       "El dos, Avilés. El nueve, Móstoles.",
-      "El dieciséis, Sevilla. El veintitrés, Elda.",
-      "Y ese mismo día, Zamudio."
+      "El dieciséis, Sevilla. El diecisiete, Toledo.",
+      "Y el veintitrés, la Liga Híbrida Andalucía, Elda y Zamudio."
     ],
     "conclusion": "Enero también se compite.",
     "aplicacion": "Mira cuándo cierra cada inscripción.",
@@ -89,7 +90,7 @@
   },
   "musica": "auto",
   "portada_segundo": 0.8,
-  "caption": "Carreras híbridas en enero de 2027:\n\n2 ene · HURBAX Christmas Night, Avilés\n9 ene · ATHX by HYPRO, Móstoles\n16 ene · Heart Fit Challenge Hybrid Race, Sevilla\n23 ene · KGM Hybrid Race, Elda\n23 ene · HZ Series Hera CrossFit, Zamudio\n\nFechas sacadas de la web de cada organizador. Confírmalas allí antes de pagar.\n\n¿Te apuntas a alguna?\n\nEl calendario de enero, con precios e inscripción: hybridracehub.com/calendario/2027/enero (enlace en la bio).",
+  "caption": "Carreras híbridas en enero de 2027:\n\n2 ene · HURBAX Christmas Night, Avilés\n9 ene · ATHX by HYPRO, Móstoles\n16 ene · Heart Fit Challenge Hybrid Race, Sevilla\n17 ene · Road to Hybrid Manchego, Toledo\n23 ene · Liga Híbrida Andalucía, Sevilla\n23 ene · KGM Hybrid Race, Elda\n23 ene · HZ Series Hera CrossFit, Zamudio\n\nFechas sacadas de la web de cada organizador. Confírmalas allí antes de pagar.\n\n¿Te apuntas a alguna?\n\nEl calendario de enero, con precios e inscripción: hybridracehub.com/calendario/2027/enero (enlace en la bio).",
   "hashtags": [
     "#carrerashibridas",
     "#calendariohibrido",

@@ -1,7 +1,7 @@
 {
- "hash": "4594601171906975",
+ "hash": "cdf7b98a87784a5b",
  "voz": "edge-es-ES-AlvaroNeural",
- "duracion": 29.73,
+ "duracion": 29.322,
  "segmentos": [
   {
    "tipo": "gancho",
@@ -35,32 +35,32 @@
    "i": 3,
    "desde": 16.934,
    "voz_desde": 16.934,
-   "voz_hasta": 19.742,
-   "hasta": 19.992,
-   "transcripcion": "Y más pruebas en el calendario"
+   "voz_hasta": 19.334,
+   "hasta": 19.584,
+   "transcripcion": "Y veinte pruebas más"
   },
   {
    "tipo": "conclusion",
-   "desde": 19.992,
-   "voz_desde": 19.992,
-   "voz_hasta": 22.296,
-   "hasta": 22.546,
+   "desde": 19.584,
+   "voz_desde": 19.584,
+   "voz_hasta": 21.888,
+   "hasta": 22.138,
    "transcripcion": "Marzo viene fuerte"
   },
   {
    "tipo": "aplicacion",
-   "desde": 22.546,
-   "voz_desde": 22.546,
-   "voz_hasta": 25.594,
-   "hasta": 26.046,
+   "desde": 22.138,
+   "voz_desde": 22.138,
+   "voz_hasta": 25.186,
+   "hasta": 25.638,
    "transcripcion": "Elige la tuya y cuenta las semanas"
   },
   {
    "tipo": "cierre",
-   "desde": 26.046,
-   "voz_desde": 26.046,
-   "voz_hasta": 28.23,
-   "hasta": 29.73,
+   "desde": 25.638,
+   "voz_desde": 25.638,
+   "voz_hasta": 27.822,
+   "hasta": 29.322,
    "transcripcion": "Todo en la web"
   }
  ],
@@ -98,25 +98,25 @@
   {
    "seg": 3,
    "desde": 16.934,
-   "hasta": 19.742,
-   "texto": "Y más pruebas en el calendario."
+   "hasta": 19.334,
+   "texto": "Y veinte pruebas más."
   },
   {
    "seg": 4,
-   "desde": 19.992,
-   "hasta": 22.296,
+   "desde": 19.584,
+   "hasta": 21.888,
    "texto": "Marzo viene fuerte."
   },
   {
    "seg": 5,
-   "desde": 22.546,
-   "hasta": 25.594,
+   "desde": 22.138,
+   "hasta": 25.186,
    "texto": "Elige la tuya y cuenta las semanas."
   },
   {
    "seg": 6,
-   "desde": 26.046,
-   "hasta": 28.23,
+   "desde": 25.638,
+   "hasta": 27.822,
    "texto": "Todo, en la web."
   }
  ],
@@ -180,7 +180,7 @@
     "cortas": [],
     "largas": [],
     "desfase_ms": 0,
-    "emparejadas": 6,
+    "emparejadas": 4,
     "ok": true,
     "coincidencia": 1.0,
     "intento": "edge-wordboundary"
@@ -394,135 +394,121 @@
    "frase": 5
   },
   {
-   "w": "más",
+   "w": "veinte",
    "desde": 17.228,
-   "hasta": 17.434,
+   "hasta": 17.563,
    "seg": 3,
    "frase": 5
   },
   {
    "w": "pruebas",
-   "desde": 17.447,
-   "hasta": 17.872,
+   "desde": 17.576,
+   "hasta": 17.963,
    "seg": 3,
    "frase": 5
   },
   {
-   "w": "en",
-   "desde": 17.885,
-   "hasta": 17.975,
-   "seg": 3,
-   "frase": 5
-  },
-  {
-   "w": "el",
-   "desde": 17.988,
-   "hasta": 18.079,
-   "seg": 3,
-   "frase": 5
-  },
-  {
-   "w": "calendario.",
-   "desde": 18.091,
-   "hasta": 19.291,
+   "w": "más.",
+   "desde": 17.976,
+   "hasta": 19.175,
    "seg": 3,
    "frase": 5
   },
   {
    "w": "Marzo",
-   "desde": 20.093,
-   "hasta": 20.539,
+   "desde": 19.684,
+   "hasta": 20.131,
    "seg": 4,
    "frase": 6
   },
   {
    "w": "viene",
-   "desde": 20.552,
-   "hasta": 20.858,
+   "desde": 20.144,
+   "hasta": 20.45,
    "seg": 4,
    "frase": 6
   },
   {
    "w": "fuerte.",
-   "desde": 20.871,
-   "hasta": 22.071,
+   "desde": 20.463,
+   "hasta": 21.663,
    "seg": 4,
    "frase": 6
   },
   {
    "w": "Elige",
-   "desde": 22.647,
-   "hasta": 23.064,
+   "desde": 22.239,
+   "hasta": 22.656,
    "seg": 5,
    "frase": 7
   },
   {
    "w": "la",
-   "desde": 23.077,
-   "hasta": 23.181,
+   "desde": 22.669,
+   "hasta": 22.773,
    "seg": 5,
    "frase": 7
   },
   {
    "w": "tuya",
-   "desde": 23.194,
-   "hasta": 23.441,
+   "desde": 22.786,
+   "hasta": 23.033,
    "seg": 5,
    "frase": 7
   },
   {
    "w": "y",
-   "desde": 23.454,
-   "hasta": 23.519,
+   "desde": 23.046,
+   "hasta": 23.111,
    "seg": 5,
    "frase": 7
   },
   {
    "w": "cuenta",
-   "desde": 23.532,
-   "hasta": 23.832,
+   "desde": 23.124,
+   "hasta": 23.424,
    "seg": 5,
    "frase": 7
   },
   {
    "w": "las",
-   "desde": 23.845,
-   "hasta": 23.975,
+   "desde": 23.437,
+   "hasta": 23.567,
    "seg": 5,
    "frase": 7
   },
   {
    "w": "semanas.",
-   "desde": 23.988,
-   "hasta": 25.188,
+   "desde": 23.58,
+   "hasta": 24.78,
    "seg": 5,
    "frase": 7
   },
   {
    "w": "Todo,",
-   "desde": 26.146,
-   "hasta": 26.513,
+   "desde": 25.738,
+   "hasta": 26.105,
    "seg": 6,
    "frase": 8
   },
   {
    "w": "en",
-   "desde": 26.803,
-   "hasta": 26.917,
+   "desde": 26.395,
+   "hasta": 26.509,
    "seg": 6,
    "frase": 8
   },
   {
    "w": "la",
-   "desde": 26.929,
-   "hasta": 27.018,
+   "desde": 26.521,
+   "hasta": 26.61,
    "seg": 6,
    "frase": 8
   },
   {
    "w": "web.",
-   "desde": 27.03,
-   "hasta": 28.23,
+   "desde": 26.622,
+   "hasta": 27.822,
    "seg": 6,
    "frase": 8
   }

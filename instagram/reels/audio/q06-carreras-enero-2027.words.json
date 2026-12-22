@@ -1,66 +1,66 @@
 {
- "hash": "d4443338c0c96185",
+ "hash": "a6c021f0814e3ba7",
  "voz": "edge-es-ES-AlvaroNeural",
- "duracion": 29.57,
+ "duracion": 29.394,
  "segmentos": [
   {
    "tipo": "gancho",
    "i": 0,
    "desde": 0.0,
    "voz_desde": 0.0,
-   "voz_hasta": 4.568,
-   "hasta": 4.818,
-   "transcripcion": "Quieres competir en enero Apunta"
+   "voz_hasta": 2.376,
+   "hasta": 2.626,
+   "transcripcion": "Enero apunta"
   },
   {
    "tipo": "texto",
    "i": 1,
-   "desde": 4.818,
-   "voz_desde": 4.818,
-   "voz_hasta": 10.162,
-   "hasta": 10.412,
+   "desde": 2.626,
+   "voz_desde": 2.626,
+   "voz_hasta": 7.97,
+   "hasta": 8.22,
    "transcripcion": "El dos Avilés El nueve Móstoles"
   },
   {
    "tipo": "texto",
    "i": 2,
-   "desde": 10.412,
-   "voz_desde": 10.412,
-   "voz_hasta": 16.068,
-   "hasta": 16.318,
-   "transcripcion": "El dieciséis Sevilla El veintitrés Elda"
+   "desde": 8.22,
+   "voz_desde": 8.22,
+   "voz_hasta": 13.876,
+   "hasta": 14.126,
+   "transcripcion": "El dieciséis Sevilla El diecisiete Toledo"
   },
   {
    "tipo": "texto",
    "i": 3,
-   "desde": 16.318,
-   "voz_desde": 16.318,
-   "voz_hasta": 19.294,
-   "hasta": 19.544,
-   "transcripcion": "Y ese mismo día Zamudio"
+   "desde": 14.126,
+   "voz_desde": 14.126,
+   "voz_hasta": 19.118,
+   "hasta": 19.368,
+   "transcripcion": "Y el veintitrés la Liga Híbrida Andalucía Elda y Zamudio"
   },
   {
    "tipo": "conclusion",
-   "desde": 19.544,
-   "voz_desde": 19.544,
-   "voz_hasta": 22.136,
-   "hasta": 22.386,
+   "desde": 19.368,
+   "voz_desde": 19.368,
+   "voz_hasta": 21.96,
+   "hasta": 22.21,
    "transcripcion": "Enero también se compite"
   },
   {
    "tipo": "aplicacion",
-   "desde": 22.386,
-   "voz_desde": 22.386,
-   "voz_hasta": 25.53,
-   "hasta": 25.886,
+   "desde": 22.21,
+   "voz_desde": 22.21,
+   "voz_hasta": 25.354,
+   "hasta": 25.71,
    "transcripcion": "Mira cuándo cierra cada inscripción"
   },
   {
    "tipo": "cierre",
-   "desde": 25.886,
-   "voz_desde": 25.886,
-   "voz_hasta": 28.07,
-   "hasta": 29.57,
+   "desde": 25.71,
+   "voz_desde": 25.71,
+   "voz_hasta": 27.894,
+   "hasta": 29.394,
    "transcripcion": "Todo en la web"
   }
  ],
@@ -69,66 +69,60 @@
    "seg": 0,
    "desde": 0.0,
    "hasta": 2.376,
-   "texto": "¿Quieres competir en enero?"
-  },
-  {
-   "seg": 0,
-   "desde": 2.696,
-   "hasta": 4.568,
-   "texto": "Apunta."
+   "texto": "Enero: apunta."
   },
   {
    "seg": 1,
-   "desde": 4.818,
-   "hasta": 7.242,
+   "desde": 2.626,
+   "hasta": 5.05,
    "texto": "El dos, Avilés."
   },
   {
    "seg": 1,
-   "desde": 7.522,
-   "hasta": 10.162,
+   "desde": 5.33,
+   "hasta": 7.97,
    "texto": "El nueve, Móstoles."
   },
   {
    "seg": 2,
-   "desde": 10.412,
-   "hasta": 13.076,
+   "desde": 8.22,
+   "hasta": 10.884,
    "texto": "El dieciséis, Sevilla."
   },
   {
    "seg": 2,
-   "desde": 13.356,
-   "hasta": 16.068,
-   "texto": "El veintitrés, Elda."
+   "desde": 11.164,
+   "hasta": 13.876,
+   "texto": "El diecisiete, Toledo."
   },
   {
    "seg": 3,
-   "desde": 16.318,
-   "hasta": 19.294,
-   "texto": "Y ese mismo día, Zamudio."
+   "desde": 14.126,
+   "hasta": 19.118,
+   "texto": "Y el veintitrés, la Liga Híbrida Andalucía, Elda y Zamudio."
   },
   {
    "seg": 4,
-   "desde": 19.544,
-   "hasta": 22.136,
+   "desde": 19.368,
+   "hasta": 21.96,
    "texto": "Enero también se compite."
   },
   {
    "seg": 5,
-   "desde": 22.386,
-   "hasta": 25.53,
+   "desde": 22.21,
+   "hasta": 25.354,
    "texto": "Mira cuándo cierra cada inscripción."
   },
   {
    "seg": 6,
-   "desde": 25.886,
-   "hasta": 28.07,
+   "desde": 25.71,
+   "hasta": 27.894,
    "texto": "Todo, en la web."
   }
  ],
  "control": {
-  "frases_ok": 10,
-  "frases": 10,
+  "frases_ok": 9,
+  "frases": 9,
   "desfase_medio_ms": 0,
   "detalle": [
    {
@@ -136,7 +130,7 @@
     "cortas": [],
     "largas": [],
     "desfase_ms": 0,
-    "emparejadas": 4,
+    "emparejadas": 2,
     "ok": true,
     "coincidencia": 1.0,
     "intento": "edge-wordboundary"
@@ -146,7 +140,7 @@
     "cortas": [],
     "largas": [],
     "desfase_ms": 0,
-    "emparejadas": 1,
+    "emparejadas": 3,
     "ok": true,
     "coincidencia": 1.0,
     "intento": "edge-wordboundary"
@@ -186,7 +180,7 @@
     "cortas": [],
     "largas": [],
     "desfase_ms": 0,
-    "emparejadas": 3,
+    "emparejadas": 10,
     "ok": true,
     "coincidencia": 1.0,
     "intento": "edge-wordboundary"
@@ -196,7 +190,7 @@
     "cortas": [],
     "largas": [],
     "desfase_ms": 0,
-    "emparejadas": 5,
+    "emparejadas": 4,
     "ok": true,
     "coincidencia": 1.0,
     "intento": "edge-wordboundary"
@@ -206,23 +200,13 @@
     "cortas": [],
     "largas": [],
     "desfase_ms": 0,
-    "emparejadas": 4,
-    "ok": true,
-    "coincidencia": 1.0,
-    "intento": "edge-wordboundary"
-   },
-   {
-    "frase": 8,
-    "cortas": [],
-    "largas": [],
-    "desfase_ms": 0,
     "emparejadas": 5,
     "ok": true,
     "coincidencia": 1.0,
     "intento": "edge-wordboundary"
    },
    {
-    "frase": 9,
+    "frase": 8,
     "cortas": [],
     "largas": [],
     "desfase_ms": 0,
@@ -235,249 +219,263 @@
  },
  "palabras": [
   {
-   "w": "¿Quieres",
+   "w": "Enero:",
    "desde": 0.1,
-   "hasta": 0.463,
+   "hasta": 0.6,
    "seg": 0,
    "frase": 0
   },
   {
-   "w": "competir",
-   "desde": 0.475,
-   "hasta": 0.925,
+   "w": "apunta.",
+   "desde": 0.9,
+   "hasta": 2.1,
    "seg": 0,
    "frase": 0
   },
   {
-   "w": "en",
-   "desde": 0.938,
-   "hasta": 1.025,
-   "seg": 0,
-   "frase": 0
+   "w": "El",
+   "desde": 2.753,
+   "hasta": 2.947,
+   "seg": 1,
+   "frase": 1
   },
   {
-   "w": "enero?",
-   "desde": 1.038,
-   "hasta": 2.237,
-   "seg": 0,
-   "frase": 0
+   "w": "dos,",
+   "desde": 2.959,
+   "hasta": 3.282,
+   "seg": 1,
+   "frase": 1
   },
   {
-   "w": "Apunta.",
-   "desde": 2.796,
-   "hasta": 3.996,
-   "seg": 0,
+   "w": "Avilés.",
+   "desde": 3.565,
+   "hasta": 4.765,
+   "seg": 1,
    "frase": 1
   },
   {
    "w": "El",
-   "desde": 4.945,
-   "hasta": 5.139,
+   "desde": 5.43,
+   "hasta": 5.662,
    "seg": 1,
    "frase": 2
-  },
-  {
-   "w": "dos,",
-   "desde": 5.151,
-   "hasta": 5.474,
-   "seg": 1,
-   "frase": 2
-  },
-  {
-   "w": "Avilés.",
-   "desde": 5.757,
-   "hasta": 6.957,
-   "seg": 1,
-   "frase": 2
-  },
-  {
-   "w": "El",
-   "desde": 7.622,
-   "hasta": 7.854,
-   "seg": 1,
-   "frase": 3
   },
   {
    "w": "nueve,",
-   "desde": 7.867,
-   "hasta": 8.163,
+   "desde": 5.675,
+   "hasta": 5.971,
    "seg": 1,
-   "frase": 3
+   "frase": 2
   },
   {
    "w": "Móstoles.",
-   "desde": 8.524,
-   "hasta": 9.724,
+   "desde": 6.332,
+   "hasta": 7.532,
    "seg": 1,
+   "frase": 2
+  },
+  {
+   "w": "El",
+   "desde": 8.321,
+   "hasta": 8.54,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "dieciséis,",
+   "desde": 8.553,
+   "hasta": 9.158,
+   "seg": 2,
+   "frase": 3
+  },
+  {
+   "w": "Sevilla.",
+   "desde": 9.352,
+   "hasta": 10.552,
+   "seg": 2,
    "frase": 3
   },
   {
    "w": "El",
-   "desde": 10.513,
-   "hasta": 10.732,
+   "desde": 11.265,
+   "hasta": 11.484,
    "seg": 2,
    "frase": 4
   },
   {
-   "w": "dieciséis,",
-   "desde": 10.745,
-   "hasta": 11.35,
+   "w": "diecisiete,",
+   "desde": 11.497,
+   "hasta": 12.154,
    "seg": 2,
    "frase": 4
   },
   {
-   "w": "Sevilla.",
-   "desde": 11.544,
-   "hasta": 12.744,
+   "w": "Toledo.",
+   "desde": 12.425,
+   "hasta": 13.625,
    "seg": 2,
    "frase": 4
   },
   {
-   "w": "El",
-   "desde": 13.456,
-   "hasta": 13.701,
-   "seg": 2,
+   "w": "Y",
+   "desde": 14.226,
+   "hasta": 14.406,
+   "seg": 3,
+   "frase": 5
+  },
+  {
+   "w": "el",
+   "desde": 14.419,
+   "hasta": 14.522,
+   "seg": 3,
    "frase": 5
   },
   {
    "w": "veintitrés,",
-   "desde": 13.714,
-   "hasta": 14.371,
-   "seg": 2,
+   "desde": 14.535,
+   "hasta": 15.18,
+   "seg": 3,
    "frase": 5
-  },
-  {
-   "w": "Elda.",
-   "desde": 14.758,
-   "hasta": 15.958,
-   "seg": 2,
-   "frase": 5
-  },
-  {
-   "w": "Y",
-   "desde": 16.419,
-   "hasta": 16.612,
-   "seg": 3,
-   "frase": 6
-  },
-  {
-   "w": "ese",
-   "desde": 16.625,
-   "hasta": 16.831,
-   "seg": 3,
-   "frase": 6
-  },
-  {
-   "w": "mismo",
-   "desde": 16.844,
-   "hasta": 17.153,
-   "seg": 3,
-   "frase": 6
-  },
-  {
-   "w": "día,",
-   "desde": 17.166,
-   "hasta": 17.45,
-   "seg": 3,
-   "frase": 6
-  },
-  {
-   "w": "Zamudio.",
-   "desde": 17.707,
-   "hasta": 18.907,
-   "seg": 3,
-   "frase": 6
-  },
-  {
-   "w": "Enero",
-   "desde": 19.644,
-   "hasta": 20.065,
-   "seg": 4,
-   "frase": 7
-  },
-  {
-   "w": "también",
-   "desde": 20.078,
-   "hasta": 20.46,
-   "seg": 4,
-   "frase": 7
-  },
-  {
-   "w": "se",
-   "desde": 20.473,
-   "hasta": 20.575,
-   "seg": 4,
-   "frase": 7
-  },
-  {
-   "w": "compite.",
-   "desde": 20.588,
-   "hasta": 21.788,
-   "seg": 4,
-   "frase": 7
-  },
-  {
-   "w": "Mira",
-   "desde": 22.514,
-   "hasta": 22.853,
-   "seg": 5,
-   "frase": 8
-  },
-  {
-   "w": "cuándo",
-   "desde": 22.866,
-   "hasta": 23.178,
-   "seg": 5,
-   "frase": 8
-  },
-  {
-   "w": "cierra",
-   "desde": 23.191,
-   "hasta": 23.504,
-   "seg": 5,
-   "frase": 8
-  },
-  {
-   "w": "cada",
-   "desde": 23.517,
-   "hasta": 23.751,
-   "seg": 5,
-   "frase": 8
-  },
-  {
-   "w": "inscripción.",
-   "desde": 23.764,
-   "hasta": 24.964,
-   "seg": 5,
-   "frase": 8
-  },
-  {
-   "w": "Todo,",
-   "desde": 25.986,
-   "hasta": 26.353,
-   "seg": 6,
-   "frase": 9
-  },
-  {
-   "w": "en",
-   "desde": 26.643,
-   "hasta": 26.757,
-   "seg": 6,
-   "frase": 9
   },
   {
    "w": "la",
-   "desde": 26.769,
-   "hasta": 26.858,
+   "desde": 15.412,
+   "hasta": 15.553,
+   "seg": 3,
+   "frase": 5
+  },
+  {
+   "w": "Liga",
+   "desde": 15.566,
+   "hasta": 15.837,
+   "seg": 3,
+   "frase": 5
+  },
+  {
+   "w": "Híbrida",
+   "desde": 15.85,
+   "hasta": 16.185,
+   "seg": 3,
+   "frase": 5
+  },
+  {
+   "w": "Andalucía,",
+   "desde": 16.198,
+   "hasta": 16.855,
+   "seg": 3,
+   "frase": 5
+  },
+  {
+   "w": "Elda",
+   "desde": 17.203,
+   "hasta": 17.448,
+   "seg": 3,
+   "frase": 5
+  },
+  {
+   "w": "y",
+   "desde": 17.461,
+   "hasta": 17.521,
+   "seg": 3,
+   "frase": 5
+  },
+  {
+   "w": "Zamudio.",
+   "desde": 17.525,
+   "hasta": 18.725,
+   "seg": 3,
+   "frase": 5
+  },
+  {
+   "w": "Enero",
+   "desde": 19.468,
+   "hasta": 19.889,
+   "seg": 4,
+   "frase": 6
+  },
+  {
+   "w": "también",
+   "desde": 19.902,
+   "hasta": 20.284,
+   "seg": 4,
+   "frase": 6
+  },
+  {
+   "w": "se",
+   "desde": 20.297,
+   "hasta": 20.399,
+   "seg": 4,
+   "frase": 6
+  },
+  {
+   "w": "compite.",
+   "desde": 20.412,
+   "hasta": 21.612,
+   "seg": 4,
+   "frase": 6
+  },
+  {
+   "w": "Mira",
+   "desde": 22.338,
+   "hasta": 22.677,
+   "seg": 5,
+   "frase": 7
+  },
+  {
+   "w": "cuándo",
+   "desde": 22.69,
+   "hasta": 23.002,
+   "seg": 5,
+   "frase": 7
+  },
+  {
+   "w": "cierra",
+   "desde": 23.015,
+   "hasta": 23.328,
+   "seg": 5,
+   "frase": 7
+  },
+  {
+   "w": "cada",
+   "desde": 23.341,
+   "hasta": 23.575,
+   "seg": 5,
+   "frase": 7
+  },
+  {
+   "w": "inscripción.",
+   "desde": 23.588,
+   "hasta": 24.788,
+   "seg": 5,
+   "frase": 7
+  },
+  {
+   "w": "Todo,",
+   "desde": 25.81,
+   "hasta": 26.177,
    "seg": 6,
-   "frase": 9
+   "frase": 8
+  },
+  {
+   "w": "en",
+   "desde": 26.467,
+   "hasta": 26.581,
+   "seg": 6,
+   "frase": 8
+  },
+  {
+   "w": "la",
+   "desde": 26.593,
+   "hasta": 26.682,
+   "seg": 6,
+   "frase": 8
   },
   {
    "w": "web.",
-   "desde": 26.87,
-   "hasta": 28.07,
+   "desde": 26.694,
+   "hasta": 27.894,
    "seg": 6,
-   "frase": 9
+   "frase": 8
   }
  ]
 }
