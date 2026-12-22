@@ -1,0 +1,136 @@
+{
+ "checked": 132,
+ "bad": [
+  {
+   "id": 148,
+   "nombre": "HYROX Madrid",
+   "fecha": "2026-02-14",
+   "url": "https://hyrox.com/events/",
+   "status": 429,
+   "final": "https://hyrox.com/events/",
+   "otherHost": false
+  },
+  {
+   "id": 36,
+   "nombre": "Farinato Race León 2026",
+   "fecha": "2026-05-02",
+   "url": "https://inscripciones.tucrono.com/inscripcion/farinato-race-leon-2026/",
+   "status": 0,
+   "error": "ENOTFOUND"
+  },
+  {
+   "id": 1,
+   "nombre": "HYROX Barcelona",
+   "fecha": "2026-05-14",
+   "url": "https://hyrox.es/eventos/hyrox-barcelona-26-27/",
+   "status": 404,
+   "final": "https://hyrox.es/eventos/hyrox-barcelona-26-27/",
+   "otherHost": false
+  },
+  {
+   "id": 37,
+   "nombre": "Farinato Race Alcobendas 2026",
+   "fecha": "2026-05-16",
+   "url": "https://inscripciones.tucrono.com/inscripcion/farinato-race-alcobendas-2026/",
+   "status": 0,
+   "error": "ENOTFOUND"
+  },
+  {
+   "id": 39,
+   "nombre": "Farinato Race Gijón 2026",
+   "fecha": "2026-06-13",
+   "url": "https://inscripciones.tucrono.com/inscripcion/farinato-race-gijon-2026/",
+   "status": 0,
+   "error": "ENOTFOUND"
+  },
+  {
+   "id": 155,
+   "nombre": "DEKA FIT Vigo",
+   "fecha": "2026-06-27",
+   "url": "https://es.spartan.com/es/races/deka-vigo",
+   "status": 404,
+   "final": "https://es.spartan.com/es/races/deka-vigo",
+   "otherHost": false
+  },
+  {
+   "id": 25,
+   "nombre": "DEKA Barcelona 2026",
+   "fecha": "2026-09-26",
+   "url": "https://es.spartan.com/es/races/deka-barcelona",
+   "status": 404,
+   "final": "https://es.spartan.com/es/races/deka-barcelona",
+   "otherHost": false
+  },
+  {
+   "id": 152,
+   "nombre": "HYROX Valencia",
+   "fecha": "2026-10-16",
+   "url": "https://hyrox.es/eventos/hyrox-valencia-26-27/",
+   "status": 404,
+   "final": "https://hyrox.es/eventos/hyrox-valencia-26-27/",
+   "otherHost": false
+  },
+  {
+   "id": 131,
+   "nombre": "Spartan Race Barcelona Oct 2026",
+   "fecha": "2026-10-17",
+   "url": "https://es.spartan.com/es/races/barcelona",
+   "status": 404,
+   "final": "https://es.spartan.com/es/races/barcelona",
+   "otherHost": false
+  },
+  {
+   "id": 151,
+   "nombre": "HYROX Palma",
+   "fecha": "2026-10-21",
+   "url": "https://hyrox.es/eventos/hyrox-palma/",
+   "status": 404,
+   "final": "https://hyrox.es/eventos/hyrox-palma/",
+   "otherHost": false
+  },
+  {
+   "id": 132,
+   "nombre": "Desafío de Guerreros Málaga 2026",
+   "fecha": "2026-10-25",
+   "url": "https://www.desafiodeguerreros.com.es/carreras/p/desafio-malaga",
+   "status": 404,
+   "final": "https://www.desafiodeguerreros.com.es/carreras/p/desafio-malaga",
+   "otherHost": false
+  },
+  {
+   "id": 153,
+   "nombre": "HYROX Barcelona (temporada 26/27)",
+   "fecha": "2026-11-11",
+   "url": "https://hyrox.es/eventos/hyrox-barcelona-26-27/",
+   "status": 404,
+   "final": "https://hyrox.es/eventos/hyrox-barcelona-26-27/",
+   "otherHost": false
+  },
+  {
+   "id": 232,
+   "nombre": "Battle Cancer Barcelona 2026",
+   "fecha": "2026-12-12",
+   "url": "https://www.battlecancer.com/barcelona",
+   "status": 200,
+   "final": "https://battlewithus.com/en-es/events/barcelona",
+   "otherHost": true
+  },
+  {
+   "id": 214,
+   "nombre": "Animal Conquest 2026",
+   "fecha": "2026-12-19",
+   "url": "https://fuencalientedelapalma.es/2026/10/26/la-prueba-deportiva-animal-conquets-regresa-a-fuencaliente-el-proximo-19-de-diciembre/",
+   "status": 0,
+   "error": "AbortError"
+  },
+  {
+   "id": 197,
+   "nombre": "DEKA Barcelona Otoño 2027",
+   "fecha": "2027-09-25",
+   "url": "https://es.spartan.com/es/races/deka-barcelona-otono-2027",
+   "status": 404,
+   "final": "https://es.spartan.com/es/races/deka-barcelona-otono-2027",
+   "otherHost": false
+  }
+ ]
+}

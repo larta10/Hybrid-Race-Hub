@@ -7,6 +7,7 @@ import Related from "../../components/Related";
 import { SITE_URL, pageTitle, fitDesc, breadcrumbLd, ROBOTS_INDEX, ROBOTS_NOINDEX } from "../../lib/site";
 import { fetchAllRaces, todayISO, raceEndDate, raceEventSchema, raceOrganizer, modalityLabel } from "../../lib/races-server";
 import { raceStatus, racePrice, raceDisplayName } from "../../lib/race-ui";
+import { raceSlug } from "../../lib/race-slug";
 import { fechaLarga, rangoFechas } from "../../lib/dates";
 import { modalityOf, hubModalities } from "../../lib/modalities";
 import { HYBRID_CITIES, raceMatchesCity } from "../../lib/hybrid-cities";
@@ -75,6 +76,10 @@ export async function getStaticProps({ params }) {
     .sort((a, b) => sameCity(b) - sameCity(a)).slice(0, 4);
   const topCity = centerCities[0] ? CENTER_CITY_BY_SLUG[centerCities[0].slug] : null;
   const centers = topCity ? topCity.centers.slice(0, 5).map(c => ({ nombre: c.nombre, tipo: c.tipo || null })) : [];
+  // Dos ediciones de la misma prueba en el mismo año (p. ej. HYROX Barcelona de mayo y de noviembre): la que lleva
+  // el id en el slug suma el mes al H1 y al title para que no se dupliquen.
+  const twin = race.slug !== raceSlug(race) && all.some(o => o !== race && o.slug === raceSlug(race));
+  const edition = twin ? ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"][Number(race.fecha_iso.slice(5, 7)) - 1] : null;
   const updated = String(race.updated_at || race.created_at || "").slice(0, 10) || null;
   // Edición celebrada: 3-4 pruebas futuras parecidas (misma modalidad y, si faltan, misma comunidad)
   const similar = past ? [...sameMod, ...upcoming.filter(r => race.comunidad && r.comunidad === race.comunidad && !sameMod.includes(r))].slice(0, 4) : [];
@@ -82,6 +87,7 @@ export async function getStaticProps({ params }) {
     props: {
       race: { ...lite(race), url: race.url || null, formato: race.formato || null, distancia: race.distancia || null, notas: race.notas || null, fecha_fin_iso: end },
       past,
+      edition,
       teamRace: isTeamRace(race),
       noindex: addDays(end, NOINDEX_AFTER_DAYS) < today,
       schema: raceEventSchema(race, SITE_URL, { allowPast: true }),
@@ -149,10 +155,10 @@ function shortDates(a, b) {
   return a.slice(0, 7) === b.slice(0, 7) ? `${d(a)}-${d(b)} ${m(a)}` : `${d(a)} ${m(a)}-${d(b)} ${m(b)}`;
 }
 
-export default function Ficha({ race, past, teamRace, noindex, schema, organizer, mod, regions, sameMod, sameRegion, sameCcaa = [], ccaaPage = null, nextEdition, centerCities, centers, updated, related, weeksLeft, similar = [], isHyrox = false }) {
+export default function Ficha({ race, past, edition = null, teamRace, noindex, schema, organizer, mod, regions, sameMod, sameRegion, sameCcaa = [], ccaaPage = null, nextEdition, centerCities, centers, updated, related, weeksLeft, similar = [], isHyrox = false }) {
   const path = `/carreras/${race.slug}`;
   const url = `${SITE_URL}${path}`;
-  const h1 = raceDisplayName(race);
+  const h1 = raceDisplayName(race) + (edition ? ` (${edition})` : "");
   const status = raceStatus(race);
   const price = racePrice(race);
   const when = rangoFechas(race.fecha_iso, race.fecha_fin_iso);

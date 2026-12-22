@@ -22,5 +22,9 @@ const res = {
   linkedNotInSm: idx.filter(r => !r.inSitemap && r.inCount > 0).map(r => r.path),
   smNotIndexable: rows.filter(r => r.inSitemap && !r.indexable).map(r => r.path),
   robots: [...new Set(rows.map(r => r.robots))],
+  canonMismatch: rows.filter(r => r.status === 200 && !(r.redirects || []).length && r.canonical && (decodeURI(new URL(r.canonical).pathname).replace(/\/+$/, "") || "/") !== r.path).map(r => `${r.path} -> ${r.canonical}`),
+  noTitle: idx.filter(r => !r.title).map(r => r.path), noDesc: idx.filter(r => !r.desc).map(r => r.path),
+  imgNoAlt: rows.filter(r => r.imgNoAlt?.length).map(r => `${r.path}: ${r.imgNoAlt.slice(0, 3).join(" | ")}`),
+  thin250: idx.filter(r => r.words < 250).length,
 };
 console.log(JSON.stringify(res, null, 1));

@@ -80,6 +80,7 @@ async function worker() {
       canonical: pick(h, /<link rel="canonical" href="([^"]*)"/i), robots,
       title, titleLen: title?.length || 0, desc, descLen: desc?.length || 0,
       h1s, words: words(h), out: [...out],
+      imgNoAlt: [...h.matchAll(/<img\b[^>]*>/gi)].map(m => m[0]).filter(t => !/\balt="[^"]+"/i.test(t) && !/aria-hidden="true"|role="presentation"/i.test(t)).map(t => (t.match(/src="([^"]*)"/) || [])[1] || t.slice(0, 80)),
       ld: [...h.matchAll(/<script type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)].map(m => m[1]),
     });
     for (const p of out) {

@@ -177,6 +177,12 @@ export default function Calendario({ races = [], season, today, recent = [], mon
         <meta name="twitter:description" content={`Todas las carreras HYROX, OCR, Spartan y DEKA en España ${season}.`} />
         <meta name="twitter:image" content={`${SITE_URL}/og-image.png`} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd([{ name: "Inicio", href: "/" }, { name: "Calendario" }], `${SITE_URL}/calendario`)) }} />
+        {/* ItemList de las próximas carreras (enlaces a sus fichas, que llevan el SportsEvent completo) */}
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+          "@context": "https://schema.org", "@type": "ItemList", "name": `Próximas carreras híbridas en España ${season}`,
+          "numberOfItems": races.length,
+          "itemListElement": races.slice(0, 30).map((r, i) => ({ "@type": "ListItem", "position": i + 1, "url": `${SITE_URL}/carreras/${r.slug}`, "name": r.nombre })),
+        }) }} />
       </Head>
 
       <SiteHeader activePath="/calendario" />
