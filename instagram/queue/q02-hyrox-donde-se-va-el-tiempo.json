@@ -1,7 +1,7 @@
 {
   "id": "q02-hyrox-donde-se-va-el-tiempo",
   "version": 2,
-  "fecha": "2026-12-23",
+  "fecha": "2026-12-22",
   "hora": "19:00",
   "tipo": "ciencia",
   "pilar": "entrenamiento",
@@ -103,5 +103,11 @@
   "referencias": [
     "Brandt T, Ebel C, Lebahn C, Schmidt A. (2025). Acute physiological responses and performance determinants in Hyrox. Frontiers in Physiology, 16:1519240. doi:10.3389/fphys.2025.1519240"
   ],
-  "qa_ok": false
+  "qa_ok": false,
+  "publicado": {
+    "fecha": "2026-12-22",
+    "ig_media_id": "18126207155283147",
+    "permalink": "https://www.instagram.com/reel/DhQxTLrxhXx/",
+    "modo": "manual"
+  }
 }

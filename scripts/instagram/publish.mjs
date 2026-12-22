@@ -3,6 +3,8 @@
 //  2. Si no hay cola o falla: el Reel del tema si está listo y, si no, el carrusel (instagram/posts) o el del calendario.
 // Cualquier fallo, la cola vacía o un día sin publicar manda un email a hola@hybridracehub.com (lib/alertas.mjs).
 // GitHub Actions lo ejecuta cada día; en local: DRY_RUN=true node scripts/instagram/publish.mjs
+// Modo manual: node scripts/instagram/publish.mjs --id=<id de la cola>  → publica ese Reel ya (nota ≥ 8), lo registra
+// con la fecha de hoy y se niega si ese id ya está publicado. No mira la hora ni la regla de uno al día.
 import { readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { createClient } from "@supabase/supabase-js";
@@ -16,11 +18,13 @@ import { enviarAlerta } from "./lib/alertas.mjs";
 import { reelDeHoy, loadQueue, diasDeCola } from "./lib/cola.mjs";
 import { publicable, notaReel, NOTA_MINIMA } from "./qa-visual.mjs";
 import { tokenVigente } from "./token.mjs";
+import { planPublicacion } from "./lib/horario.mjs";
 
 const VIDEO_DAYS_KEPT = 7;
 const REEL_TIMEOUT_MIN = 15;
 
 const DRY_RUN = String(process.env.DRY_RUN || "").toLowerCase() === "true";
+const ID_MANUAL = process.argv.find((a) => a.startsWith("--id="))?.slice(5) || null;
 const SUPABASE_URL = process.env.SUPABASE_URL || "https://ssyljhtganuaanczxeep.supabase.co";
 const RESERVE_MIN = 10;
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -32,14 +36,37 @@ const addDays = (iso, n) => {
   d.setUTCDate(d.getUTCDate() + n);
   return d.toISOString().slice(0, 10);
 };
-const madridHour = (d = new Date()) => Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Madrid", hour: "2-digit", hour12: false }).format(d));
 const weekday = (iso) => new Date(`${iso}T12:00:00Z`).getUTCDay(); // 0 = domingo
 
 // IG_DATE simula otro día, solo en pruebas (DRY_RUN): en real siempre manda la fecha de hoy.
-// El cron de GitHub llega a ir con 3-6 h de retraso: una ejecución programada que cae entre las 0:00 y las 5:59 de
-// Madrid es la del hueco de las 19:00 del día anterior (si ese día ya se publicó, no hace nada).
-const TARDE = !DRY_RUN && process.env.GITHUB_EVENT_NAME === "schedule" && madridHour() < 6;
-const TODAY = (DRY_RUN && process.env.IG_DATE) || (TARDE ? addDays(madridISO(), -1) : madridISO());
+// Ejecuciones programadas (lib/horario.mjs): el cron de GitHub llega 3-6 h tarde, así que el workflow arranca varias
+// veces al día; cada ejecución renderiza y ESPERA hasta las 19:00 de Madrid si la espera le cabe (timeout del trabajo
+// menos un margen), publica ya si son más de las 19:00 y, de 0:00 a 5:59, publica el hueco del día anterior.
+const PROGRAMADA = !DRY_RUN && !ID_MANUAL && process.env.GITHUB_EVENT_NAME === "schedule";
+const INICIO_JOB = process.env.HRH_INICIO_JOB ? new Date(Number(process.env.HRH_INICIO_JOB) * 1000) : new Date();
+const PLAN = PROGRAMADA ? planPublicacion(new Date(), { inicioJob: INICIO_JOB, timeoutMin: Number(process.env.HRH_TIMEOUT_MIN || 355) }) : null;
+const TODAY = (DRY_RUN && process.env.IG_DATE) || PLAN?.dia || madridISO();
+let YA_PUBLICADO_POR_OTRA = false;
+
+/**
+ * Justo antes de llamar a la API para publicar: espera hasta las 19:00 si toca y vuelve a mirar que nadie haya
+ * publicado ya el día mientras tanto. Devuelve false si ya hay publicación (no se publica otra).
+ */
+async function antesDePublicar() {
+  if (PLAN?.modo === "esperar") {
+    const ms = PLAN.objetivo.getTime() - Date.now();
+    if (ms > 0) {
+      console.log(`Listo para publicar. Espera de ${Math.ceil(ms / 60000)} min hasta las 19:00 de Madrid…`);
+      await sleep(ms);
+    }
+  }
+  const ya = (await publishedIds()).some((r) => r.fecha === TODAY && !/^x\d/.test(r.post_id));
+  if (ya) {
+    console.log(`Mientras esperaba, otra ejecución ya publicó el ${TODAY}. No se publica otra.`);
+    YA_PUBLICADO_POR_OTRA = true;
+  }
+  return !ya;
+}
 const DOW = weekday(TODAY);
 const FIRST_SATURDAY = DOW === 6 && Number(TODAY.slice(8, 10)) <= 7;
 const PILAR_DEL_DIA = FIRST_SATURDAY ? "producto" : ["comunidad", "calendario", "estaciones", "entrenamiento", "errores", "ocr", "nutricion"][DOW];
@@ -198,6 +225,7 @@ async function tryReel(topicId, reel, listo, { alertar = false } = {}) {
       await logRun(topicId, "dry_run", { tipo: "reel" });
       return true;
     }
+    if (!ID_MANUAL && !(await antesDePublicar())) return true;
     const mediaId = await publishReel(reel, videoUrl, coverUrl);
     console.log(`Reel publicado: ${mediaId}`);
     await logRun(topicId, "published", { ig_media_id: mediaId, tipo: "reel" });
@@ -287,15 +315,42 @@ async function checkReserve(posts, done) {
 }
 
 // ---------- Main ----------
+/** Modo manual (--id): publica un Reel concreto de la cola */
+async function publicarManual(id) {
+  const reel = loadQueue().find((r) => r.id === id);
+  if (!reel) throw new Error(`no hay ningún Reel ${id} en instagram/queue`);
+  const published = await publishedIds();
+  if (published.some((r) => r.post_id === id)) {
+    console.log(`${id} ya está publicado: no se repite.`);
+    process.exitCode = 1;
+    return;
+  }
+  if (!publicable(reel)) {
+    const n = notaReel(reel);
+    console.log(`${id} tiene nota ${n.nota} (${n.fuente}), por debajo de ${NOTA_MINIMA}: no se publica.`);
+    process.exitCode = 1;
+    return;
+  }
+  console.log(`Publicación manual: ${id} (nota ${notaReel(reel).nota}), registrada con fecha ${TODAY}`);
+  if (!(await tryReel(id, reel, true))) process.exitCode = 1;
+}
+
 async function main() {
+  if (ID_MANUAL) {
+    try {
+      const t = await tokenVigente();
+      if (t) process.env.IG_ACCESS_TOKEN = t;
+    } catch (e) {
+      console.warn(`No se pudo leer app_secrets (${e.message}); se usa IG_ACCESS_TOKEN`);
+    }
+    return publicarManual(ID_MANUAL);
+  }
   console.log(`Fecha (Madrid): ${TODAY} · pilar del día: ${PILAR_DEL_DIA}${DRY_RUN ? " · DRY_RUN" : ""}`);
   if (!DRY_RUN) console.log(`Token ${mask(process.env.IG_ACCESS_TOKEN)} · cuenta ${process.env.IG_USER_ID || "(sin IG_USER_ID)"}`);
 
-  // Dos cron (17:00 y 18:00 UTC) cubren las 19:00 de Madrid en invierno y en verano: el que llega antes de hora no hace nada
-  if (TARDE) console.log(`Ejecución con retraso (${madridHour()}:xx en Madrid): se publica el hueco del ${TODAY}.`);
-  else if (!DRY_RUN && process.env.GITHUB_EVENT_NAME === "schedule" && madridHour() < 19) {
-    console.log(`Son las ${madridHour()}:xx en Madrid: se publica a partir de las 19:00. Nada que hacer en esta ejecución.`);
-    return;
+  if (PLAN) {
+    console.log(`Horario: ${PLAN.motivo} (día ${PLAN.dia}).`);
+    if (PLAN.modo === "salir") return;
   }
   // El token vigente está en Supabase (app_secrets, lo renueva instagram-token.yml); si no, el secreto de GitHub
   try {
@@ -342,6 +397,7 @@ async function main() {
   if (!post) post = pickStatic(posts, done, PILAR_DEL_DIA === "calendario" ? null : PILAR_DEL_DIA);
   if (!post) {
     console.log("No quedan posts sin publicar.");
+    process.exitCode = 1; // un día sin publicar no es un éxito: el workflow sale en rojo
     await enviarAlerta(`hoy (${TODAY}) no se ha publicado nada`, "No hay Reel en la cola para hoy ni carruseles pendientes. Genera más contenido (scripts/instagram/build-queue.mjs) para que la cuenta no se pare.", { dryRun: DRY_RUN });
     await checkReserve(posts, done);
     return;
@@ -381,6 +437,7 @@ async function main() {
       console.log("DRY_RUN: imágenes subidas y comprobadas. No se crean contenedores ni se publica.");
       await logRun(post.id, "dry_run");
     } else {
+      if (!(await antesDePublicar())) return;
       const mediaId = await publishToInstagram(post, urls);
       console.log(`Publicado: ${mediaId}`);
       await logRun(post.id, "published", { ig_media_id: mediaId });

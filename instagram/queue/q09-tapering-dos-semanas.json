@@ -1,0 +1,115 @@
+{
+  "id": "q09-tapering-dos-semanas",
+  "version": 2,
+  "fecha": "2026-12-29",
+  "hora": "19:00",
+  "tipo": "ciencia",
+  "pilar": "entrenamiento",
+  "duracion_objetivo": 25,
+  "gancho": "Las dos semanas que *más* cuentan",
+  "escenas": [
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [],
+      "foto": {
+        "plano": "salida-carrera-pabellon-cerrado"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [],
+      "grafica": {
+        "tipo": "barras",
+        "titulo": "La receta que mejor funcionó",
+        "subtitulo": "Tamaño del efecto en 27 estudios: más alto, más mejora",
+        "etiqueta": "estudio",
+        "fuente": "Bosquet et al., 2007, Med Sci Sports Exerc",
+        "max": 0.8,
+        "barras": [
+          {
+            "etiqueta": "Bajar el volumen un 41-60 %",
+            "valor": 0.72,
+            "destacar": true
+          },
+          {
+            "etiqueta": "Unas 2 semanas",
+            "valor": 0.59
+          },
+          {
+            "etiqueta": "Mantener la frecuencia",
+            "valor": 0.35
+          },
+          {
+            "etiqueta": "Mantener la intensidad",
+            "valor": 0.33
+          }
+        ]
+      },
+      "foto": {
+        "plano": "sendero-competicion-medio"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "Menos volumen,",
+        "misma intensidad"
+      ],
+      "foto": {
+        "plano": "sendero-competicion-cerrado"
+      }
+    }
+  ],
+  "conclusion": [
+    "Llega *fresco*,",
+    "no a medias"
+  ],
+  "aplicacion": [
+    "Dos semanas de descarga",
+    "Baja el volumen a la mitad",
+    "Mantén algo de intensidad"
+  ],
+  "narracion": {
+    "escenas": [
+      "Las dos últimas semanas antes de tu carrera cuentan mucho.",
+      "En un metaanálisis de veintisiete estudios, lo que mejor funcionó fue bajar el volumen casi a la mitad durante unas dos semanas.",
+      "Sin quitar intensidad ni días de entrenamiento."
+    ],
+    "conclusion": "Llega fresco.",
+    "aplicacion": "Dos semanas, mitad de volumen, algo de intensidad.",
+    "cierre": "Guárdalo."
+  },
+  "foto_final": {
+    "plano": "salida-carrera-pabellon-cerrado"
+  },
+  "tarjeta_final": {
+    "titulo": "Guárdalo",
+    "lineas": [
+      "hybridracehub.com/plan-entrenamiento-hyrox",
+      "(enlace en la bio)"
+    ]
+  },
+  "musica": "auto",
+  "portada_segundo": 0.8,
+  "caption": "El tapering es la bajada de carga antes de competir. Un metaanálisis de 2007 con 27 estudios en deportistas de competición encontró que lo que más mejoró el rendimiento fue una descarga de unas 2 semanas, reduciendo el volumen de forma progresiva un 41-60 %, sin bajar la intensidad ni la frecuencia de entrenamiento.\n\nLimitaciones: son sobre todo nadadores, corredores y ciclistas. En HYROX nadie lo ha medido todavía.\n\n¿Cuánto bajas antes de competir?\n\nEl plan gratis incluye la descarga final, calculada desde tu fecha: hybridracehub.com/plan-entrenamiento-hyrox (enlace en la bio).\n\nFuente:\nBosquet L, Montpetit J, Arvisais D, Mujika I. (2007). Effects of tapering on performance: a meta-analysis. Med Sci Sports Exerc, 39(8):1358-1365. PMID 17762369",
+  "hashtags": [
+    "#tapering",
+    "#hyrox",
+    "#entrenamientohibrido",
+    "#running"
+  ],
+  "url_destino": "/plan-entrenamiento-hyrox",
+  "referencias": [
+    "Bosquet L, Montpetit J, Arvisais D, Mujika I. (2007). Effects of tapering on performance: a meta-analysis. Med Sci Sports Exerc, 39(8):1358-1365. PMID 17762369"
+  ],
+  "qa_ok": false
+}

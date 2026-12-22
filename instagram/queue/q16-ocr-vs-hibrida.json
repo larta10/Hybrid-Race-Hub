@@ -1,0 +1,100 @@
+{
+  "id": "q16-ocr-vs-hibrida",
+  "version": 2,
+  "fecha": "2027-01-05",
+  "hora": "19:00",
+  "tipo": "tecnica",
+  "pilar": "ocr",
+  "duracion_objetivo": 25,
+  "gancho": "OCR o híbrida: ¿*cuál* es la tuya?",
+  "escenas": [
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [],
+      "foto": {
+        "plano": "ocr-barro-arrastre-medio"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "OCR: monte, barro y obstáculos"
+      ],
+      "foto": {
+        "plano": "ocr-barro-arrastre-cerrado"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "Híbrida: pabellón y estaciones"
+      ],
+      "foto": {
+        "plano": "sendero-competicion-cerrado"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "Misma base: correr y fuerza"
+      ],
+      "foto": {
+        "plano": "remo-campeonato-medio"
+      }
+    }
+  ],
+  "conclusion": [
+    "Misma base,",
+    "distinto *terreno*"
+  ],
+  "aplicacion": [
+    "Corre tres días por semana",
+    "Agarre para la OCR",
+    "Estaciones para la híbrida"
+  ],
+  "narracion": {
+    "escenas": [
+      "¿Carrera de obstáculos o carrera híbrida?",
+      "Una OCR es al aire libre: monte, barro y obstáculos.",
+      "Una híbrida como HYROX es en pabellón, con estaciones fijas.",
+      "Las dos piden lo mismo: correr bien y tener fuerza."
+    ],
+    "conclusion": "Elige tu terreno.",
+    "aplicacion": "Corre tres días y entrena el agarre.",
+    "cierre": "Guárdalo."
+  },
+  "foto_final": {
+    "plano": "salida-carrera-pabellon-abierto"
+  },
+  "tarjeta_final": {
+    "titulo": "Guárdalo",
+    "lineas": [
+      "hybridracehub.com/blog/diferencia-ocr-carreras-hibridas-crosstraining",
+      "(enlace en la bio)"
+    ]
+  },
+  "musica": "auto",
+  "portada_segundo": 0.8,
+  "caption": "OCR o carrera híbrida. Una OCR (Spartan, Survivor, Desafío de Guerreros…) es al aire libre: monte, barro y obstáculos como muros, cuerdas o arrastres. Una híbrida como HYROX se corre en pabellón, con tramos de carrera y estaciones fijas, iguales en todas las sedes.\n\nLas dos piden lo mismo de base: correr bien y tener fuerza. La OCR añade agarre y técnica de obstáculos; la híbrida, ritmo constante y transiciones.\n\n¿Barro o pabellón?\n\nDiferencias entre OCR, carreras híbridas y crosstraining: hybridracehub.com/blog/diferencia-ocr-carreras-hibridas-crosstraining (enlace en la bio).",
+  "hashtags": [
+    "#ocr",
+    "#carrerasdeobstaculos",
+    "#hyrox",
+    "#carrerashibridas"
+  ],
+  "url_destino": "/blog/diferencia-ocr-carreras-hibridas-crosstraining",
+  "referencias": [],
+  "qa_ok": false
+}

@@ -1,0 +1,519 @@
+{
+ "hash": "3188b4c93d0dba82",
+ "voz": "edge-es-ES-AlvaroNeural",
+ "duracion": 27.346,
+ "segmentos": [
+  {
+   "tipo": "gancho",
+   "i": 0,
+   "desde": 0.0,
+   "voz_desde": 0.0,
+   "voz_hasta": 3.072,
+   "hasta": 3.322,
+   "transcripcion": "Carrera de obstáculos o carrera híbrida"
+  },
+  {
+   "tipo": "texto",
+   "i": 1,
+   "desde": 3.322,
+   "voz_desde": 3.322,
+   "voz_hasta": 8.458,
+   "hasta": 8.708,
+   "transcripcion": "Una o ce erre es al aire libre monte barro y obstáculos"
+  },
+  {
+   "tipo": "texto",
+   "i": 2,
+   "desde": 8.708,
+   "voz_desde": 8.708,
+   "voz_hasta": 13.58,
+   "hasta": 13.83,
+   "transcripcion": "Una híbrida como Jáirocs es en pabellón con estaciones fijas"
+  },
+  {
+   "tipo": "texto",
+   "i": 3,
+   "desde": 13.83,
+   "voz_desde": 13.83,
+   "voz_hasta": 17.838,
+   "hasta": 18.088,
+   "transcripcion": "Las dos piden lo mismo correr bien y tener fuerza"
+  },
+  {
+   "tipo": "conclusion",
+   "desde": 18.088,
+   "voz_desde": 18.088,
+   "voz_hasta": 20.224,
+   "hasta": 20.474,
+   "transcripcion": "Elige tu terreno"
+  },
+  {
+   "tipo": "aplicacion",
+   "desde": 20.474,
+   "voz_desde": 20.474,
+   "voz_hasta": 23.714,
+   "hasta": 23.974,
+   "transcripcion": "Corre tres días y entrena el agarre"
+  },
+  {
+   "tipo": "cierre",
+   "desde": 23.974,
+   "voz_desde": 23.974,
+   "voz_hasta": 25.846,
+   "hasta": 27.346,
+   "transcripcion": "Guárdalo"
+  }
+ ],
+ "frases": [
+  {
+   "seg": 0,
+   "desde": 0.0,
+   "hasta": 3.072,
+   "texto": "¿Carrera de obstáculos o carrera híbrida?"
+  },
+  {
+   "seg": 1,
+   "desde": 3.322,
+   "hasta": 8.458,
+   "texto": "Una OCR es al aire libre: monte, barro y obstáculos."
+  },
+  {
+   "seg": 2,
+   "desde": 8.708,
+   "hasta": 13.58,
+   "texto": "Una híbrida como HYROX es en pabellón, con estaciones fijas."
+  },
+  {
+   "seg": 3,
+   "desde": 13.83,
+   "hasta": 17.838,
+   "texto": "Las dos piden lo mismo: correr bien y tener fuerza."
+  },
+  {
+   "seg": 4,
+   "desde": 18.088,
+   "hasta": 20.224,
+   "texto": "Elige tu terreno."
+  },
+  {
+   "seg": 5,
+   "desde": 20.474,
+   "hasta": 23.714,
+   "texto": "Corre tres días y entrena el agarre."
+  },
+  {
+   "seg": 6,
+   "desde": 23.974,
+   "hasta": 25.846,
+   "texto": "Guárdalo."
+  }
+ ],
+ "control": {
+  "frases_ok": 7,
+  "frases": 7,
+  "desfase_medio_ms": 0,
+  "detalle": [
+   {
+    "frase": 0,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 6,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 1,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 9,
+    "ok": true,
+    "coincidencia": 0.7,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 2,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 9,
+    "ok": true,
+    "coincidencia": 0.9,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 3,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 1,
+    "emparejadas": 10,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 4,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 3,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 5,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 7,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   },
+   {
+    "frase": 6,
+    "cortas": [],
+    "largas": [],
+    "desfase_ms": 0,
+    "emparejadas": 1,
+    "ok": true,
+    "coincidencia": 1.0,
+    "intento": "edge-wordboundary"
+   }
+  ]
+ },
+ "palabras": [
+  {
+   "w": "¿Carrera",
+   "desde": 0.1,
+   "hasta": 0.537,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "de",
+   "desde": 0.55,
+   "hasta": 0.65,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "obstáculos",
+   "desde": 0.662,
+   "hasta": 1.225,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "o",
+   "desde": 1.238,
+   "hasta": 1.298,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "carrera",
+   "desde": 1.3,
+   "hasta": 1.688,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "híbrida?",
+   "desde": 1.7,
+   "hasta": 2.9,
+   "seg": 0,
+   "frase": 0
+  },
+  {
+   "w": "Una",
+   "desde": 3.422,
+   "hasta": 3.757,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "OCR",
+   "desde": 3.77,
+   "hasta": 4.543,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "es",
+   "desde": 4.556,
+   "hasta": 4.711,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "al",
+   "desde": 4.724,
+   "hasta": 4.814,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "aire",
+   "desde": 4.827,
+   "hasta": 5.033,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "libre:",
+   "desde": 5.046,
+   "hasta": 5.394,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "monte,",
+   "desde": 5.677,
+   "hasta": 6.077,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "barro",
+   "desde": 6.36,
+   "hasta": 6.644,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "y",
+   "desde": 6.657,
+   "hasta": 6.721,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "obstáculos.",
+   "desde": 6.734,
+   "hasta": 7.934,
+   "seg": 1,
+   "frase": 1
+  },
+  {
+   "w": "Una",
+   "desde": 8.809,
+   "hasta": 9.118,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "híbrida",
+   "desde": 9.131,
+   "hasta": 9.453,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "como",
+   "desde": 9.466,
+   "hasta": 9.698,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "HYROX",
+   "desde": 9.711,
+   "hasta": 10.265,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "es",
+   "desde": 10.278,
+   "hasta": 10.407,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "en",
+   "desde": 10.42,
+   "hasta": 10.523,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "pabellón,",
+   "desde": 10.536,
+   "hasta": 11.064,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "con",
+   "desde": 11.296,
+   "hasta": 11.45,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "estaciones",
+   "desde": 11.463,
+   "hasta": 12.043,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "fijas.",
+   "desde": 12.056,
+   "hasta": 13.256,
+   "seg": 2,
+   "frase": 2
+  },
+  {
+   "w": "Las",
+   "desde": 13.931,
+   "hasta": 14.227,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "dos",
+   "desde": 14.24,
+   "hasta": 14.433,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "piden",
+   "desde": 14.446,
+   "hasta": 14.704,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "lo",
+   "desde": 14.717,
+   "hasta": 14.82,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "mismo:",
+   "desde": 14.833,
+   "hasta": 15.232,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "correr",
+   "desde": 15.438,
+   "hasta": 15.774,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "bien",
+   "desde": 15.786,
+   "hasta": 15.993,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "y",
+   "desde": 16.006,
+   "hasta": 16.066,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "tener",
+   "desde": 16.066,
+   "hasta": 16.353,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "fuerza.",
+   "desde": 16.366,
+   "hasta": 17.566,
+   "seg": 3,
+   "frase": 3
+  },
+  {
+   "w": "Elige",
+   "desde": 18.188,
+   "hasta": 18.647,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "tu",
+   "desde": 18.66,
+   "hasta": 18.775,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "terreno.",
+   "desde": 18.788,
+   "hasta": 19.988,
+   "seg": 4,
+   "frase": 4
+  },
+  {
+   "w": "Corre",
+   "desde": 20.574,
+   "hasta": 20.965,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "tres",
+   "desde": 20.978,
+   "hasta": 21.238,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "días",
+   "desde": 21.251,
+   "hasta": 21.564,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "y",
+   "desde": 21.577,
+   "hasta": 21.637,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "entrena",
+   "desde": 21.642,
+   "hasta": 22.071,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "el",
+   "desde": 22.084,
+   "hasta": 22.176,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "agarre.",
+   "desde": 22.189,
+   "hasta": 23.389,
+   "seg": 5,
+   "frase": 5
+  },
+  {
+   "w": "Guárdalo.",
+   "desde": 24.074,
+   "hasta": 25.274,
+   "seg": 6,
+   "frase": 6
+  }
+ ]
+}

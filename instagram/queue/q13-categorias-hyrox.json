@@ -1,0 +1,100 @@
+{
+  "id": "q13-categorias-hyrox",
+  "version": 2,
+  "fecha": "2027-01-02",
+  "hora": "19:00",
+  "tipo": "tecnica",
+  "pilar": "entrenamiento",
+  "duracion_objetivo": 25,
+  "gancho": "¿Open, Pro, Doubles o *Relay*?",
+  "escenas": [
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [],
+      "foto": {
+        "plano": "sendero-competicion-medio"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "Open y Pro: individual"
+      ],
+      "foto": {
+        "plano": "zancadas-saco-competicion-medio"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "Doubles: en pareja"
+      ],
+      "foto": {
+        "plano": "pareja-carrera-pabellon-medio"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "Relay: equipos de cuatro"
+      ],
+      "foto": {
+        "plano": "zancadas-saco-competicion-cerrado"
+      }
+    }
+  ],
+  "conclusion": [
+    "Cuatro formas,",
+    "una *carrera*"
+  ],
+  "aplicacion": [
+    "Primera vez: Open o Doubles",
+    "Pro, con experiencia",
+    "Relay, para ir con tu equipo"
+  ],
+  "narracion": {
+    "escenas": [
+      "¿Qué categoría de HYROX elijo?",
+      "Open y Pro son individuales. Pro, con más peso.",
+      "En Doubles vais en pareja: corréis juntos y os repartís las estaciones.",
+      "Y en Relay sois cuatro: cada uno hace dos kilómetros y dos estaciones."
+    ],
+    "conclusion": "Hay una para ti.",
+    "aplicacion": "Si es tu primera, Open o Doubles.",
+    "cierre": "Guárdalo."
+  },
+  "foto_final": {
+    "plano": "saco-hombros-pabellon-medio"
+  },
+  "tarjeta_final": {
+    "titulo": "Guárdalo",
+    "lineas": [
+      "hybridracehub.com/blog/que-es-hyrox",
+      "(enlace en la bio)"
+    ]
+  },
+  "musica": "auto",
+  "portada_segundo": 0.8,
+  "caption": "Las categorías de HYROX:\n\n• Open: individual, con los pesos estándar.\n• Pro: individual, con más peso en las estaciones.\n• Doubles: en pareja (hombres, mujeres o mixta). Corréis juntos los 8 km y os repartís las estaciones.\n• Relay: equipos de cuatro; cada persona hace 2 km y 2 estaciones.\n\nSi es tu primera HYROX, Open o Doubles.\n\n¿En cuál vas a competir?\n\nQué es HYROX, con las estaciones y los pesos por categoría: hybridracehub.com/blog/que-es-hyrox (enlace en la bio).",
+  "hashtags": [
+    "#hyrox",
+    "#hyroxespaña",
+    "#hyroxdoubles",
+    "#entrenamientohibrido"
+  ],
+  "url_destino": "/blog/que-es-hyrox",
+  "referencias": [],
+  "qa_ok": false
+}

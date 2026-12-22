@@ -1,7 +1,7 @@
 {
   "id": "q06-carreras-enero-2027",
   "version": 2,
-  "fecha": "2026-12-27",
+  "fecha": "2026-12-26",
   "hora": "19:00",
   "tipo": "calendario",
   "pilar": "comunidad",
@@ -15,7 +15,7 @@
       },
       "texto": [],
       "foto": {
-        "plano": "sendero-competicion-cerrado"
+        "plano": "salida-carrera-pabellon-abierto"
       }
     },
     {
@@ -28,7 +28,7 @@
         "9 ene · ATHX by HYPRO, Móstoles"
       ],
       "foto": {
-        "plano": "salida-carrera-pabellon-abierto"
+        "plano": "salida-carrera-pabellon-cerrado"
       }
     },
     {
@@ -41,7 +41,7 @@
         "23 ene · KGM Hybrid Race, Elda"
       ],
       "foto": {
-        "plano": "saco-hombros-pabellon-medio"
+        "plano": "zancadas-saco-competicion-medio"
       }
     },
     {
@@ -53,7 +53,7 @@
         "23 ene · HZ Series, Zamudio"
       ],
       "foto": {
-        "plano": "saco-hombros-pabellon-cerrado"
+        "plano": "zancadas-saco-competicion-cerrado"
       }
     }
   ],
@@ -78,7 +78,7 @@
     "cierre": "Todo, en la web."
   },
   "foto_final": {
-    "plano": "salida-carrera-pabellon-cerrado"
+    "plano": "pareja-carrera-pabellon-medio"
   },
   "tarjeta_final": {
     "titulo": "Toda la info",

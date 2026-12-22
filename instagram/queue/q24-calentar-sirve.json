@@ -1,0 +1,96 @@
+{
+  "id": "q24-calentar-sirve",
+  "version": 2,
+  "fecha": "2027-01-13",
+  "hora": "19:00",
+  "tipo": "ciencia",
+  "pilar": "entrenamiento",
+  "duracion_objetivo": 25,
+  "gancho": "¿Calentar sirve de *algo*?",
+  "escenas": [
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [],
+      "foto": {
+        "plano": "salida-carrera-pabellon-abierto"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [],
+      "grafica": {
+        "tipo": "donut",
+        "titulo": "Mejoró el rendimiento",
+        "subtitulo": "Revisión de 32 estudios de calidad alta",
+        "etiqueta": "estudio",
+        "fuente": "Fradkin et al., 2010, J Strength Cond Res",
+        "valor": 79,
+        "etiqueta_centro": "de los criterios medidos"
+      },
+      "foto": {
+        "plano": "salida-carrera-pabellon-cerrado"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "Suave, movilidad y unos cambios de ritmo"
+      ],
+      "foto": {
+        "plano": "sendero-competicion-medio"
+      }
+    }
+  ],
+  "conclusion": [
+    "Diez minutos",
+    "que *cuentan*"
+  ],
+  "aplicacion": [
+    "Cinco minutos de trote suave",
+    "Movilidad de cadera y hombros",
+    "Dos o tres cambios de ritmo"
+  ],
+  "narracion": {
+    "escenas": [
+      "¿Calentar sirve de algo o es perder el tiempo?",
+      "Una revisión de treinta y dos estudios vio que calentar mejoró el rendimiento en el setenta y nueve por ciento de los criterios medidos.",
+      "Trote suave, algo de movilidad y unos cambios de ritmo."
+    ],
+    "conclusion": "Diez minutos que cuentan.",
+    "aplicacion": "Acaba unos minutos antes de tu salida.",
+    "cierre": "Guárdalo."
+  },
+  "foto_final": {
+    "plano": "sendero-competicion-cerrado"
+  },
+  "tarjeta_final": {
+    "titulo": "Guárdalo",
+    "lineas": [
+      "hybridracehub.com/plan-entrenamiento-hyrox",
+      "(enlace en la bio)"
+    ]
+  },
+  "musica": "auto",
+  "portada_segundo": 0.8,
+  "caption": "Una revisión sistemática con metaanálisis de 2010 reunió 32 estudios de calidad alta sobre calentar antes del ejercicio. El calentamiento mejoró el rendimiento en el 79 % de los criterios medidos.\n\nPara una carrera híbrida: 5 minutos de trote suave, movilidad de cadera y hombros, y 2-3 cambios de ritmo cortos. Termina 5-10 minutos antes de tu salida.\n\nLimitaciones: pocos ensayos aleatorizados y muchos tipos distintos de calentamiento y de prueba.\n\n¿Cuánto calientas antes de competir?\n\nPlan de entrenamiento gratis hasta tu fecha: hybridracehub.com/plan-entrenamiento-hyrox (enlace en la bio).\n\nFuente:\nFradkin AJ, Zazryn TR, Smoliga JM. (2010). Effects of warming-up on physical performance: a systematic review with meta-analysis. J Strength Cond Res, 24(1):140-148. PMID 19996770",
+  "hashtags": [
+    "#calentamiento",
+    "#hyrox",
+    "#running",
+    "#entrenamientohibrido"
+  ],
+  "url_destino": "/plan-entrenamiento-hyrox",
+  "referencias": [
+    "Fradkin AJ, Zazryn TR, Smoliga JM. (2010). Effects of warming-up on physical performance: a systematic review with meta-analysis. J Strength Cond Res, 24(1):140-148. PMID 19996770"
+  ],
+  "qa_ok": false
+}

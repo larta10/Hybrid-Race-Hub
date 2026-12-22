@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const DIR = path.join(ROOT, "instagram/queue");
-const INICIO = "2026-12-22";
+const INICIO = "2026-12-23"; // q01 y q02 salieron el 22-12-2026; el resto, uno al día desde aquí
 const SITE = "hybridracehub.com";
 
 const addDays = (iso, n) => { const d = new Date(`${iso}T12:00:00Z`); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
@@ -880,6 +880,88 @@ G.push({
   hashtags: ["#deka", "#dekafit", "#carrerashibridas", "#entrenamientohibrido"],
 });
 
+// ---------- Tanda del 22-12-2026: sustituyen a los Reels de estaciones sin metraje (SkiErg, wall balls, farmers carry,
+// sled pull, sled push y burpee broad jump), que salen de la cola hasta que haya vídeo propio. Se hacen solo con las
+// fotos reales de la biblioteca. La narración y los planos los pone V2.
+const NARR = { escenas: [], conclusion: "", aplicacion: "", cierre: "" };
+G.push({
+  slug: "primera-hyrox-errores", tipo: "tecnica", pilar: "errores", ruta: "/blog/carreras-hibridas-principiantes-primera-prueba",
+  gancho: "Tres errores de tu *primera* HYROX", final: "carrera-pabellon",
+  escenas: [E("salida"), E("carrera-pabellon", ["1 · Salir a tope"]), E("box-gym", ["2 · Estrenar material"]), E("sandbag-lunges", ["3 · Parar en las estaciones"])],
+  conclusion: ["Empieza lento,", "acaba *fuerte*"],
+  aplicacion: ["Primer km a ritmo cómodo", "Nada nuevo el día de la carrera", "Despacio, pero sin parar"],
+  narracion: NARR,
+  texto: "Tres errores que se repiten en la primera HYROX:\n\n1. Salir a tope en el primer kilómetro. Quedan siete y ocho estaciones: el primero, a un ritmo que podrías mantener toda la carrera.\n2. Estrenar zapatillas, ropa o desayuno el día de la prueba. Todo, probado antes en un entreno.\n3. Pararte a mitad de estación. Mejor despacio pero sin parar que a tope y con pausas largas.",
+  pregunta: "¿Cuál fue tu error en la primera?", cta: "Guía para tu primera carrera híbrida:",
+  hashtags: ["#hyrox", "#primerahyrox", "#carrerashibridas", "#entrenamientohibrido"],
+});
+G.push({
+  slug: "doubles-como-repartir", tipo: "tecnica", pilar: "estaciones", ruta: "/plan-entrenamiento-hyrox/dobles",
+  gancho: "En Doubles, *reparte* con cabeza", final: "parejas",
+  escenas: [E("parejas"), E("carrera-pabellon", ["Los 8 km, juntos"]), E("sandbag-lunges", ["Las estaciones, repartidas"]), E("remo", ["Cambios cortos y frecuentes"])],
+  conclusion: ["Reparte el trabajo,", "corred *juntos*"],
+  aplicacion: ["Corred juntos los 8 km", "Cambios cortos en cada estación", "Pactad los relevos antes"],
+  narracion: NARR,
+  texto: "En HYROX Doubles corréis juntos los 8 km y os repartís como queráis el trabajo de las 8 estaciones: mientras uno trabaja, el otro descansa.\n\nLo que mejor suele funcionar: cambios cortos y frecuentes (por ejemplo, cada 10-15 repeticiones o cada largo de trineo), para que el que descansa recupere de verdad, y pactar los relevos antes de la salida. Si uno va mejor en una estación, que haga más ahí.",
+  pregunta: "¿Con quién harías Doubles?", cta: "Plan gratis para preparar HYROX Doubles:",
+  hashtags: ["#hyroxdoubles", "#hyrox", "#entrenamientohibrido", "#hyroxespaña"],
+});
+G.push({
+  slug: "categorias-hyrox", tipo: "tecnica", pilar: "entrenamiento", ruta: "/blog/que-es-hyrox",
+  gancho: "¿Open, Pro, Doubles o *Relay*?", final: "pabellon-publico",
+  escenas: [E("salida"), E("sled-push", ["Open y Pro: individual"]), E("parejas", ["Doubles: en pareja"]), E("pabellon-publico", ["Relay: equipos de cuatro"])],
+  conclusion: ["Cuatro formas,", "una *carrera*"],
+  aplicacion: ["Primera vez: Open o Doubles", "Pro, con experiencia", "Relay, para ir con tu equipo"],
+  narracion: NARR,
+  texto: "Las categorías de HYROX:\n\n• Open: individual, con los pesos estándar.\n• Pro: individual, con más peso en las estaciones.\n• Doubles: en pareja (hombres, mujeres o mixta). Corréis juntos los 8 km y os repartís las estaciones.\n• Relay: equipos de cuatro; cada persona hace 2 km y 2 estaciones.\n\nSi es tu primera HYROX, Open o Doubles.",
+  pregunta: "¿En cuál vas a competir?", cta: "Qué es HYROX, con las estaciones y los pesos por categoría:",
+  hashtags: ["#hyrox", "#hyroxespaña", "#hyroxdoubles", "#entrenamientohibrido"],
+});
+G.push({
+  slug: "ocr-vs-hibrida", tipo: "tecnica", pilar: "ocr", ruta: "/blog/diferencia-ocr-carreras-hibridas-crosstraining",
+  gancho: "OCR o híbrida: ¿*cuál* es la tuya?", final: "carrera-pabellon",
+  escenas: [E("ocr-barro"), E("ocr-barro", ["OCR: monte, barro y obstáculos"]), E("carrera-pabellon", ["Híbrida: pabellón y estaciones"]), E("remo", ["Misma base: correr y fuerza"])],
+  conclusion: ["Misma base,", "distinto *terreno*"],
+  aplicacion: ["Corre tres días por semana", "Agarre para la OCR", "Estaciones para la híbrida"],
+  narracion: NARR,
+  texto: "OCR o carrera híbrida. Una OCR (Spartan, Survivor, Desafío de Guerreros…) es al aire libre: monte, barro y obstáculos como muros, cuerdas o arrastres. Una híbrida como HYROX se corre en pabellón, con tramos de carrera y estaciones fijas, iguales en todas las sedes.\n\nLas dos piden lo mismo de base: correr bien y tener fuerza. La OCR añade agarre y técnica de obstáculos; la híbrida, ritmo constante y transiciones.",
+  pregunta: "¿Barro o pabellón?", cta: "Diferencias entre OCR, carreras híbridas y crosstraining:",
+  hashtags: ["#ocr", "#carrerasdeobstaculos", "#hyrox", "#carrerashibridas"],
+});
+G.push({
+  slug: "semana-tipo-hyrox", tipo: "tecnica", pilar: "entrenamiento", ruta: "/plan-entrenamiento-hyrox",
+  gancho: "Tu semana para *HYROX*", final: "carrera-pabellon",
+  escenas: [E("carrera-pabellon"), E("carrera-pabellon", ["3 días de carrera"]), E("sandbag-lunges", ["2 de fuerza"]), E("remo", ["1 de estaciones"])],
+  conclusion: ["Constancia antes", "que *volumen*"],
+  aplicacion: ["Tres de carrera, uno de series", "Dos de fuerza", "Uno de estaciones con carrera"],
+  narracion: NARR,
+  texto: "Una semana tipo para preparar HYROX (ajústala a tu nivel):\n\n• 3 días de carrera: 2 suaves y 1 de series.\n• 2 días de fuerza, lejos del día de series.\n• 1 día de estaciones encadenadas con tramos de carrera.\n• Al menos un día de descanso de verdad.\n\nSi empiezas de cero, mejor 3-4 días bien hechos que 6 a medias. El plan gratis te lo ajusta a tu fecha y a los días que tienes.",
+  pregunta: "¿Cuántos días entrenas?", cta: "Plan de entrenamiento gratis hasta tu fecha:",
+  hashtags: ["#hyrox", "#entrenamientohibrido", "#planhyrox", "#hyroxespaña"],
+});
+G.push({
+  slug: "ocr-primavera-2027", tipo: "calendario", pilar: "ocr", ruta: "/calendario/ocr",
+  gancho: "OCR en *primavera*", final: "ocr-barro",
+  escenas: [E("ocr-barro"), E("ocr-barro", ["21 feb · Medieval Xtreme, Polop", "3 abr · Skull, Tabernas"]), E("ocr-barro", ["10 abr · Survivor, Alicante", "18 abr · Desafío de Guerreros, Valencia"]), E("ocr-barro", ["8-9 may · Spartan, Madrid"])],
+  conclusion: ["Toca", "*mancharse*"],
+  aplicacion: ["Elige tu prueba", "Entrena agarre y monte", "Mira el precio anticipado"],
+  narracion: NARR,
+  texto: "Carreras de obstáculos de 2027 con fecha:\n\n21 de febrero: Medieval Xtreme Race, Polop.\n3 de abril: Skull MiniHollywood, Tabernas.\n10 de abril: Survivor Race Alicante.\n18 de abril: Desafío de Guerreros Valencia.\n8 y 9 de mayo: Spartan Race Madrid (San Agustín del Guadalix).\n\nY más en el calendario de OCR, con precio y enlace a la inscripción.",
+  pregunta: "¿Cuál es tu primera OCR del año?", cta: "Todas las carreras de obstáculos con fecha:",
+  hashtags: ["#ocr", "#carrerasdeobstaculos", "#spartanrace", "#ocrspain"],
+});
+G.push({
+  slug: "carreras-marzo-2027", tipo: "calendario", pilar: "comunidad", ruta: "/calendario/2027/marzo",
+  gancho: "Carreras híbridas en *marzo*", final: "pabellon-publico",
+  escenas: [E("salida"), E("box-gym", ["6 mar · DEKA Toledo", "13 mar · HURBAX Santander"]), E("pabellon-publico", ["17-21 mar · HYROX Madrid", "20 mar · DEKA Barcelona"]), E("carrera-pabellon", ["Y más en el calendario"])],
+  conclusion: ["Marzo viene", "*fuerte*"],
+  aplicacion: ["Elige la que te pille cerca", "Cuenta las semanas que quedan", "Mira cuándo cierra la inscripción"],
+  narracion: NARR,
+  texto: "Carreras híbridas en marzo de 2027:\n\n6 de marzo: DEKA Toledo.\n13 de marzo: HURBAX Santander.\n17-21 de marzo: HYROX Madrid (IFEMA).\n20 de marzo: DEKA Barcelona Primavera.\n\nY más pruebas en el calendario del mes, con fecha, precio y enlace a la inscripción.",
+  pregunta: "¿A cuál vas?", cta: "Todas las carreras de marzo:",
+  hashtags: ["#carrerashibridas", "#calendariohibrido", "#hyrox", "#deka"],
+});
+
 // ---------- v2 (22-12-2026): guiones de 20-30 s y solo fotografía real de competición ----------
 // Cada escena usa un plano de instagram/clips/biblioteca.json (video/scripts/biblioteca.mjs) o se queda en texto y
 // gráfica sobre fondo neutro. Nada de dibujo ni de personas generadas. Una estación que la voz nombra solo lleva la
@@ -943,11 +1025,31 @@ const V2 = {
   "hurbax-2027": { grupos: { 0: "aire", 1: "aire", 2: "aire", 3: "aire" }, final: "aire", n: ["HURBAX vuelve a la calle en dos mil veintisiete.", "Es una carrera híbrida al aire libre, por el centro de la ciudad.", "Santander en marzo. Salamanca y Pontevedra en abril.", "Después, Valladolid en mayo y Oviedo en junio."], c: "La híbrida, en la calle.", a: "Inscripciones abiertas desde el siete de enero.", z: "Todo, en la web." },
   "entrenamiento-polarizado": { quitar: [1], gancho: "Cuatro formas de entrenar: una *salió* mejor", n: ["Cuatro formas de entrenar la resistencia. Una salió mejor.", "En nueve semanas, el grupo polarizado mejoró su consumo máximo de oxígeno casi un doce por ciento, más que los demás.", "Polarizado es mucho suave, algo muy duro y poco en medio."], c: "Polariza tu semana.", a: "Mucho suave, algo duro y evita el medio fuerte.", z: "Guárdalo." },
   "transiciones-roxzone": { n: ["Hay minutos que regalas en HYROX sin darte cuenta.", "Los que pasas parado respirando entre una estación y la carrera.", "Sal trotando, aunque sea despacio, y acelera cuando recuperes.", "Entrénalo: series de carrera justo después de cada estación."], c: "La transición también cuenta.", a: "Sal trotando de cada estación y acelera al recuperar.", z: "Pruébalo." },
+  "primera-hyrox-errores": { n: ["Tres errores típicos en tu primera HYROX.", "Uno: salir a tope el primer kilómetro.", "Dos: estrenar zapatillas o desayuno ese día.", "Tres: pararte a mitad de estación. Mejor despacio, pero sin parar."], c: "Empieza lento, acaba fuerte.", a: "Prueba todo antes en un entreno.", z: "Guárdalo." },
+  "doubles-como-repartir": { n: ["En HYROX Doubles no se trata de ir a medias.", "Los ocho kilómetros se corren juntos.", "Las estaciones os las repartís como queráis.", "Cambios cortos y frecuentes: el que descansa, recupera de verdad."], c: "Reparte con cabeza.", a: "Pactad los relevos antes de salir.", z: "Guárdalo." },
+  "categorias-hyrox": { grupos: { 1: "fuerza" }, n: ["¿Qué categoría de HYROX elijo?", "Open y Pro son individuales. Pro, con más peso.", "En Doubles vais en pareja: corréis juntos y os repartís las estaciones.", "Y en Relay sois cuatro: cada uno hace dos kilómetros y dos estaciones."], c: "Hay una para ti.", a: "Si es tu primera, Open o Doubles.", z: "Guárdalo." },
+  "ocr-vs-hibrida": { n: ["¿Carrera de obstáculos o carrera híbrida?", "Una OCR es al aire libre: monte, barro y obstáculos.", "Una híbrida como HYROX es en pabellón, con estaciones fijas.", "Las dos piden lo mismo: correr bien y tener fuerza."], c: "Elige tu terreno.", a: "Corre tres días y entrena el agarre.", z: "Guárdalo." },
+  "semana-tipo-hyrox": { n: ["¿Cómo organizas la semana si preparas una HYROX?", "Tres días de carrera: dos suaves y uno de series.", "Dos días de fuerza, lejos de las series.", "Y uno de estaciones encadenadas con carrera."], c: "Constancia antes que volumen.", a: "Ajusta el volumen a tu nivel.", z: "Está en la web." },
+  "ocr-primavera-2027": { n: ["Temporada de barro: apunta.", "Febrero, Polop. Abril, Tabernas.", "Después, Alicante y Valencia.", "Y en mayo, Spartan en Madrid."], c: "Toca mancharse.", a: "Elige una y entrena el agarre.", z: "Todo, en la web." },
+  "carreras-marzo-2027": { n: ["Marzo, mes de competir.", "El seis, DEKA en Toledo. El trece, HURBAX en Santander.", "Del diecisiete al veintiuno, HYROX Madrid. El veinte, DEKA Barcelona.", "Y más pruebas en el calendario."], c: "Marzo viene fuerte.", a: "Elige la tuya y cuenta las semanas.", z: "Todo, en la web." },
   "deka-2027": { n: ["Si una HYROX te parece mucho, prueba un DEKA.", "Diez zonas de trabajo con quinientos metros de carrera entre una y otra.", "En dos mil veintisiete hay once sedes en España, de Torremolinos a Tenerife.", "Barcelona, Valencia, Madrid, Sevilla, Vigo y más."], c: "Corto e intenso.", a: "La primera, el veintisiete de febrero.", z: "Todo, en la web." },
 };
 
 // q01 ya está programado para hoy con su versión: no se regenera
-const CONGELADOS = new Set(["athx-by-hypro-mostoles"]);
+const CONGELADOS = new Set(["athx-by-hypro-mostoles", "hyrox-donde-se-va-el-tiempo"]);
+// Publicados el 22-12-2026 (manual): sus JSON no se tocan
+
+// Orden de publicación desde el 23-12-2026: uno al día, tipos intercalados, cada calendario antes de sus carreras.
+// Los Reels de estaciones sin metraje (requiere_metraje) no entran hasta que haya vídeo propio.
+const ORDEN = [
+  "athx-by-hypro-mostoles", "hyrox-donde-se-va-el-tiempo",
+  "hyrox-espana-2027", "primera-hyrox-errores", "regla-80-20", "carreras-enero-2027", "fuerza-economia-carrera",
+  "doubles-como-repartir", "tapering-dos-semanas", "remo-1000-metros", "plan-gratis", "proteina-1-6", "categorias-hyrox",
+  "carreras-febrero-2027", "cafeina-dosis", "ocr-vs-hibrida", "dormir-mas-rendir-mas", "hyatlon-2027",
+  "lesiones-fuerza-estiramientos", "sandbag-lunges", "donde-entrenar-hyrox", "carbohidratos-en-carrera", "hurbax-2027",
+  "calentar-sirve", "semana-tipo-hyrox", "interferencia-fuerza-carrera", "ocr-primavera-2027", "entrenamiento-polarizado",
+  "deka-2027", "transiciones-roxzone", "carreras-marzo-2027",
+];
 
 /** Aplica el ajuste v2 a un guion: escenas, narración, técnica y grupos de planos (sin elegir aún el plano) */
 function aplicarV2(g) {
@@ -971,9 +1073,9 @@ function aplicarV2(g) {
 }
 
 /** Elige los planos de toda la cola: nada repetido dentro del reel ni entre días seguidos; reparte el uso */
-function asignarPlanos(reels) {
+function asignarPlanos(reels, ayerInicial = new Set()) {
   const usos = new Map();
-  let ayer = new Set();
+  let ayer = new Set(ayerInicial);
   for (const [k, r] of reels.entries()) {
     const hoy = new Set();
     // Los planos de técnica de mañana están fijados: hoy no se usan
@@ -1019,16 +1121,26 @@ function asignarPlanos(reels) {
 // ---------- Orden de publicación: ATHX primero y luego ciencia / técnica / calendario intercalados ----------
 // (el orden de G ya está intercalado: 12 ciencia, 9 técnica, 9 calendario)
 const cuenta = G.reduce((m, g) => ((m[g.tipo] = (m[g.tipo] || 0) + 1), m), {});
-if (G.length !== 30 || cuenta.ciencia !== 12 || cuenta.tecnica !== 9 || cuenta.calendario !== 9) {
-  console.error("La cola debe tener 30 Reels: 12 de ciencia, 9 de técnica y 9 de calendario", cuenta);
+const faltan = ORDEN.filter((s) => !G.some((g) => g.slug === s));
+const sobran = G.filter((g) => !ORDEN.includes(g.slug) && !V2[g.slug]?.requiere_metraje).map((g) => g.slug);
+if (faltan.length || sobran.length || new Set(ORDEN).size !== ORDEN.length) {
+  console.error("ORDEN no cuadra con los guiones", { faltan, sobran });
   process.exit(1);
 }
 
 mkdirSync(DIR, { recursive: true });
 // Orden v2: las estaciones sin foto real (requiere_metraje) pasan al final para dar tiempo a grabar vídeo propio
 const V = G.map((g) => (CONGELADOS.has(g.slug) ? { ...g, _congelado: true } : aplicarV2(g)));
-const orden = [...V.filter((g) => !g.requiere_metraje), ...V.filter((g) => g.requiere_metraje)];
-asignarPlanos(orden.filter((g) => !g._congelado));
+const orden = ORDEN.map((s) => V.find((g) => g.slug === s));
+// Los planos de los ya publicados (el día anterior al primero que se programa) tampoco se repiten
+const planosPublicados = new Set();
+for (const g of orden.filter((x) => x._congelado)) {
+  const f = readdirSync(DIR).find((n) => n.endsWith(`-${g.slug}.json`));
+  const r = f ? JSON.parse(readFileSync(path.join(DIR, f), "utf8")) : null;
+  for (const e of r?.escenas || []) if (e.foto?.plano) planosPublicados.add(e.foto.plano);
+  if (r?.foto_final?.plano) planosPublicados.add(r.foto_final.plano);
+}
+asignarPlanos(orden.filter((g) => !g._congelado), planosPublicados);
 const vivos = new Set();
 orden.forEach((g, i) => {
   const id = `q${String(i + 1).padStart(2, "0")}-${g.slug}`;
@@ -1039,7 +1151,7 @@ orden.forEach((g, i) => {
   const reel = {
     id,
     version: 2,
-    fecha: addDays(INICIO, i),
+    fecha: addDays(INICIO, i - CONGELADOS.size),
     hora: "19:00",
     tipo: g.tipo,
     pilar: g.pilar,
@@ -1066,4 +1178,4 @@ orden.forEach((g, i) => {
 });
 // Los JSON con un número que ya no les corresponde (cambió el orden) se renombran: se quitan los viejos
 for (const f of readdirSync(DIR)) if (/^q\d{2}-.*\.json$/.test(f) && !vivos.has(f)) unlinkSync(path.join(DIR, f));
-console.log(`${G.length} Reels en instagram/queue (${cuenta.ciencia} ciencia, ${cuenta.tecnica} técnica, ${cuenta.calendario} calendario), del ${INICIO} al ${addDays(INICIO, G.length - 1)}`);
+console.log(`${orden.length} Reels en instagram/queue: ${CONGELADOS.size} publicados y ${orden.length - CONGELADOS.size} del ${INICIO} al ${addDays(INICIO, orden.length - CONGELADOS.size - 1)} (sin metraje, fuera: ${G.length - orden.length})`);

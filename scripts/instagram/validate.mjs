@@ -57,8 +57,17 @@ for (const [k, r] of cola.entries()) {
   const ayer = new Set(k ? planosDe(cola[k - 1]) : []);
   const rep = planosDe(r).filter((p) => ayer.has(p));
   if (rep.length) errs.push(`${r.id}: repite del día anterior ${[...new Set(rep)].join(", ")}`);
-  if (fechas.has(r.fecha)) errs.push(`${r.id}: fecha repetida (${r.fecha})`);
-  fechas.add(r.fecha);
+  // Uno al día: dos pendientes no comparten fecha (los ya publicados quedan con su día real) y no hay huecos
+  if (!r.publicado) {
+    if (fechas.has(r.fecha)) errs.push(`${r.id}: fecha repetida (${r.fecha})`);
+    const prev = [...fechas].sort().at(-1);
+    if (prev) {
+      const d = new Date(`${prev}T12:00:00Z`);
+      d.setUTCDate(d.getUTCDate() + 1);
+      if (d.toISOString().slice(0, 10) !== r.fecha) errs.push(`${r.id}: hueco en la cola (después del ${prev} va el ${r.fecha})`);
+    }
+    fechas.add(r.fecha);
+  }
   if (errs.length) {
     errors += errs.length;
     errs.forEach((e) => console.log(`✗ queue/${e}`));

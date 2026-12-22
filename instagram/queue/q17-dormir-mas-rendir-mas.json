@@ -1,0 +1,104 @@
+{
+  "id": "q17-dormir-mas-rendir-mas",
+  "version": 2,
+  "fecha": "2027-01-06",
+  "hora": "19:00",
+  "tipo": "ciencia",
+  "pilar": "entrenamiento",
+  "duracion_objetivo": 25,
+  "gancho": "Dormir más, ¿correr *más* rápido?",
+  "escenas": [
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [],
+      "foto": {
+        "plano": "salida-carrera-pabellon-cerrado"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [],
+      "grafica": {
+        "tipo": "comparativa",
+        "titulo": "Dormir más",
+        "subtitulo": "11 jugadores de baloncesto, unos 111 min más de sueño por noche",
+        "etiqueta": "estudio",
+        "fuente": "Mah et al., 2011, Sleep",
+        "a": {
+          "etiqueta": "Sprint antes",
+          "valor": 16.2,
+          "unidad": "s"
+        },
+        "b": {
+          "etiqueta": "Sprint después",
+          "valor": 15.5,
+          "unidad": "s"
+        },
+        "destacar": "b",
+        "diferencia": "−0,7 s"
+      },
+      "foto": {
+        "plano": "sendero-competicion-medio"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "Horario fijo, pantalla fuera"
+      ],
+      "sin_imagen": true
+    }
+  ],
+  "conclusion": [
+    "Dormir también",
+    "es *entrenar*"
+  ],
+  "aplicacion": [
+    "Apunta a siete u ocho horas",
+    "Misma hora de acostarte",
+    "Pantallas fuera de la cama"
+  ],
+  "narracion": {
+    "escenas": [
+      "Dormir más podría hacerte más rápido.",
+      "En un estudio sin grupo control, once jugadores durmieron casi dos horas más cada noche y su sprint bajó siete décimas.",
+      "Lo más práctico: horario fijo y el móvil fuera de la cama."
+    ],
+    "conclusion": "Dormir también es entrenar.",
+    "aplicacion": "Siete u ocho horas, a la misma hora.",
+    "cierre": "Guárdalo."
+  },
+  "foto_final": {
+    "plano": "trineo-frontal-pabellon-abierto"
+  },
+  "tarjeta_final": {
+    "titulo": "Guárdalo",
+    "lineas": [
+      "hybridracehub.com/plan-entrenamiento-hyrox",
+      "(enlace en la bio)"
+    ]
+  },
+  "musica": "auto",
+  "portada_segundo": 0.8,
+  "caption": "Un estudio de 2011 pidió a 11 jugadores de baloncesto universitarios que alargaran su sueño durante varias semanas. Durmieron de media unos 111 minutos más por noche.\n\nResultado: el sprint cronometrado bajó de 16,2 a 15,5 segundos y el acierto en tiros libres y triples subió un 9 %.\n\nLimitaciones: son 11 deportistas, sin grupo control, y no es una prueba híbrida. Pero dormir más rara vez sobra.\n\n¿Cuántas horas duermes de verdad?\n\nPlan de entrenamiento gratis, con descanso incluido: hybridracehub.com/plan-entrenamiento-hyrox (enlace en la bio).\n\nFuente:\nMah CD, Mah KE, Kezirian EJ, Dement WC. (2011). The effects of sleep extension on the athletic performance of collegiate basketball players. Sleep, 34(7):943-950. PMID 21731144",
+  "hashtags": [
+    "#sueño",
+    "#recuperacion",
+    "#hyrox",
+    "#entrenamientohibrido"
+  ],
+  "url_destino": "/plan-entrenamiento-hyrox",
+  "referencias": [
+    "Mah CD, Mah KE, Kezirian EJ, Dement WC. (2011). The effects of sleep extension on the athletic performance of collegiate basketball players. Sleep, 34(7):943-950. PMID 21731144"
+  ],
+  "qa_ok": false
+}

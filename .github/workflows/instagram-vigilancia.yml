@@ -1,0 +1,37 @@
+name: Instagram vigilancia 22:00
+
+# Si a las 22:00 de Madrid no hay publicación del día, email a hola@hybridracehub.com y la ejecución sale en rojo.
+# Dos cron cubren invierno (21:05 UTC) y verano (20:05 UTC); la que cae antes de las 22:00 no comprueba nada.
+# Si el cron llega tarde (0:00-5:59), vigila el día anterior. Un solo aviso por día.
+on:
+  schedule:
+    - cron: "5 20 * * *"
+    - cron: "5 21 * * *"
+  workflow_dispatch:
+    inputs:
+      forzar:
+        description: "Comprobar ahora aunque no sean las 22:00"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  vigilar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: npm
+      - run: npm ci
+      - name: ¿Hay publicación hoy?
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          FORZAR: ${{ inputs.forzar && 'true' || 'false' }}
+        run: node scripts/instagram/vigilar-publicacion.mjs

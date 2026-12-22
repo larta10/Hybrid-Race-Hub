@@ -1,134 +1,128 @@
 {
- "hash": "55d73da3a99958af",
+ "hash": "4fe562e47cb7f0d9",
  "voz": "edge-es-ES-AlvaroNeural",
- "duracion": 43.416,
+ "duracion": 29.322,
  "segmentos": [
   {
    "tipo": "gancho",
    "i": 0,
    "desde": 0.0,
    "voz_desde": 0.0,
-   "voz_hasta": 4.272,
-   "hasta": 4.522,
-   "transcripcion": "La primera prueba híbrida de dos mil veintisiete ya tiene fecha"
+   "voz_hasta": 3.336,
+   "hasta": 3.586,
+   "transcripcion": "Primera prueba híbrida de dos mil veintisiete"
   },
   {
    "tipo": "texto",
    "i": 1,
-   "desde": 4.522,
-   "voz_desde": 4.522,
-   "voz_hasta": 12.266,
-   "hasta": 12.516,
-   "transcripcion": "a te hache equis bai Jái pro Nueve de enero en Móstoles en el Jái pro Jáibrid Clab"
+   "desde": 3.586,
+   "voz_desde": 3.586,
+   "voz_hasta": 9.674,
+   "hasta": 9.924,
+   "transcripcion": "a te hache equis bai Jái pro Nueve de enero Móstoles"
   },
   {
    "tipo": "grafica",
    "i": 2,
-   "desde": 12.516,
-   "voz_desde": 12.516,
-   "voz_hasta": 24.98,
-   "hasta": 25.23,
-   "transcripcion": "Se compite en parejas Tres bloques fuerza resistencia con tres kilómetros y esquí y un métcon final Sesenta euros por pareja"
+   "desde": 9.924,
+   "voz_desde": 9.924,
+   "voz_hasta": 16.636,
+   "hasta": 16.886,
+   "transcripcion": "En parejas fuerza resistencia y métcon Sesenta euros"
   },
   {
    "tipo": "texto",
    "i": 3,
-   "desde": 25.23,
-   "voz_desde": 25.23,
-   "voz_hasta": 29.718,
-   "hasta": 29.968,
-   "transcripcion": "Ojo que la inscripción cierra el tres de enero a medianoche"
+   "desde": 16.886,
+   "voz_desde": 16.886,
+   "voz_hasta": 19.814,
+   "hasta": 20.064,
+   "transcripcion": "Inscripción hasta el tres de enero"
   },
   {
    "tipo": "conclusion",
-   "desde": 29.968,
-   "voz_desde": 29.968,
-   "voz_hasta": 32.824,
-   "hasta": 33.074,
-   "transcripcion": "Es la forma de abrir la temporada"
+   "desde": 20.064,
+   "voz_desde": 20.064,
+   "voz_hasta": 22.2,
+   "hasta": 22.45,
+   "transcripcion": "Abre la temporada"
   },
   {
    "tipo": "aplicacion",
-   "desde": 33.074,
-   "voz_desde": 33.074,
-   "voz_hasta": 38.81,
-   "hasta": 39.06,
-   "transcripcion": "Busca pareja esta semana elige categoría y apúntate antes del tres de enero"
+   "desde": 22.45,
+   "voz_desde": 22.45,
+   "voz_hasta": 24.754,
+   "hasta": 25.95,
+   "transcripcion": "Busca pareja ya"
   },
   {
    "tipo": "cierre",
-   "desde": 39.06,
-   "voz_desde": 39.06,
-   "voz_hasta": 41.916,
-   "hasta": 43.416,
-   "transcripcion": "Todos los detalles en la web"
+   "desde": 25.95,
+   "voz_desde": 25.95,
+   "voz_hasta": 27.822,
+   "hasta": 29.322,
+   "transcripcion": "En la web"
   }
  ],
  "frases": [
   {
    "seg": 0,
    "desde": 0.0,
-   "hasta": 4.272,
-   "texto": "La primera prueba híbrida de dos mil veintisiete ya tiene fecha."
+   "hasta": 3.336,
+   "texto": "Primera prueba híbrida de dos mil veintisiete."
   },
   {
    "seg": 1,
-   "desde": 4.522,
-   "hasta": 7.33,
+   "desde": 3.586,
+   "hasta": 6.394,
    "texto": "ATHX by HYPRO."
   },
   {
    "seg": 1,
-   "desde": 7.61,
-   "hasta": 12.266,
-   "texto": "Nueve de enero, en Móstoles, en el HYPRO Hybrid Club."
+   "desde": 6.674,
+   "hasta": 9.674,
+   "texto": "Nueve de enero, Móstoles."
   },
   {
    "seg": 2,
-   "desde": 12.516,
-   "hasta": 15.132,
-   "texto": "Se compite en parejas."
+   "desde": 9.924,
+   "hasta": 14.076,
+   "texto": "En parejas: fuerza, resistencia y metcon."
   },
   {
    "seg": 2,
-   "desde": 15.412,
-   "hasta": 21.82,
-   "texto": "Tres bloques: fuerza, resistencia con tres kilómetros y esquí, y un metcon final."
-  },
-  {
-   "seg": 2,
-   "desde": 22.1,
-   "hasta": 24.98,
-   "texto": "Sesenta euros por pareja."
+   "desde": 14.356,
+   "hasta": 16.636,
+   "texto": "Sesenta euros."
   },
   {
    "seg": 3,
-   "desde": 25.23,
-   "hasta": 29.718,
-   "texto": "Ojo, que la inscripción cierra el tres de enero a medianoche."
+   "desde": 16.886,
+   "hasta": 19.814,
+   "texto": "Inscripción hasta el tres de enero."
   },
   {
    "seg": 4,
-   "desde": 29.968,
-   "hasta": 32.824,
-   "texto": "Es la forma de abrir la temporada."
+   "desde": 20.064,
+   "hasta": 22.2,
+   "texto": "Abre la temporada."
   },
   {
    "seg": 5,
-   "desde": 33.074,
-   "hasta": 38.81,
-   "texto": "Busca pareja esta semana, elige categoría y apúntate antes del tres de enero."
+   "desde": 22.45,
+   "hasta": 24.754,
+   "texto": "Busca pareja ya."
   },
   {
    "seg": 6,
-   "desde": 39.06,
-   "hasta": 41.916,
-   "texto": "Todos los detalles, en la web."
+   "desde": 25.95,
+   "hasta": 27.822,
+   "texto": "En la web."
   }
  ],
  "control": {
-  "frases_ok": 10,
-  "frases": 10,
+  "frases_ok": 9,
+  "frases": 9,
   "desfase_medio_ms": 0,
   "detalle": [
    {
@@ -136,7 +130,7 @@
     "cortas": [],
     "largas": [],
     "desfase_ms": 0,
-    "emparejadas": 11,
+    "emparejadas": 7,
     "ok": true,
     "coincidencia": 1.0,
     "intento": "edge-wordboundary"
@@ -156,17 +150,17 @@
     "cortas": [],
     "largas": [],
     "desfase_ms": 0,
-    "emparejadas": 7,
+    "emparejadas": 4,
     "ok": true,
-    "coincidencia": 0.6,
+    "coincidencia": 1.0,
     "intento": "edge-wordboundary"
    },
    {
     "frase": 3,
     "cortas": [],
     "largas": [],
-    "desfase_ms": 0,
-    "emparejadas": 4,
+    "desfase_ms": 1,
+    "emparejadas": 6,
     "ok": true,
     "coincidencia": 1.0,
     "intento": "edge-wordboundary"
@@ -175,8 +169,8 @@
     "frase": 4,
     "cortas": [],
     "largas": [],
-    "desfase_ms": 1,
-    "emparejadas": 13,
+    "desfase_ms": 0,
+    "emparejadas": 2,
     "ok": true,
     "coincidencia": 1.0,
     "intento": "edge-wordboundary"
@@ -186,7 +180,7 @@
     "cortas": [],
     "largas": [],
     "desfase_ms": 0,
-    "emparejadas": 4,
+    "emparejadas": 6,
     "ok": true,
     "coincidencia": 1.0,
     "intento": "edge-wordboundary"
@@ -195,8 +189,8 @@
     "frase": 6,
     "cortas": [],
     "largas": [],
-    "desfase_ms": 2,
-    "emparejadas": 11,
+    "desfase_ms": 0,
+    "emparejadas": 3,
     "ok": true,
     "coincidencia": 1.0,
     "intento": "edge-wordboundary"
@@ -206,7 +200,7 @@
     "cortas": [],
     "largas": [],
     "desfase_ms": 0,
-    "emparejadas": 7,
+    "emparejadas": 3,
     "ok": true,
     "coincidencia": 1.0,
     "intento": "edge-wordboundary"
@@ -216,17 +210,7 @@
     "cortas": [],
     "largas": [],
     "desfase_ms": 0,
-    "emparejadas": 13,
-    "ok": true,
-    "coincidencia": 1.0,
-    "intento": "edge-wordboundary"
-   },
-   {
-    "frase": 9,
-    "cortas": [],
-    "largas": [],
-    "desfase_ms": 0,
-    "emparejadas": 6,
+    "emparejadas": 3,
     "ok": true,
     "coincidencia": 1.0,
     "intento": "edge-wordboundary"
@@ -235,578 +219,263 @@
  },
  "palabras": [
   {
-   "w": "La",
+   "w": "Primera",
    "desde": 0.1,
-   "hasta": 0.325,
-   "seg": 0,
-   "frase": 0
-  },
-  {
-   "w": "primera",
-   "desde": 0.338,
-   "hasta": 0.713,
+   "hasta": 0.537,
    "seg": 0,
    "frase": 0
   },
   {
    "w": "prueba",
-   "desde": 0.725,
-   "hasta": 1.025,
+   "desde": 0.55,
+   "hasta": 0.863,
    "seg": 0,
    "frase": 0
   },
   {
    "w": "híbrida",
-   "desde": 1.038,
-   "hasta": 1.338,
+   "desde": 0.875,
+   "hasta": 1.188,
    "seg": 0,
    "frase": 0
   },
   {
    "w": "de",
-   "desde": 1.35,
-   "hasta": 1.45,
+   "desde": 1.2,
+   "hasta": 1.3,
    "seg": 0,
    "frase": 0
   },
   {
    "w": "dos",
-   "desde": 1.462,
-   "hasta": 1.637,
+   "desde": 1.312,
+   "hasta": 1.488,
    "seg": 0,
    "frase": 0
   },
   {
    "w": "mil",
-   "desde": 1.65,
-   "hasta": 1.8,
+   "desde": 1.5,
+   "hasta": 1.65,
    "seg": 0,
    "frase": 0
   },
   {
-   "w": "veintisiete",
-   "desde": 1.812,
-   "hasta": 2.4,
-   "seg": 0,
-   "frase": 0
-  },
-  {
-   "w": "ya",
-   "desde": 2.413,
-   "hasta": 2.562,
-   "seg": 0,
-   "frase": 0
-  },
-  {
-   "w": "tiene",
-   "desde": 2.575,
-   "hasta": 2.838,
-   "seg": 0,
-   "frase": 0
-  },
-  {
-   "w": "fecha.",
-   "desde": 2.85,
-   "hasta": 4.05,
+   "w": "veintisiete.",
+   "desde": 1.663,
+   "hasta": 2.862,
    "seg": 0,
    "frase": 0
   },
   {
    "w": "ATHX",
-   "desde": 4.622,
-   "hasta": 5.073,
+   "desde": 3.686,
+   "hasta": 4.137,
    "seg": 1,
    "frase": 1
   },
   {
    "w": "by",
-   "desde": 5.073,
-   "hasta": 5.524,
+   "desde": 4.137,
+   "hasta": 4.588,
    "seg": 1,
    "frase": 1
   },
   {
    "w": "HYPRO.",
-   "desde": 5.524,
-   "hasta": 6.724,
+   "desde": 4.588,
+   "hasta": 5.788,
    "seg": 1,
    "frase": 1
   },
   {
    "w": "Nueve",
-   "desde": 7.71,
-   "hasta": 8.122,
+   "desde": 6.774,
+   "hasta": 7.199,
    "seg": 1,
    "frase": 2
   },
   {
    "w": "de",
-   "desde": 8.135,
-   "hasta": 8.225,
+   "desde": 7.212,
+   "hasta": 7.302,
    "seg": 1,
    "frase": 2
   },
   {
    "w": "enero,",
-   "desde": 8.238,
-   "hasta": 8.625,
+   "desde": 7.315,
+   "hasta": 7.702,
    "seg": 1,
    "frase": 2
   },
   {
-   "w": "en",
-   "desde": 8.87,
-   "hasta": 9.012,
+   "w": "Móstoles.",
+   "desde": 8.037,
+   "hasta": 9.237,
    "seg": 1,
    "frase": 2
   },
   {
-   "w": "Móstoles,",
-   "desde": 9.024,
-   "hasta": 9.604,
-   "seg": 1,
-   "frase": 2
-  },
-  {
-   "w": "en",
-   "desde": 9.823,
-   "hasta": 9.939,
-   "seg": 1,
-   "frase": 2
-  },
-  {
-   "w": "el",
-   "desde": 9.952,
-   "hasta": 10.068,
-   "seg": 1,
-   "frase": 2
-  },
-  {
-   "w": "HYPRO",
-   "desde": 10.081,
-   "hasta": 10.597,
-   "seg": 1,
-   "frase": 2
-  },
-  {
-   "w": "Hybrid",
-   "desde": 10.597,
-   "hasta": 11.112,
-   "seg": 1,
-   "frase": 2
-  },
-  {
-   "w": "Club.",
-   "desde": 11.112,
-   "hasta": 12.266,
-   "seg": 1,
-   "frase": 2
-  },
-  {
-   "w": "Se",
-   "desde": 12.617,
-   "hasta": 12.88,
+   "w": "En",
+   "desde": 10.024,
+   "hasta": 10.274,
    "seg": 2,
    "frase": 3
   },
   {
-   "w": "compite",
-   "desde": 12.894,
-   "hasta": 13.328,
+   "w": "parejas:",
+   "desde": 10.287,
+   "hasta": 10.813,
    "seg": 2,
    "frase": 3
-  },
-  {
-   "w": "en",
-   "desde": 13.341,
-   "hasta": 13.446,
-   "seg": 2,
-   "frase": 3
-  },
-  {
-   "w": "parejas.",
-   "desde": 13.459,
-   "hasta": 14.659,
-   "seg": 2,
-   "frase": 3
-  },
-  {
-   "w": "Tres",
-   "desde": 15.512,
-   "hasta": 15.828,
-   "seg": 2,
-   "frase": 4
-  },
-  {
-   "w": "bloques:",
-   "desde": 15.841,
-   "hasta": 16.301,
-   "seg": 2,
-   "frase": 4
   },
   {
    "w": "fuerza,",
-   "desde": 16.512,
-   "hasta": 16.986,
+   "desde": 11.063,
+   "hasta": 11.537,
    "seg": 2,
-   "frase": 4
+   "frase": 3
   },
   {
    "w": "resistencia",
-   "desde": 17.288,
-   "hasta": 17.986,
+   "desde": 11.774,
+   "hasta": 12.485,
    "seg": 2,
-   "frase": 4
-  },
-  {
-   "w": "con",
-   "desde": 17.999,
-   "hasta": 18.209,
-   "seg": 2,
-   "frase": 4
-  },
-  {
-   "w": "tres",
-   "desde": 18.223,
-   "hasta": 18.473,
-   "seg": 2,
-   "frase": 4
-  },
-  {
-   "w": "kilómetros",
-   "desde": 18.486,
-   "hasta": 19.078,
-   "seg": 2,
-   "frase": 4
+   "frase": 3
   },
   {
    "w": "y",
-   "desde": 19.091,
-   "hasta": 19.151,
+   "desde": 12.498,
+   "hasta": 12.558,
    "seg": 2,
-   "frase": 4
+   "frase": 3
   },
   {
-   "w": "esquí,",
-   "desde": 19.151,
-   "hasta": 19.525,
+   "w": "metcon.",
+   "desde": 12.558,
+   "hasta": 13.758,
    "seg": 2,
-   "frase": 4
-  },
-  {
-   "w": "y",
-   "desde": 19.815,
-   "hasta": 19.88,
-   "seg": 2,
-   "frase": 4
-  },
-  {
-   "w": "un",
-   "desde": 19.894,
-   "hasta": 19.999,
-   "seg": 2,
-   "frase": 4
-  },
-  {
-   "w": "metcon",
-   "desde": 20.012,
-   "hasta": 20.341,
-   "seg": 2,
-   "frase": 4
-  },
-  {
-   "w": "final.",
-   "desde": 20.354,
-   "hasta": 21.554,
-   "seg": 2,
-   "frase": 4
+   "frase": 3
   },
   {
    "w": "Sesenta",
-   "desde": 22.2,
-   "hasta": 22.884,
+   "desde": 14.457,
+   "hasta": 15.115,
    "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "euros.",
+   "desde": 15.128,
+   "hasta": 16.328,
+   "seg": 2,
+   "frase": 4
+  },
+  {
+   "w": "Inscripción",
+   "desde": 16.987,
+   "hasta": 17.708,
+   "seg": 3,
    "frase": 5
   },
   {
-   "w": "euros",
-   "desde": 22.897,
-   "hasta": 23.239,
-   "seg": 2,
+   "w": "hasta",
+   "desde": 17.721,
+   "hasta": 17.94,
+   "seg": 3,
    "frase": 5
-  },
-  {
-   "w": "por",
-   "desde": 23.253,
-   "hasta": 23.424,
-   "seg": 2,
-   "frase": 5
-  },
-  {
-   "w": "pareja.",
-   "desde": 23.437,
-   "hasta": 24.637,
-   "seg": 2,
-   "frase": 5
-  },
-  {
-   "w": "Ojo,",
-   "desde": 25.33,
-   "hasta": 25.845,
-   "seg": 3,
-   "frase": 6
-  },
-  {
-   "w": "que",
-   "desde": 26.077,
-   "hasta": 26.168,
-   "seg": 3,
-   "frase": 6
-  },
-  {
-   "w": "la",
-   "desde": 26.181,
-   "hasta": 26.271,
-   "seg": 3,
-   "frase": 6
-  },
-  {
-   "w": "inscripción",
-   "desde": 26.284,
-   "hasta": 26.876,
-   "seg": 3,
-   "frase": 6
-  },
-  {
-   "w": "cierra",
-   "desde": 26.889,
-   "hasta": 27.199,
-   "seg": 3,
-   "frase": 6
   },
   {
    "w": "el",
-   "desde": 27.211,
-   "hasta": 27.34,
+   "desde": 17.953,
+   "hasta": 18.056,
    "seg": 3,
-   "frase": 6
+   "frase": 5
   },
   {
    "w": "tres",
-   "desde": 27.353,
-   "hasta": 27.585,
+   "desde": 18.069,
+   "hasta": 18.288,
    "seg": 3,
-   "frase": 6
+   "frase": 5
   },
   {
    "w": "de",
-   "desde": 27.598,
-   "hasta": 27.675,
+   "desde": 18.301,
+   "hasta": 18.379,
    "seg": 3,
-   "frase": 6
-  },
-  {
-   "w": "enero",
-   "desde": 27.688,
-   "hasta": 27.985,
-   "seg": 3,
-   "frase": 6
-  },
-  {
-   "w": "a",
-   "desde": 27.998,
-   "hasta": 28.058,
-   "seg": 3,
-   "frase": 6
-  },
-  {
-   "w": "medianoche.",
-   "desde": 28.058,
-   "hasta": 29.258,
-   "seg": 3,
-   "frase": 6
-  },
-  {
-   "w": "Es",
-   "desde": 30.069,
-   "hasta": 30.298,
-   "seg": 4,
-   "frase": 7
-  },
-  {
-   "w": "la",
-   "desde": 30.311,
-   "hasta": 30.426,
-   "seg": 4,
-   "frase": 7
-  },
-  {
-   "w": "forma",
-   "desde": 30.438,
-   "hasta": 30.745,
-   "seg": 4,
-   "frase": 7
-  },
-  {
-   "w": "de",
-   "desde": 30.757,
-   "hasta": 30.834,
-   "seg": 4,
-   "frase": 7
-  },
-  {
-   "w": "abrir",
-   "desde": 30.847,
-   "hasta": 31.076,
-   "seg": 4,
-   "frase": 7
-  },
-  {
-   "w": "la",
-   "desde": 31.089,
-   "hasta": 31.178,
-   "seg": 4,
-   "frase": 7
-  },
-  {
-   "w": "temporada.",
-   "desde": 31.191,
-   "hasta": 32.391,
-   "seg": 4,
-   "frase": 7
-  },
-  {
-   "w": "Busca",
-   "desde": 33.174,
-   "hasta": 33.656,
-   "seg": 5,
-   "frase": 8
-  },
-  {
-   "w": "pareja",
-   "desde": 33.669,
-   "hasta": 34.085,
-   "seg": 5,
-   "frase": 8
-  },
-  {
-   "w": "esta",
-   "desde": 34.099,
-   "hasta": 34.32,
-   "seg": 5,
-   "frase": 8
-  },
-  {
-   "w": "semana,",
-   "desde": 34.333,
-   "hasta": 34.789,
-   "seg": 5,
-   "frase": 8
-  },
-  {
-   "w": "elige",
-   "desde": 35.088,
-   "hasta": 35.453,
-   "seg": 5,
-   "frase": 8
-  },
-  {
-   "w": "categoría",
-   "desde": 35.466,
-   "hasta": 36.013,
-   "seg": 5,
-   "frase": 8
-  },
-  {
-   "w": "y",
-   "desde": 36.026,
-   "hasta": 36.104,
-   "seg": 5,
-   "frase": 8
-  },
-  {
-   "w": "apúntate",
-   "desde": 36.117,
-   "hasta": 36.638,
-   "seg": 5,
-   "frase": 8
-  },
-  {
-   "w": "antes",
-   "desde": 36.651,
-   "hasta": 36.937,
-   "seg": 5,
-   "frase": 8
-  },
-  {
-   "w": "del",
-   "desde": 36.95,
-   "hasta": 37.093,
-   "seg": 5,
-   "frase": 8
-  },
-  {
-   "w": "tres",
-   "desde": 37.106,
-   "hasta": 37.315,
-   "seg": 5,
-   "frase": 8
-  },
-  {
-   "w": "de",
-   "desde": 37.328,
-   "hasta": 37.406,
-   "seg": 5,
-   "frase": 8
+   "frase": 5
   },
   {
    "w": "enero.",
-   "desde": 37.419,
-   "hasta": 38.619,
-   "seg": 5,
-   "frase": 8
+   "desde": 18.391,
+   "hasta": 19.591,
+   "seg": 3,
+   "frase": 5
   },
   {
-   "w": "Todos",
-   "desde": 39.16,
-   "hasta": 39.539,
-   "seg": 6,
-   "frase": 9
-  },
-  {
-   "w": "los",
-   "desde": 39.551,
-   "hasta": 39.69,
-   "seg": 6,
-   "frase": 9
-  },
-  {
-   "w": "detalles,",
-   "desde": 39.703,
-   "hasta": 40.271,
-   "seg": 6,
-   "frase": 9
-  },
-  {
-   "w": "en",
-   "desde": 40.498,
-   "hasta": 40.599,
-   "seg": 6,
-   "frase": 9
+   "w": "Abre",
+   "desde": 20.164,
+   "hasta": 20.47,
+   "seg": 4,
+   "frase": 6
   },
   {
    "w": "la",
-   "desde": 40.612,
-   "hasta": 40.7,
+   "desde": 20.483,
+   "hasta": 20.598,
+   "seg": 4,
+   "frase": 6
+  },
+  {
+   "w": "temporada.",
+   "desde": 20.61,
+   "hasta": 21.81,
+   "seg": 4,
+   "frase": 6
+  },
+  {
+   "w": "Busca",
+   "desde": 22.551,
+   "hasta": 23.033,
+   "seg": 5,
+   "frase": 7
+  },
+  {
+   "w": "pareja",
+   "desde": 23.046,
+   "hasta": 23.449,
+   "seg": 5,
+   "frase": 7
+  },
+  {
+   "w": "ya.",
+   "desde": 23.462,
+   "hasta": 24.662,
+   "seg": 5,
+   "frase": 7
+  },
+  {
+   "w": "En",
+   "desde": 26.076,
+   "hasta": 26.215,
    "seg": 6,
-   "frase": 9
+   "frase": 8
+  },
+  {
+   "w": "la",
+   "desde": 26.227,
+   "hasta": 26.328,
+   "seg": 6,
+   "frase": 8
   },
   {
    "w": "web.",
-   "desde": 40.713,
-   "hasta": 41.913,
+   "desde": 26.341,
+   "hasta": 27.541,
    "seg": 6,
-   "frase": 9
+   "frase": 8
   }
  ]
 }

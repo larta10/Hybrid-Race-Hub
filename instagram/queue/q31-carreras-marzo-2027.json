@@ -1,0 +1,102 @@
+{
+  "id": "q31-carreras-marzo-2027",
+  "version": 2,
+  "fecha": "2027-01-20",
+  "hora": "19:00",
+  "tipo": "calendario",
+  "pilar": "comunidad",
+  "duracion_objetivo": 25,
+  "gancho": "Carreras híbridas en *marzo*",
+  "escenas": [
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [],
+      "foto": {
+        "plano": "sendero-competicion-medio"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "6 mar · DEKA Toledo",
+        "13 mar · HURBAX Santander"
+      ],
+      "foto": {
+        "plano": "saco-hombros-pabellon-cerrado"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "17-21 mar · HYROX Madrid",
+        "20 mar · DEKA Barcelona"
+      ],
+      "foto": {
+        "plano": "remo-pabellon-hyrox-medio"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "Y más en el calendario"
+      ],
+      "foto": {
+        "plano": "sendero-competicion-medio"
+      }
+    }
+  ],
+  "conclusion": [
+    "Marzo viene",
+    "*fuerte*"
+  ],
+  "aplicacion": [
+    "Elige la que te pille cerca",
+    "Cuenta las semanas que quedan",
+    "Mira cuándo cierra la inscripción"
+  ],
+  "narracion": {
+    "escenas": [
+      "Marzo, mes de competir.",
+      "El seis, DEKA en Toledo. El trece, HURBAX en Santander.",
+      "Del diecisiete al veintiuno, HYROX Madrid. El veinte, DEKA Barcelona.",
+      "Y más pruebas en el calendario."
+    ],
+    "conclusion": "Marzo viene fuerte.",
+    "aplicacion": "Elige la tuya y cuenta las semanas.",
+    "cierre": "Todo, en la web."
+  },
+  "foto_final": {
+    "plano": "remo-pabellon-hyrox-cerrado"
+  },
+  "tarjeta_final": {
+    "titulo": "Toda la info",
+    "lineas": [
+      "hybridracehub.com/calendario/2027/marzo",
+      "(enlace en la bio)"
+    ]
+  },
+  "musica": "auto",
+  "portada_segundo": 0.8,
+  "caption": "Carreras híbridas en marzo de 2027:\n\n6 de marzo: DEKA Toledo.\n13 de marzo: HURBAX Santander.\n17-21 de marzo: HYROX Madrid (IFEMA).\n20 de marzo: DEKA Barcelona Primavera.\n\nY más pruebas en el calendario del mes, con fecha, precio y enlace a la inscripción.\n\n¿A cuál vas?\n\nTodas las carreras de marzo: hybridracehub.com/calendario/2027/marzo (enlace en la bio).",
+  "hashtags": [
+    "#carrerashibridas",
+    "#calendariohibrido",
+    "#hyrox",
+    "#deka"
+  ],
+  "url_destino": "/calendario/2027/marzo",
+  "referencias": [],
+  "qa_ok": false
+}

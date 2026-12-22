@@ -1,0 +1,100 @@
+{
+  "id": "q04-primera-hyrox-errores",
+  "version": 2,
+  "fecha": "2026-12-24",
+  "hora": "19:00",
+  "tipo": "tecnica",
+  "pilar": "errores",
+  "duracion_objetivo": 25,
+  "gancho": "Tres errores de tu *primera* HYROX",
+  "escenas": [
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [],
+      "foto": {
+        "plano": "salida-carrera-pabellon-abierto"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "1 · Salir a tope"
+      ],
+      "foto": {
+        "plano": "salida-carrera-pabellon-cerrado"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "2 · Estrenar material"
+      ],
+      "foto": {
+        "plano": "zancadas-saco-estocolmo-medio"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "3 · Parar en las estaciones"
+      ],
+      "foto": {
+        "plano": "zancadas-saco-estocolmo-cerrado"
+      }
+    }
+  ],
+  "conclusion": [
+    "Empieza lento,",
+    "acaba *fuerte*"
+  ],
+  "aplicacion": [
+    "Primer km a ritmo cómodo",
+    "Nada nuevo el día de la carrera",
+    "Despacio, pero sin parar"
+  ],
+  "narracion": {
+    "escenas": [
+      "Tres errores típicos en tu primera HYROX.",
+      "Uno: salir a tope el primer kilómetro.",
+      "Dos: estrenar zapatillas o desayuno ese día.",
+      "Tres: pararte a mitad de estación. Mejor despacio, pero sin parar."
+    ],
+    "conclusion": "Empieza lento, acaba fuerte.",
+    "aplicacion": "Prueba todo antes en un entreno.",
+    "cierre": "Guárdalo."
+  },
+  "foto_final": {
+    "plano": "pareja-carrera-pabellon-medio"
+  },
+  "tarjeta_final": {
+    "titulo": "Guárdalo",
+    "lineas": [
+      "hybridracehub.com/blog/carreras-hibridas-principiantes-primera-prueba",
+      "(enlace en la bio)"
+    ]
+  },
+  "musica": "auto",
+  "portada_segundo": 0.8,
+  "caption": "Tres errores que se repiten en la primera HYROX:\n\n1. Salir a tope en el primer kilómetro. Quedan siete y ocho estaciones: el primero, a un ritmo que podrías mantener toda la carrera.\n2. Estrenar zapatillas, ropa o desayuno el día de la prueba. Todo, probado antes en un entreno.\n3. Pararte a mitad de estación. Mejor despacio pero sin parar que a tope y con pausas largas.\n\n¿Cuál fue tu error en la primera?\n\nGuía para tu primera carrera híbrida: hybridracehub.com/blog/carreras-hibridas-principiantes-primera-prueba (enlace en la bio).",
+  "hashtags": [
+    "#hyrox",
+    "#primerahyrox",
+    "#carrerashibridas",
+    "#entrenamientohibrido"
+  ],
+  "url_destino": "/blog/carreras-hibridas-principiantes-primera-prueba",
+  "referencias": [],
+  "qa_ok": false
+}

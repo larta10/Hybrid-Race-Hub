@@ -4,7 +4,7 @@
   "hora": "19:00",
   "tipo": "calendario",
   "pilar": "comunidad",
-  "duracion_objetivo": 28,
+  "duracion_objetivo": 25,
   "gancho": "La *primera* prueba de 2027",
   "escenas": [
     {
@@ -12,43 +12,9 @@
       "clip": {
         "sin_clip": true
       },
-      "ilustracion": {
-        "clave": "salida"
-      },
-      "texto": []
-    },
-    {
-      "duracion": 4,
-      "clip": {
-        "sin_clip": true
-      },
-      "ilustracion": {
-        "clave": "box-gym"
-      },
-      "texto": [
-        "ATHX by HYPRO",
-        "9 de enero · Móstoles"
-      ]
-    },
-    {
-      "duracion": 4,
-      "clip": {
-        "sin_clip": true
-      },
-      "ilustracion": {
-        "clave": "skierg"
-      },
-      "texto": [
-        "Fuerza · Resistencia · Metcon"
-      ],
-      "grafica": {
-        "tipo": "contador",
-        "titulo": "Por pareja",
-        "etiqueta": "dato",
-        "fuente": "hypro.es/athx2027",
-        "valor": 60,
-        "unidad": "€",
-        "texto": "Parejas masculinas, femeninas y mixtas. Categorías ATHX y ATHX PRO."
+      "texto": [],
+      "foto": {
+        "plano": "remo-pabellon-hyrox-medio"
       }
     },
     {
@@ -56,13 +22,45 @@
       "clip": {
         "sin_clip": true
       },
-      "ilustracion": {
-        "clave": "calendario-mesa"
+      "texto": [
+        "ATHX by HYPRO",
+        "9 de enero · Móstoles"
+      ],
+      "foto": {
+        "plano": "bici-aire-competicion-medio"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [],
+      "grafica": {
+        "tipo": "contador",
+        "titulo": "Por pareja",
+        "etiqueta": "dato",
+        "fuente": "hypro.es/athx2027",
+        "valor": 60,
+        "unidad": "€",
+        "texto": "Fuerza, resistencia y metcon. Parejas masculinas, femeninas y mixtas."
+      },
+      "foto": {
+        "plano": "saco-hombros-pabellon-medio"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
       },
       "texto": [
         "Inscripción hasta el 3 de enero",
         "a las 23:59"
-      ]
+      ],
+      "foto": {
+        "plano": "zancadas-saco-competicion-medio"
+      }
     }
   ],
   "conclusion": [
@@ -76,17 +74,14 @@
   ],
   "narracion": {
     "escenas": [
-      "La primera prueba híbrida de dos mil veintisiete ya tiene fecha.",
-      "ATHX by HYPRO. Nueve de enero, en Móstoles, en el HYPRO Hybrid Club.",
-      "Se compite en parejas. Tres bloques: fuerza, resistencia con tres kilómetros y esquí, y un metcon final. Sesenta euros por pareja.",
-      "Ojo, que la inscripción cierra el tres de enero a medianoche."
+      "Primera prueba híbrida de dos mil veintisiete.",
+      "ATHX by HYPRO. Nueve de enero, Móstoles.",
+      "En parejas: fuerza, resistencia y metcon. Sesenta euros.",
+      "Inscripción hasta el tres de enero."
     ],
-    "conclusion": "Es la forma de abrir la temporada.",
-    "aplicacion": "Busca pareja esta semana, elige categoría y apúntate antes del tres de enero.",
-    "cierre": "Todos los detalles, en la web."
-  },
-  "ilustracion_final": {
-    "clave": "parejas"
+    "conclusion": "Abre la temporada.",
+    "aplicacion": "Busca pareja ya.",
+    "cierre": "En la web."
   },
   "tarjeta_final": {
     "titulo": "Toda la info",
@@ -107,5 +102,16 @@
   ],
   "url_destino": "/carreras/athx-by-hypro-mostoles-2027",
   "referencias": [],
-  "qa_ok": false
+  "qa_ok": false,
+  "version": 2,
+  "foto_final": {
+    "plano": "remo-pabellon-hyrox-cerrado"
+  },
+  "requiere_metraje": false,
+  "publicado": {
+    "fecha": "2026-12-22",
+    "ig_media_id": "17919570027588474",
+    "permalink": "https://www.instagram.com/reel/DhQyBMVwKTj/",
+    "modo": "manual"
+  }
 }

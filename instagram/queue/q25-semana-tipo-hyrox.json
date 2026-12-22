@@ -1,0 +1,100 @@
+{
+  "id": "q25-semana-tipo-hyrox",
+  "version": 2,
+  "fecha": "2027-01-14",
+  "hora": "19:00",
+  "tipo": "tecnica",
+  "pilar": "entrenamiento",
+  "duracion_objetivo": 25,
+  "gancho": "Tu semana para *HYROX*",
+  "escenas": [
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [],
+      "foto": {
+        "plano": "pareja-carrera-pabellon-medio"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "3 días de carrera"
+      ],
+      "foto": {
+        "plano": "bici-aire-competicion-medio"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "2 de fuerza"
+      ],
+      "foto": {
+        "plano": "zancadas-saco-estocolmo-medio"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "1 de estaciones"
+      ],
+      "foto": {
+        "plano": "remo-campeonato-medio"
+      }
+    }
+  ],
+  "conclusion": [
+    "Constancia antes",
+    "que *volumen*"
+  ],
+  "aplicacion": [
+    "Tres de carrera, uno de series",
+    "Dos de fuerza",
+    "Uno de estaciones con carrera"
+  ],
+  "narracion": {
+    "escenas": [
+      "¿Cómo organizas la semana si preparas una HYROX?",
+      "Tres días de carrera: dos suaves y uno de series.",
+      "Dos días de fuerza, lejos de las series.",
+      "Y uno de estaciones encadenadas con carrera."
+    ],
+    "conclusion": "Constancia antes que volumen.",
+    "aplicacion": "Ajusta el volumen a tu nivel.",
+    "cierre": "Está en la web."
+  },
+  "foto_final": {
+    "plano": "pareja-carrera-pabellon-medio"
+  },
+  "tarjeta_final": {
+    "titulo": "Guárdalo",
+    "lineas": [
+      "hybridracehub.com/plan-entrenamiento-hyrox",
+      "(enlace en la bio)"
+    ]
+  },
+  "musica": "auto",
+  "portada_segundo": 0.8,
+  "caption": "Una semana tipo para preparar HYROX (ajústala a tu nivel):\n\n• 3 días de carrera: 2 suaves y 1 de series.\n• 2 días de fuerza, lejos del día de series.\n• 1 día de estaciones encadenadas con tramos de carrera.\n• Al menos un día de descanso de verdad.\n\nSi empiezas de cero, mejor 3-4 días bien hechos que 6 a medias. El plan gratis te lo ajusta a tu fecha y a los días que tienes.\n\n¿Cuántos días entrenas?\n\nPlan de entrenamiento gratis hasta tu fecha: hybridracehub.com/plan-entrenamiento-hyrox (enlace en la bio).",
+  "hashtags": [
+    "#hyrox",
+    "#entrenamientohibrido",
+    "#planhyrox",
+    "#hyroxespaña"
+  ],
+  "url_destino": "/plan-entrenamiento-hyrox",
+  "referencias": [],
+  "qa_ok": false
+}

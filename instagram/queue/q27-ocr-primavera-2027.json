@@ -1,0 +1,102 @@
+{
+  "id": "q27-ocr-primavera-2027",
+  "version": 2,
+  "fecha": "2027-01-16",
+  "hora": "19:00",
+  "tipo": "calendario",
+  "pilar": "ocr",
+  "duracion_objetivo": 25,
+  "gancho": "OCR en *primavera*",
+  "escenas": [
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [],
+      "foto": {
+        "plano": "ocr-barro-salida-cerrado"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "21 feb · Medieval Xtreme, Polop",
+        "3 abr · Skull, Tabernas"
+      ],
+      "foto": {
+        "plano": "ocr-barro-arrastre-medio"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "10 abr · Survivor, Alicante",
+        "18 abr · Desafío de Guerreros, Valencia"
+      ],
+      "foto": {
+        "plano": "ocr-barro-arrastre-cerrado"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "8-9 may · Spartan, Madrid"
+      ],
+      "foto": {
+        "plano": "ocr-barro-salida-medio"
+      }
+    }
+  ],
+  "conclusion": [
+    "Toca",
+    "*mancharse*"
+  ],
+  "aplicacion": [
+    "Elige tu prueba",
+    "Entrena agarre y monte",
+    "Mira el precio anticipado"
+  ],
+  "narracion": {
+    "escenas": [
+      "Temporada de barro: apunta.",
+      "Febrero, Polop. Abril, Tabernas.",
+      "Después, Alicante y Valencia.",
+      "Y en mayo, Spartan en Madrid."
+    ],
+    "conclusion": "Toca mancharse.",
+    "aplicacion": "Elige una y entrena el agarre.",
+    "cierre": "Todo, en la web."
+  },
+  "foto_final": {
+    "plano": "sendero-competicion-medio"
+  },
+  "tarjeta_final": {
+    "titulo": "Toda la info",
+    "lineas": [
+      "hybridracehub.com/calendario/ocr",
+      "(enlace en la bio)"
+    ]
+  },
+  "musica": "auto",
+  "portada_segundo": 0.8,
+  "caption": "Carreras de obstáculos de 2027 con fecha:\n\n21 de febrero: Medieval Xtreme Race, Polop.\n3 de abril: Skull MiniHollywood, Tabernas.\n10 de abril: Survivor Race Alicante.\n18 de abril: Desafío de Guerreros Valencia.\n8 y 9 de mayo: Spartan Race Madrid (San Agustín del Guadalix).\n\nY más en el calendario de OCR, con precio y enlace a la inscripción.\n\n¿Cuál es tu primera OCR del año?\n\nTodas las carreras de obstáculos con fecha: hybridracehub.com/calendario/ocr (enlace en la bio).",
+  "hashtags": [
+    "#ocr",
+    "#carrerasdeobstaculos",
+    "#spartanrace",
+    "#ocrspain"
+  ],
+  "url_destino": "/calendario/ocr",
+  "referencias": [],
+  "qa_ok": false
+}

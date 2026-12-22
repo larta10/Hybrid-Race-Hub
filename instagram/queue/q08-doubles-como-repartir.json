@@ -1,0 +1,100 @@
+{
+  "id": "q08-doubles-como-repartir",
+  "version": 2,
+  "fecha": "2026-12-28",
+  "hora": "19:00",
+  "tipo": "tecnica",
+  "pilar": "estaciones",
+  "duracion_objetivo": 25,
+  "gancho": "En Doubles, *reparte* con cabeza",
+  "escenas": [
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [],
+      "foto": {
+        "plano": "pareja-carrera-pabellon-medio"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "Los 8 km, juntos"
+      ],
+      "foto": {
+        "plano": "salida-carrera-pabellon-abierto"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "Las estaciones, repartidas"
+      ],
+      "foto": {
+        "plano": "zancadas-saco-estocolmo-medio"
+      }
+    },
+    {
+      "duracion": 4,
+      "clip": {
+        "sin_clip": true
+      },
+      "texto": [
+        "Cambios cortos y frecuentes"
+      ],
+      "foto": {
+        "plano": "remo-campeonato-medio"
+      }
+    }
+  ],
+  "conclusion": [
+    "Reparte el trabajo,",
+    "corred *juntos*"
+  ],
+  "aplicacion": [
+    "Corred juntos los 8 km",
+    "Cambios cortos en cada estación",
+    "Pactad los relevos antes"
+  ],
+  "narracion": {
+    "escenas": [
+      "En HYROX Doubles no se trata de ir a medias.",
+      "Los ocho kilómetros se corren juntos.",
+      "Las estaciones os las repartís como queráis.",
+      "Cambios cortos y frecuentes: el que descansa, recupera de verdad."
+    ],
+    "conclusion": "Reparte con cabeza.",
+    "aplicacion": "Pactad los relevos antes de salir.",
+    "cierre": "Guárdalo."
+  },
+  "foto_final": {
+    "plano": "pareja-carrera-pabellon-medio"
+  },
+  "tarjeta_final": {
+    "titulo": "Guárdalo",
+    "lineas": [
+      "hybridracehub.com/plan-entrenamiento-hyrox/dobles",
+      "(enlace en la bio)"
+    ]
+  },
+  "musica": "auto",
+  "portada_segundo": 0.8,
+  "caption": "En HYROX Doubles corréis juntos los 8 km y os repartís como queráis el trabajo de las 8 estaciones: mientras uno trabaja, el otro descansa.\n\nLo que mejor suele funcionar: cambios cortos y frecuentes (por ejemplo, cada 10-15 repeticiones o cada largo de trineo), para que el que descansa recupere de verdad, y pactar los relevos antes de la salida. Si uno va mejor en una estación, que haga más ahí.\n\n¿Con quién harías Doubles?\n\nPlan gratis para preparar HYROX Doubles: hybridracehub.com/plan-entrenamiento-hyrox/dobles (enlace en la bio).",
+  "hashtags": [
+    "#hyroxdoubles",
+    "#hyrox",
+    "#entrenamientohibrido",
+    "#hyroxespaña"
+  ],
+  "url_destino": "/plan-entrenamiento-hyrox/dobles",
+  "referencias": [],
+  "qa_ok": false
+}
