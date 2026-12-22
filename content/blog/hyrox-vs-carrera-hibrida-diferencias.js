@@ -10,7 +10,6 @@ const article = {
   category: "Guías",
   date: "2026-10-27",
   updated: "2026-12-22",
-  cover: "https://images.unsplash.com/photo-1741562238447-d7c44397f7e0?w=1200&q=80",
   imageAlt: "Corredores con camiseta negra recorriendo el pasillo de un pabellón durante una competición híbrida",
   excerpt: "HYROX es una carrera híbrida, pero no todas las carreras híbridas son HYROX. Te explicamos qué tienen en común y en qué se diferencian HYROX, DEKA, Hyatlón, HURBAX, Hybrid Day, Spartan y el resto de carreras de obstáculos.",
   description: "HYROX es una carrera híbrida, pero no la única. Diferencias con Spartan, HURBAX, Hyatlón, Hybrid Day, DEKA y OCR, y cuál te conviene según tu perfil.",

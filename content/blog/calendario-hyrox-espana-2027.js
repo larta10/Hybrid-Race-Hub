@@ -14,7 +14,7 @@ const article = {
   date: "2026-10-27",
   updated: "2026-12-21",
   racesFilter: { modalidadId: "solo-por-nombre", name: "^HYROX" },
-  cover: "https://images.unsplash.com/photo-1757147517580-90c214fc28f3?w=1200&q=80",
+
   imageAlt: "Público tras las vallas viendo pasar a una atleta durante una competición HYROX en un gran pabellón de hierro y cristal",
   excerpt: "Las fechas de HYROX en España en 2027 (Bilbao, Madrid y Málaga), qué pasa con Barcelona y Valencia, qué categoría elegir, cuánto cuesta y qué alternativas con el mismo formato tienes.",
   description: "HYROX España 2027: Bilbao (5-7 feb), Madrid (17-21 mar) y Málaga (15-18 abr). Qué pasa con Barcelona y Valencia, categorías, inscripción y alternativas.",
