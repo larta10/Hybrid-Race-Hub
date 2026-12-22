@@ -1,0 +1,80 @@
+name: Voz castellana (Chatterbox, prueba manual)
+
+# Clona la voz de Pablo con Chatterbox Multilingual (es) en CPU y la compara con Álvaro (edge-tts) usando
+# faster-whisper: WER < 5 %, sin seseo y HYROX / SkiErg / DEKA / ATHX bien dichos (video/scripts/voz_comparar.py).
+#
+# La grabación de referencia NO está en el repositorio (.gitignore: instagram/reels/voz-referencia.*): se baja del
+# bucket PRIVADO de Supabase «privado-voz» con la clave de servicio, solo dentro de esta ejecución, y no se publica.
+# El repositorio es público: las muestras con la voz clonada NO van como artefacto (cualquiera con cuenta de GitHub
+# podría bajarlas). Se suben al mismo bucket privado (privado-voz/pruebas/<run>/); el artefacto solo lleva el JSON.
+# No cambia la voz de los Reels: eso se hace a mano en instagram/reels/voz.json si gana y suena bien.
+on:
+  workflow_dispatch:
+    inputs:
+      archivo:
+        description: "Nombre de la grabación en el bucket privado-voz"
+        type: string
+        default: "voz-referencia.wav"
+
+permissions:
+  contents: read
+
+jobs:
+  comparar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Instalar Chatterbox (CPU), edge-tts y faster-whisper
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q chatterbox-tts edge-tts faster-whisper
+
+      - name: Grabación de referencia (bucket privado)
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          ARCHIVO: ${{ inputs.archivo }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/ref"
+          code=$(curl -s -o "$RUNNER_TEMP/ref/original" -w "%{http_code}" \
+            -H "Authorization: Bearer $SUPABASE_SERVICE_ROLE_KEY" -H "apikey: $SUPABASE_SERVICE_ROLE_KEY" \
+            "$SUPABASE_URL/storage/v1/object/authenticated/privado-voz/$ARCHIVO")
+          [ "$code" = "200" ] || { echo "::error::No está la grabación en privado-voz/$ARCHIVO (HTTP $code). Súbela desde el panel de Supabase."; exit 1; }
+          ffmpeg -hide_banner -loglevel error -y -i "$RUNNER_TEMP/ref/original" -ac 1 -ar 24000 -t 20 "$RUNNER_TEMP/ref/voz-referencia.wav"
+          rm "$RUNNER_TEMP/ref/original"
+
+      - name: Generar y comparar
+        run: python -I video/scripts/voz_comparar.py --referencia "$RUNNER_TEMP/ref/voz-referencia.wav" --salida voz-prueba
+
+      - name: Borrar la grabación del runner
+        if: always()
+        run: rm -rf "$RUNNER_TEMP/ref"
+
+      - name: Muestras al bucket privado
+        if: always()
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: |
+          [ -d voz-prueba ] || exit 0
+          for f in voz-prueba/*; do
+            curl -s -o /dev/null -w "$(basename "$f") %{http_code}\n" -X POST \
+              -H "Authorization: Bearer $SUPABASE_SERVICE_ROLE_KEY" -H "apikey: $SUPABASE_SERVICE_ROLE_KEY" -H "x-upsert: true" \
+              --data-binary "@$f" "$SUPABASE_URL/storage/v1/object/privado-voz/pruebas/${{ github.run_id }}/$(basename "$f")"
+          done
+
+      - name: Resultado (solo texto)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: voz-resultado
+          path: voz-prueba/resultado.json
+          retention-days: 7
+          if-no-files-found: ignore
