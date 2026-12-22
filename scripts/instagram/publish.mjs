@@ -34,8 +34,11 @@ const addDays = (iso, n) => {
 const madridHour = (d = new Date()) => Number(new Intl.DateTimeFormat("en-GB", { timeZone: "Europe/Madrid", hour: "2-digit", hour12: false }).format(d));
 const weekday = (iso) => new Date(`${iso}T12:00:00Z`).getUTCDay(); // 0 = domingo
 
-// IG_DATE simula otro día, solo en pruebas (DRY_RUN): en real siempre manda la fecha de hoy
-const TODAY = (DRY_RUN && process.env.IG_DATE) || madridISO();
+// IG_DATE simula otro día, solo en pruebas (DRY_RUN): en real siempre manda la fecha de hoy.
+// El cron de GitHub llega a ir con 3-6 h de retraso: una ejecución programada que cae entre las 0:00 y las 5:59 de
+// Madrid es la del hueco de las 19:00 del día anterior (si ese día ya se publicó, no hace nada).
+const TARDE = !DRY_RUN && process.env.GITHUB_EVENT_NAME === "schedule" && madridHour() < 6;
+const TODAY = (DRY_RUN && process.env.IG_DATE) || (TARDE ? addDays(madridISO(), -1) : madridISO());
 const DOW = weekday(TODAY);
 const FIRST_SATURDAY = DOW === 6 && Number(TODAY.slice(8, 10)) <= 7;
 const PILAR_DEL_DIA = FIRST_SATURDAY ? "producto" : ["comunidad", "calendario", "estaciones", "entrenamiento", "errores", "ocr", "nutricion"][DOW];
@@ -288,7 +291,8 @@ async function main() {
   if (!DRY_RUN) console.log(`Token ${mask(process.env.IG_ACCESS_TOKEN)} · cuenta ${process.env.IG_USER_ID || "(sin IG_USER_ID)"}`);
 
   // Dos cron (17:00 y 18:00 UTC) cubren las 19:00 de Madrid en invierno y en verano: el que llega antes de hora no hace nada
-  if (!DRY_RUN && process.env.GITHUB_EVENT_NAME === "schedule" && madridHour() < 19) {
+  if (TARDE) console.log(`Ejecución con retraso (${madridHour()}:xx en Madrid): se publica el hueco del ${TODAY}.`);
+  else if (!DRY_RUN && process.env.GITHUB_EVENT_NAME === "schedule" && madridHour() < 19) {
     console.log(`Son las ${madridHour()}:xx en Madrid: se publica a partir de las 19:00. Nada que hacer en esta ejecución.`);
     return;
   }

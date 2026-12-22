@@ -7,6 +7,11 @@ on:
     # que ya hay publicación ese día (publish.mjs).
     - cron: "0 17 * * *"
     - cron: "0 18 * * *"
+    # El cron de GitHub se retrasa a menudo varias horas: más intentos para que alguno caiga entre las 19:00 y las
+    # 5:59 de Madrid (publish.mjs publica una sola vez por día; de 0:00 a 5:59 cuenta como el día anterior)
+    - cron: "0 19 * * *"
+    - cron: "0 20 * * *"
+    - cron: "30 21 * * *"
   workflow_dispatch:
     inputs:
       dry_run:
