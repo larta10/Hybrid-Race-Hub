@@ -4,7 +4,6 @@
 import Head from "next/head";
 import PageShell, { Breadcrumbs } from "../../../components/PageShell";
 import RaceList from "../../../components/RaceList";
-import Related from "../../../components/Related";
 import { SITE_URL, pageTitle, fitDesc, breadcrumbLd, ROBOTS_INDEX } from "../../../lib/site";
 import { fetchUpcomingRaces, todayISO, seasonLabel, raceEventSchema } from "../../../lib/races-server";
 import { MODALITY_BY_SLUG, hubModalities } from "../../../lib/modalities";
@@ -25,7 +24,7 @@ export async function getStaticProps({ params }) {
   const m = MODALITY_BY_SLUG[params.slug];
   if (!m || !hubSlugs(all).includes(params.slug)) return { notFound: true, revalidate: 3600 };
   const races = all.filter(r => m.test(r));
-  const regions = HYBRID_CITIES.map(c => ({ slug: c.slug, en: c.en || `en ${c.name}`, n: races.filter(r => raceMatchesCity(r, c)).length }))
+  const regions = HYBRID_CITIES.map(c => ({ slug: c.slug, name: c.name, en: c.en || `en ${c.name}`, n: races.filter(r => raceMatchesCity(r, c)).length }))
     .filter(c => c.n > 0).sort((a, b) => b.n - a.n);
   const today = todayISO();
   return {
@@ -73,48 +72,17 @@ export default function Hub({ mod, races, regions, season, months, others, gener
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify([breadcrumbLd(crumbs, url), ...events]) }} />
       </Head>
 
-      <article className="guide city-page">
-        <div className="guide-head">
-          <Breadcrumbs items={crumbs} />
-          <p className="section-label">Calendario por modalidad</p>
-          <h1 className="guide-title">{h1}</h1>
-          <p className="guide-updated">{n} carreras con fecha · Actualizado: <time dateTime={generated}>{fechaLarga(generated)}</time></p>
-        </div>
-        <div className="guide-body">
-          <p className="guide-lead">{mod.about}</p>
-          <p>
-            Ahora mismo hay {n} carreras {mod.name} con fecha en nuestro calendario{cities.length ? `, en ${cities.length > 6 ? `${cities.slice(0, 6).join(", ")} y otras` : cities.join(", ")}` : ""}.
-            Cada tarjeta lleva a su ficha, con la sede, el precio publicado, el estado de la inscripción y el enlace a la web oficial.
-          </p>
-          <h2 id="carreras">Próximas carreras {mod.name} con fecha</h2>
-          <RaceList races={races} />
-
-          {regions.length > 0 && (
-            <>
-              <h2 id="por-zona">{mod.name} por zona</h2>
-              <ul className="city-links city-links--inline">
-                {regions.map(r => <li key={r.slug}><a href={`/carreras-hibridas/${r.slug}`}>Carreras híbridas {r.en}<span className="city-count">{r.n} de {mod.name}</span></a></li>)}
-              </ul>
-            </>
-          )}
-          {months.length > 0 && (
-            <>
-              <h2 id="por-mes">{mod.name} por mes</h2>
-              <nav className="month-nav" aria-label="Meses con carreras">
-                {months.map(m => <a key={m.key} href={m.href}>{m.label} ({m.n})</a>)}
-              </nav>
-            </>
-          )}
-
-          <h2 id="preparar">Cómo prepararla</h2>
-          <p>
-            Antes de inscribirte, lee <a href={mod.guide.href}>{mod.guide.label.charAt(0).toLowerCase() + mod.guide.label.slice(1)}</a>.
-            Para el calzado, la guía de <a href={mod.ranking.href}>{mod.ranking.label.toLowerCase()}</a>, y para encontrar box con material,
-            el <Link href="/centros-entrenamiento">directorio de centros por ciudad</Link>.
-          </p>
-
-          <Related title="Otras modalidades" links={others.map(o => ({ href: o.href, label: `${o.label} (${o.n})` }))} />
-        </div>
+      <article className="ctr">
+        <Breadcrumbs items={crumbs} />
+        <h1 className="ctr-h1">{h1}<span className="h1-n"> · {n}</span></h1>
+        <p className="ctr-sub">{mod.about.split(/(?<=\.)\s+/)[0]} <Link href={mod.guide.href}>{mod.guide.label}</Link></p>
+        <RaceList races={races} groupByMonth today={generated} showRegion />
+        <nav className="chip-nav" aria-label="Por zona y otras modalidades">
+          {regions.length > 0 && <><h2 id="por-zona">{mod.name} por zona</h2>
+            <ul>{regions.map(r => <li key={r.slug}><Link href={`/carreras-hibridas/${r.slug}`}>{r.name || r.en}<span>{r.n}</span></Link></li>)}</ul></>}
+          <h2 id="otras">Otras modalidades</h2>
+          <ul>{others.map(o => <li key={o.href}><Link href={o.href}>{o.label}<span>{o.n}</span></Link></li>)}</ul>
+        </nav>
       </article>
     </PageShell>
   );

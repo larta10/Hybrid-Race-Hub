@@ -3,7 +3,6 @@
 import Head from "next/head";
 import PageShell, { Breadcrumbs } from "../../../components/PageShell";
 import RaceList from "../../../components/RaceList";
-import Related from "../../../components/Related";
 import { SITE_URL, pageTitle, fitDesc, breadcrumbLd, ROBOTS_INDEX, ROBOTS_NOINDEX } from "../../../lib/site";
 import { fetchUpcomingRaces, todayISO, raceEventSchema, modalityLabel } from "../../../lib/races-server";
 import { MONTH_SLUGS, MIN_MONTH_RACES, nextMonths } from "../../../lib/calendar-months";
@@ -32,7 +31,7 @@ export async function getStaticProps({ params }) {
   if (key < FIRST_MONTH || key > last) return { notFound: true, revalidate: 3600 };
   const all = await fetchUpcomingRaces();
   const races = all.filter(r => r.fecha_iso.startsWith(key));
-  const regions = HYBRID_CITIES.map(c => ({ slug: c.slug, en: c.en || `en ${c.name}`, kind: c.kind, n: races.filter(r => raceMatchesCity(r, c)).length }))
+  const regions = HYBRID_CITIES.map(c => ({ slug: c.slug, name: c.name, en: c.en || `en ${c.name}`, kind: c.kind, n: races.filter(r => raceMatchesCity(r, c)).length }))
     .filter(c => c.n > 0).sort((a, b) => b.n - a.n);
   const mods = {};
   races.forEach(r => { const k = modalityLabel(r); mods[k] = (mods[k] || 0) + 1; });
@@ -88,70 +87,23 @@ export default function Mes({ year, mes, key, races, regions, mods, past, months
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld) }} />
       </Head>
 
-      <article className="guide city-page">
-        <div className="guide-head">
-          <Breadcrumbs items={crumbs} />
-          <p className="section-label">Calendario por meses</p>
-          <h1 className="guide-title">{h1}</h1>
-          <p className="guide-updated">{n} {n === 1 ? "carrera" : "carreras"} · Actualizado: <time dateTime={generated}>{fechaLarga(generated)}</time></p>
-        </div>
-        <div className="guide-body">
-          <nav className="month-nav" aria-label="Otros meses">
-            {prev && <a href={prev.href}>← {prev.label}</a>}
-            {next && <a href={next.href}>{next.label} →</a>}
-          </nav>
-          {past ? (
-            <p className="guide-lead">Este mes ya ha pasado. Tienes las carreras de los próximos meses en el <Link href="/calendario">calendario</Link>.</p>
-          ) : n ? (
-            <p className="guide-lead">
-              En {label} hay {n} {n === 1 ? "carrera híbrida programada" : "carreras híbridas programadas"} en España
-              {mods.length ? `: ${joinEs(mods.map(([k, c]) => `${c} de ${k}`))}` : ""}.
-              {regions.length ? ` Por zonas, ${joinEs(regions.slice(0, 4).map(r => `${r.n} ${r.en}`))}.` : ""}
-              {" "}Cada tarjeta lleva a la ficha de la carrera, con la inscripción oficial y cómo prepararla.
-            </p>
-          ) : (
-            <p className="guide-lead">
-              Todavía no hay carreras con fecha en {label}. Los organizadores suelen anunciar con pocos meses de margen: vuelve más adelante o mira los meses de alrededor.
-            </p>
-          )}
-          {n > 0 && <h2 id="carreras">Las {n} carreras de {label}</h2>}
-          {n > 0 && <RaceList races={races} />}
-          {n > 0 && (
-            <>
-              <h2 id="elegir">Cómo elegir entre las carreras de {mes}</h2>
-              <p>
-                Si es tu primera, mira primero el formato: una OCR corta o un DEKA FIT duran menos de una hora y se pueden hacer con dos o tres meses
-                de preparación; una HYROX individual o una Spartan Super piden más. Antes de pagar, comprueba en la ficha el estado de la inscripción y
-                la fecha de la última verificación, y confirma en la web oficial el horario de tu categoría, porque las pruebas de varios días reparten
-                a cada grupo en una jornada distinta. Si viajas, las fichas enlazan también a los centros de la ciudad para hacer una última sesión.
-              </p>
-            </>
-          )}
-
-          {regions.length > 0 && (
-            <>
-              <h2 id="por-zona">Por zona</h2>
-              <ul className="city-links city-links--inline">
-                {regions.map(r => <li key={r.slug}><a href={`/carreras-hibridas/${r.slug}`}>Carreras híbridas {r.en}<span className="city-count">{r.n} este mes</span></a></li>)}
-              </ul>
-            </>
-          )}
-
-          <h2 id="meses">Carreras por mes</h2>
-          <nav className="month-nav" aria-label="Calendario por meses">
-            {months.map(m => m.key === key
-              ? <span key={m.key} aria-current="page">{m.label} ({m.n})</span>
-              : <a key={m.key} href={m.href}>{m.label} ({m.n})</a>)}
-          </nav>
-
-          <Related links={[
-            { href: "/calendario", label: "Calendario completo con filtros" },
-            { href: "/blog/calendario-hyrox-espana-2027", label: "Calendario HYROX España 2027" },
-            { href: "/plan-entrenamiento-hyrox", label: "Plan de entrenamiento gratis para tu carrera" },
-            { href: "/que-es-una-carrera-hibrida", label: "Qué es una carrera híbrida" },
-            { href: "/blog/carreras-hibridas-principiantes-primera-prueba", label: "Cómo elegir tu primera carrera" },
-          ]} />
-        </div>
+      <article className="ctr">
+        <Breadcrumbs items={crumbs} />
+        <h1 className="ctr-h1">{h1}{n ? <span className="h1-n"> · {n}</span> : null}</h1>
+        {past
+          ? <p className="ctr-sub">Este mes ya ha pasado. Las próximas carreras están en el <Link href="/calendario">calendario</Link>.</p>
+          : !n && <p className="ctr-sub">Todavía no hay carreras con fecha en {label}.</p>}
+        {n > 0 && <RaceList races={races} today={generated} showRegion />}
+        <nav className="month-nav month-pn" aria-label="Mes anterior y siguiente">
+          {prev && <Link href={prev.href}>← {prev.label}</Link>}
+          {next && <Link href={next.href}>{next.label} →</Link>}
+        </nav>
+        <nav className="chip-nav" aria-label="Por mes y por zona">
+          {regions.length > 0 && <><h2 id="por-zona">Este mes, por zona</h2>
+            <ul>{regions.map(r => <li key={r.slug}><Link href={`/carreras-hibridas/${r.slug}`}>{r.name || r.en}<span>{r.n}</span></Link></li>)}</ul></>}
+          <h2 id="meses">Otros meses</h2>
+          <ul>{months.filter(m => m.key !== key && m.n > 0).map(m => <li key={m.key}><Link href={m.href}>{m.label}<span>{m.n}</span></Link></li>)}</ul>
+        </nav>
       </article>
     </PageShell>
   );

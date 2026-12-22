@@ -3,14 +3,12 @@ import Image from "next/image";
 import Link from "next/link";
 import PageShell, { Breadcrumbs } from "../../components/PageShell";
 import ArticleBody from "../../components/blog/ArticleBody";
-import { Toc, ShareButtons, AuthorBox, ArticleCta, ArticleNextSteps, RelatedPosts } from "../../components/blog/ArticleParts";
 import { getAllSlugs } from "../../lib/posts";
 import { prepareArticle } from "../../lib/article-server";
 import { fechaLarga } from "../../lib/dates";
 import { SITE_URL, SITE_NAME, pageTitle, ROBOTS_INDEX } from "../../lib/site";
 import { PODCASTS } from "../../data/podcasts";
 import { fetchUpcomingRaces, todayISO } from "../../lib/races-server";
-import Related from "../../components/Related";
 import { relatedForPost } from "../../lib/related";
 import { HYBRID_CITIES, raceMatchesCity } from "../../lib/hybrid-cities";
 import { hubModalities } from "../../lib/modalities";
@@ -44,7 +42,7 @@ export async function getStaticProps({ params }) {
   return { props: { ...data, races: null, relatedLinks, hub }, revalidate: 86400 };
 }
 
-export default function BlogPost({ post, toc, related, races, relatedLinks = [], hub = null }) {
+export default function BlogPost({ post, related = [], races, relatedLinks = [], hub = null }) {
   const url = `${SITE_URL}/blog/${post.slug}`;
   const crumbs = [
     { name: "Inicio", href: "/" },
@@ -133,14 +131,9 @@ export default function BlogPost({ post, toc, related, races, relatedLinks = [],
           {post.catSlug && <Link href={`/blog/categoria/${post.catSlug}`} className="art-cat">{post.category}</Link>}
           <h1 className="art-h1">{post.h1}</h1>
           <p className="art-byline">
-            Por <Link href="/sobre-nosotros">el equipo de Hybrid Race Hub</Link>
-            <span aria-hidden="true"> · </span>
-            Publicado el <time dateTime={post.date}>{fechaLarga(post.date)}</time>
-            <span aria-hidden="true"> · </span>Actualizado: <time dateTime={post.updated}>{fechaLarga(post.updated)}</time>
-            <span aria-hidden="true"> · </span>
-            {post.readTime} de lectura
+            <Link href="/sobre-nosotros">Hybrid Race Hub</Link>
+            <span aria-hidden="true"> · </span>Actualizado el <time dateTime={post.updated}>{fechaLarga(post.updated)}</time>
           </p>
-          {post.excerpt && <p className="art-lead">{post.excerpt}</p>}
         </header>
 
         {/* Foto de cabecera solo si es una foto real; la imagen generada (título sobre fondo de marca) se usa para redes y tarjetas */}
@@ -155,22 +148,20 @@ export default function BlogPost({ post, toc, related, races, relatedLinks = [],
           </figure>
         )}
 
-        <div className="art-layout">
-          <div className="art-main">
-            <Toc toc={toc} variant="inline" />
-            <ArticleBody html={post.content} faq={post.faq} races={races} hub={hub} pageUrl={url} className="art-body" />
-            <ShareButtons url={url} title={post.h1} />
-            <ArticleCta category={post.category} />
-            <ArticleNextSteps category={post.category} />
-            <Related links={relatedLinks} />
-            <AuthorBox />
-          </div>
-          <aside className="art-side">
-            <Toc toc={toc} variant="side" />
-          </aside>
+        <div className="art-main art-main--solo">
+          <ArticleBody html={post.content} faq={post.faq} races={races} hub={hub} pageUrl={url} className="art-body" />
+          <p className="race2-plan">
+            <span>¿Ya tienes carrera? Plan gratis hasta el día</span>
+            <Link className="btn-line" href="/plan-entrenamiento-hyrox">Ver mi plan</Link>
+          </p>
+          <nav className="chip-nav" aria-label="Sigue por aquí">
+            <h2>Sigue por aquí</h2>
+            <ul>
+              {relatedLinks.map(l => <li key={l.href}><Link href={l.href}>{l.label}</Link></li>)}
+              {related.map(r => <li key={r.slug}><Link href={`/blog/${r.slug}`}>{r.title}</Link></li>)}
+            </ul>
+          </nav>
         </div>
-
-        <RelatedPosts related={related} />
       </div>
     </PageShell>
   );

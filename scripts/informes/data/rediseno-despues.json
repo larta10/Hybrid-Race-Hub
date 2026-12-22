@@ -1,0 +1,106 @@
+[
+ {
+  "path": "/",
+  "pantallas": 3.5,
+  "palabras": 324,
+  "maxS": 6,
+  "maxW": 500,
+  "ok": true
+ },
+ {
+  "path": "/calendario",
+  "pantallas": 8.9,
+  "palabras": 1072,
+  "maxS": 9,
+  "maxW": 1400,
+  "ok": true
+ },
+ {
+  "path": "/centros-entrenamiento",
+  "pantallas": 4.5,
+  "palabras": 374,
+  "maxS": 5,
+  "maxW": 600,
+  "ok": true
+ },
+ {
+  "path": "/plan-entrenamiento-hyrox",
+  "pantallas": 2.9,
+  "palabras": 244,
+  "maxS": 5,
+  "maxW": 700,
+  "ok": true
+ },
+ {
+  "path": "/carreras-hibridas/andalucia",
+  "pantallas": 4.4,
+  "palabras": 387,
+  "maxS": 5,
+  "maxW": 450,
+  "ok": true
+ },
+ {
+  "path": "/carreras/hyrox-madrid-2027",
+  "pantallas": 2.1,
+  "palabras": 145,
+  "maxS": 3.5,
+  "maxW": 300,
+  "ok": true
+ },
+ {
+  "path": "/que-es-una-carrera-hibrida",
+  "pantallas": 10,
+  "palabras": 748,
+  "maxS": null,
+  "maxW": 900,
+  "ok": true
+ },
+ {
+  "path": "/blog/que-es-hurbax",
+  "pantallas": 9.3,
+  "palabras": 844,
+  "maxS": null,
+  "maxW": 900,
+  "ok": true
+ },
+ {
+  "path": "/blog/que-es-el-hyatlon",
+  "pantallas": 9.9,
+  "palabras": 826,
+  "maxS": null,
+  "maxW": 900,
+  "ok": true
+ },
+ {
+  "path": "/blog/hyrox-vs-carrera-hibrida-diferencias",
+  "pantallas": 8.1,
+  "palabras": 836,
+  "maxS": null,
+  "maxW": 900,
+  "ok": true
+ },
+ {
+  "path": "/blog/que-es-hyrox",
+  "pantallas": 9.9,
+  "palabras": 927,
+  "maxS": null,
+  "maxW": 900,
+  "ok": false
+ },
+ {
+  "path": "/blog/carreras-hibridas-principiantes-primera-prueba",
+  "pantallas": 9.9,
+  "palabras": 950,
+  "maxS": null,
+  "maxW": 900,
+  "ok": false
+ },
+ {
+  "path": "/blog/material-hyrox-carreras-obstaculos",
+  "pantallas": 8.2,
+  "palabras": 848,
+  "maxS": null,
+  "maxW": 900,
+  "ok": true
+ }
+]

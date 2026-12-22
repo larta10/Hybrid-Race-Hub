@@ -5,11 +5,9 @@ import Image from "next/image";
 import Link from "next/link";
 const MAIN = [
   { href: "/calendario", label: "Calendario" },
+  { href: "/centros-entrenamiento", label: "Dónde entrenar" },
   { href: "/plan-entrenamiento-hyrox", label: "Plan gratis" },
-  { href: "/centros-entrenamiento", label: "Centros" },
-  { href: "/que-es-una-carrera-hibrida", label: "Guía" },
-  { href: "/blog", label: "Blog" },
-  { href: "/productos", label: "Material" },
+  { href: "/blog", label: "Guías" },
 ];
 const REGIONS = [
   ["madrid", "Madrid"], ["cataluna", "Cataluña"], ["andalucia", "Andalucía"], ["comunidad-valenciana", "C. Valenciana"],
