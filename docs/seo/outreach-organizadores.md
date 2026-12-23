@@ -14,7 +14,7 @@ Objetivo: que las webs oficiales de las carreras enlacen a su ficha en Hybrid Ra
 
 > Hola, equipo de {ORGANIZADOR}:
 >
-> Soy Pablo, de Hybrid Race Hub, un calendario de carreras híbridas y de obstáculos en España. Hemos publicado la ficha de {CARRERA} con la fecha, la sede y el enlace a vuestra inscripción:
+> Te escribo desde Hybrid Race Hub, un calendario de carreras híbridas y de obstáculos en España. Hemos publicado la ficha de {CARRERA} con la fecha, la sede y el enlace a vuestra inscripción:
 > {URL_FICHA}
 >
 > La revisamos con vuestra web el {FECHA_VERIFICACIÓN}. Si algo no está bien (precio, fecha, categorías), decídmelo y lo cambio hoy.
@@ -24,7 +24,7 @@ Objetivo: que las webs oficiales de las carreras enlacen a su ficha en Hybrid Ra
 > Y si tenéis más fechas para 2027, mandádmelas y las publicamos.
 >
 > Un saludo,
-> Pablo · Hybrid Race Hub · hola@hybridracehub.com
+> Equipo de Hybrid Race Hub · hola@hybridracehub.com
 
 **Recordatorio (a los 10 días, solo una vez):**
 
