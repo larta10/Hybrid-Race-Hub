@@ -1,4 +1,5 @@
 import { Resend } from "resend";
+import { SITE_EMAIL } from "../../lib/site";
 
 function esc(s) {
   return String(s ?? "")
@@ -98,7 +99,7 @@ export default async function handler(req, res) {
 
     await resend.emails.send({
       from:     "hola@hybridracehub.com",
-      to:       "pablolartategui@gmail.com",
+      to:       SITE_EMAIL,
       replyTo:  email,
       subject,
       html,

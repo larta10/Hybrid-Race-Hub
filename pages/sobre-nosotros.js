@@ -4,7 +4,7 @@ import { SITE_URL, SITE_NAME, SITE_EMAIL, SITE_INSTAGRAM, ROBOTS_INDEX } from ".
 
 import Link from "next/link";
 const PATH = "/sobre-nosotros";
-const UPDATED = "2026-11-10";
+const UPDATED = "2026-12-23";
 
 export default function SobreNosotros() {
   const url = `${SITE_URL}${PATH}`;
@@ -63,7 +63,7 @@ export default function SobreNosotros() {
           <Breadcrumbs items={[{ name: "Inicio", href: "/" }, { name: "Sobre nosotros" }]} />
           <p className="section-label">Quiénes somos</p>
           <h1 className="guide-title">Sobre Hybrid Race Hub</h1>
-          <p className="guide-updated">Última actualización: <time dateTime={UPDATED}>10 de noviembre de 2026</time></p>
+          <p className="guide-updated">Última actualización: <time dateTime={UPDATED}>23 de diciembre de 2026</time></p>
         </div>
 
         <div className="guide-body">
@@ -74,13 +74,8 @@ export default function SobreNosotros() {
 
           <h2>¿Quién está detrás?</h2>
           <p>
-            [COMPLETAR PABLO: tu nombre y apellido, ciudad, y desde cuándo compites en carreras híbridas.]
-          </p>
-          <p>
-            [COMPLETAR PABLO: tu experiencia real: qué pruebas has hecho (por ejemplo, ediciones de HYROX con categoría y tiempo, Spartan Race con distancia), si entrenas en box o por tu cuenta, y cualquier titulación deportiva que tengas. Solo datos verdaderos y comprobables.]
-          </p>
-          <p>
-            [COMPLETAR PABLO: opcional, una foto tuya compitiendo (súbela a /public/equipo/ y avísame para añadirla) y enlace a tu perfil de Instagram o Strava si es público.]
+            El equipo de Hybrid Race Hub. No organizamos carreras ni vendemos dorsales.
+            Para cualquier consulta, escríbenos a <a href={`mailto:${SITE_EMAIL}`}>{SITE_EMAIL}</a>.
           </p>
 
           <h2>¿Por qué existe esta web?</h2>

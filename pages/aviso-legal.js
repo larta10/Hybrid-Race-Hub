@@ -1,4 +1,4 @@
-/* Aviso legal (LSSI-CE). Solo datos conocidos: falta añadir NIF y domicilio del titular (tarea de Pablo). */
+/* Aviso legal (LSSI-CE). Solo datos conocidos: falta añadir NIF y domicilio del titular. */
 import Head from "next/head";
 import PageShell, { Breadcrumbs } from "../components/PageShell";
 import { SITE_URL, SITE_EMAIL, pageTitle, breadcrumbLd, ROBOTS_INDEX } from "../lib/site";
