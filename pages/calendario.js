@@ -92,6 +92,22 @@ function Chips({ label, options, value, onChange, limit = 0, all = "Todas" }) {
   );
 }
 
+/** Preguntas del calendario con los datos del momento (solo pruebas del año foco) */
+function calendarFaq(races, season) {
+  const list = races.filter(r => (r.fecha_iso || "").startsWith(season));
+  if (!list.length) return [];
+  const top = fn => Object.entries(counts(list, fn)).sort((a, b) => b[1] - a[1]);
+  const [mes, nMes] = top(r => MESES[Number(r.fecha_iso.slice(5, 7)) - 1])[0];
+  const ccaa = top(r => r.comunidad), mods = top(r => modalityLabel(r));
+  const join = l => l.map(([k, n]) => `${k} (${n})`).join(", ");
+  return [
+    { q: `¿Cuántas carreras híbridas hay en España en ${season}?`, a: `Ahora mismo hay ${list.length} pendientes de celebrarse con fecha publicada en ${season}. Por modalidad, las que más tienen son: ${join(mods.slice(0, 4))}. Muchos organizadores anuncian la fecha con pocos meses de margen, así que la lista sigue creciendo.` },
+    { q: "¿En qué mes hay más?", a: `En ${mes}, con ${nMes} pruebas.` },
+    { q: "¿Qué comunidades tienen más carreras?", a: `${join(ccaa.slice(0, 5))}. Hay pruebas en ${ccaa.length} comunidades.` },
+    { q: "¿Cuál elijo si es la primera?", a: "Una con poca carrera y estaciones asequibles: un DEKA MILE, un Hyatlón H4 o H6, o una HYROX en parejas, donde repartes el trabajo de las estaciones." },
+  ];
+}
+
 const counts = (races, fn) => races.reduce((m, r) => { const k = fn(r); if (k) m[k] = (m[k] || 0) + 1; return m; }, {});
 
 export default function Calendario({ races = [], season, today, months = [], hubs = [], regions = [] }) {
@@ -239,6 +255,19 @@ export default function Calendario({ races = [], season, today, months = [], hub
           <ul>{regions.sort((a, b) => b.n - a.n).map(r => <li key={r.slug}><Link href={`/carreras-hibridas/${r.slug}`}>{r.name}<span>{r.n}</span></Link></li>)}
             <li><Link href="/carreras-hibridas">Todas las zonas</Link></li></ul>
         </nav>
+
+        <section className="cal-more seo-text" aria-labelledby="elegir">
+          <h2 id="elegir">Cómo elegir tu carrera híbrida</h2>
+          <ul>
+            <li><strong>Si vienes de correr:</strong> <Link href="/blog/calendario-hyrox-espana-2027">HYROX</Link> o el <Link href="/blog/que-es-el-hyatlon">Hyatlón</Link>. Corres 1 km entre estación y estación, así que tu fondo cuenta mucho.</li>
+            <li><strong>Si vienes del box o del gimnasio:</strong> DEKA o una prueba por parejas, con menos carrera seguida.</li>
+            <li><strong>Si prefieres el monte:</strong> una OCR o una Spartan Sprint, con barro, desnivel y obstáculos.</li>
+            <li><strong>Si quieres algo distinto:</strong> <Link href="/blog/que-es-hurbax">HURBAX</Link>, que se corre por el centro de la ciudad.</li>
+          </ul>
+          <p>Antes de pagar, mira en la ficha el formato, el precio y si la inscripción sigue abierta. Después, el <Link href="/plan-entrenamiento-hyrox">plan de entrenamiento gratis</Link> se ajusta a las semanas que te queden.</p>
+          <h2>Preguntas frecuentes</h2>
+          {calendarFaq(races, season).map(f => <div key={f.q}><h3>{f.q}</h3><p>{f.a}</p></div>)}
+        </section>
       </main>
 
       <SiteFooter />

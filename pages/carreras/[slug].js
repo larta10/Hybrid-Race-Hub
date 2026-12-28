@@ -175,7 +175,12 @@ export default function Ficha({ mapHref = null, race, past, edition = null, team
   ];
   // La plantilla (con fecha, ciudad y precio) manda siempre que quepa en 155; si no, las descripciones de antes
   const fitsTemplate = templated.filter(s => s.replace(/\s+/g, " ").length <= 155);
-  const desc = fitsTemplate.length ? fitDesc(fitsTemplate) : fitDesc([
+  const pastDesc = [
+    `${h1} se celebró: ${when}${enCity}. ${nextEdition ? `Próxima edición: ${nextEdition.nombre}, ${fechaLarga(nextEdition.fecha_iso)}.` : "Web de la prueba y carreras parecidas que ya tienen fecha en el calendario."}`,
+    `${h1} se celebró: ${when}. Web de la prueba y próximas carreras parecidas con fecha.`,
+    `${h1}: edición ya celebrada. Web de la prueba y próximas carreras.`,
+  ];
+  const desc = past ? fitDesc(pastDesc) : fitsTemplate.length ? fitDesc(fitsTemplate) : fitDesc([
     `${h1}: ${when}${race.municipio ? ` en ${race.municipio}` : ""}. ${modalityLabel(race)}${race.formato ? `, ${race.formato.toLowerCase()}` : ""}${price ? `, ${price.toLowerCase()}` : ""}. Inscripción oficial, cómo prepararla y dónde entrenar.`,
     `${h1}: ${when}${race.municipio ? ` en ${race.municipio}` : ""}. Fecha, sede, precio, estado de la inscripción y enlace oficial, y dónde entrenar cerca.`,
     `${h1}, ${when}${race.municipio ? ` en ${race.municipio}` : ""}: sede, formato, precio, estado de la inscripción, enlace oficial, cómo prepararla y dónde entrenar cerca.`,
@@ -191,10 +196,13 @@ export default function Ficha({ mapHref = null, race, past, edition = null, team
     <PageShell activePath="/calendario">
       <Head>
         {/* Plantilla de title (auditoría 12/2026): "{Nombre} {año}: fecha, precio e inscripción", con recortes si no cabe en 60 */}
-        <title>{pageTitle([
+        <title>{pageTitle((past ? [
+          // Edición celebrada: no se promete inscripción ni precio
+          `${h1}: web oficial y próximas carreras`, `${h1}: próximas carreras`, h1,
+        ] : [
           `${h1}: fecha, precio e inscripción`, `${h1}: fecha e inscripción`,
           `${h1}: ${shortDates(race.fecha_iso, race.fecha_fin_iso)} e inscripción`, `${h1}: inscripción`, h1,
-        ].find(t => t.length <= 60) || h1)}</title>
+        ]).find(t => t.length <= 60) || h1)}</title>
         <meta name="description" content={desc} />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <meta name="robots" content={noindex ? ROBOTS_NOINDEX : ROBOTS_INDEX} />
@@ -225,6 +233,7 @@ export default function Ficha({ mapHref = null, race, past, edition = null, team
                   ? <>La próxima: <Link href={`/carreras/${nextEdition.slug}`}>{nextEdition.nombre}</Link>.</>
                   : <>Aún no hay fecha de la siguiente.</>}
               </p>
+              {race.url && !/carrerasocr\.com\/?$/.test(race.url) && <p>¿Buscas resultados o fotos? Los publica la organización, no nosotros: <a href={race.url} target="_blank" rel="nofollow noopener noreferrer">web de la prueba</a>.</p>}
               {similar.length > 0 && <RaceList races={similar.slice(0, 3)} today={today} showRegion />}
             </div>
           )}
