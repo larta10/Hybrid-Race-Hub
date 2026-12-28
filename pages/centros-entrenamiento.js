@@ -126,6 +126,22 @@ export default function CentrosEntrenamiento() {
               onClick={() => { setCcaa(ccaa === k ? "" : k); setGeo(null); if (typeof window !== "undefined") window.scrollTo({ top: 0, behavior: "smooth" }); }}>{k}<span>{n}</span></button></li>
           ))}</ul>
         </nav>
+        <section className="cal-more seo-text" aria-labelledby="elegir-gimnasio">
+          <h2 id="elegir-gimnasio">Cómo elegir gimnasio para entrenar HYROX</h2>
+          <ul>
+            <li><strong>Material:</strong> pregunta por el trineo y el SkiErg, que son lo más difícil de encontrar. El remo y los wall balls los tiene casi cualquier box.</li>
+            <li><strong>Espacio:</strong> hacen falta unos metros libres para empujar el trineo y hacer zancadas con saco.</li>
+            <li><strong>Clases:</strong> mejor si alguna sesión mezcla carrera y estaciones, como el día de la prueba.</li>
+            <li><strong>Acceso suelto:</strong> si ya tienes gimnasio, pregunta si venden clases sueltas para ensayar solo el trineo.</li>
+          </ul>
+          <h2>Preguntas frecuentes</h2>
+          <h3>¿Qué es un training club oficial de HYROX?</h3>
+          <p>Un gimnasio con acuerdo con HYROX, con el material de las ocho estaciones y clases con el formato de la carrera. No hace falta entrenar en uno para competir.</p>
+          <h3>¿Dónde hay más centros?</h3>
+          <p>{CCAA.slice(0, 4).map(([k, n]) => `${k} (${n})`).join(", ")}, de los {TOTAL} que tenemos en el directorio.</p>
+          <h3>¿Necesito un gimnasio especial para preparar una carrera híbrida?</h3>
+          <p>No. Puedes correr en la calle y hacer la fuerza en cualquier gimnasio, y reservar algún día para un box con trineo antes de la prueba. El <Link href="/plan-entrenamiento-hyrox">plan gratis</Link> te organiza las semanas y en el <Link href="/calendario">calendario</Link> tienes las carreras.</p>
+        </section>
         <p className="ctr-msg">¿Falta tu centro? <Link href="/contacto-organizadores">Añádelo gratis</Link>.</p>
       </main>
 

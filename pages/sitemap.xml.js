@@ -21,7 +21,7 @@ const STATIC_LASTMOD = {
   "/plan-entrenamiento-hyrox/12-semanas": "2026-11-11",
   "/plan-entrenamiento-hyrox/dobles": "2026-11-11",
   "/plan-entrenamiento-ocr": "2026-11-11",
-  "/centros-entrenamiento": "2026-12-22",
+  "/centros-entrenamiento": "2026-12-28",
   "/calculadora-hyrox": "2026-10-27",
   "/sobre-nosotros": "2026-10-27",
   "/creditos-fotos": "2026-12-22",

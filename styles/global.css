@@ -2413,3 +2413,13 @@ input, select, textarea { font-size: 16px; }
 /* Migas alineadas en todos los anchos (el enlace mide 44 px de alto por accesibilidad) */
 .crumbs { align-items: center; }
 .crumbs > span { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* Texto de ayuda bajo los listados de calendario y centros */
+.seo-text { max-width: 720px; }
+.seo-text h2 { margin: 28px 0 8px; font-size: 24px; }
+.seo-text h3 { margin: 16px 0 4px; font-size: 18px; }
+.seo-text p { margin: 0 0 10px; color: var(--ink-2); }
+.seo-text ul { margin: 0 0 12px; padding-left: 20px; color: var(--ink-2); }
+.seo-text li { margin-bottom: 8px; }
+.seo-text strong { color: var(--ink); }
+.seo-text a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
